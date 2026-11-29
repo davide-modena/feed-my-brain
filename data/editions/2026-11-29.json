@@ -1,0 +1,332 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T05:35:14.146Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Ucraina colpisce unità di droni russa a Berdyansk",
+      "summary": "Ucraina ha colpito una base dell'unità russa di droni 'Rubicon' a Berdyansk, nella zona occupata di Zaporizhzhia. Secondo le forze di Kiev, l'attacco ha provocato almeno 30 morti e 70 feriti tra i soldati russi, distruggendo un campo di addestramento, alloggi e un deposito di droni. L'azione fa parte della campagna ucraina per indebolire le capacità UAV russe.",
+      "context": "L'attacco indebolisce l'unità russa specializzata nella guerra di droni, riducendo la capacità di Mosca di lanciare e contrastare UAV. Segna un'escalation nella strategia ucraina di colpire obiettivi a medio raggio.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/11/ucraina-colpo-devastante-allunita-di-droni-russa-30-uccisi-a-berdyansk-loffensiva-di-kiev--ad4f3166-3e03-4274-844c-bdc733a6310a.html"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSUdDcF84cGc0TTdKcHNGNGtCa3prTFE1TENOVUJ2ZXFzejFDdURqRVlnbFowa2I4MGdRODNabFlXNlR0UGhpcTBjLXh0ZU52azFkUE53dUxybjMxWjZuOHY1dV9Ga2NvVXNFZmI4Um16QWFvLVZ2d3laS2cwRmVVTDFkak5KRlZQWjgxTkJ6X3lTVVFscnE5TXFqOUhoUVdueDJSZTQxbGFNUnQwSmJ1eWRtT3I1YWFRd195OUE4WjdBRmNtSk9ZSjVJZXBCWHh0cW5vZzMzT2piY0NYRnFqdmw2NW90X2ZGeWtBeWhhakpJUQ?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/11/29/1795929152962_vlcsnap.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/articoli/2026/11/ucraina-colpo-devastante-allunita-di-droni-russa-30-uccisi-a-berdyansk-loffensiva-di-kiev--ad4f3166-3e03-4274-844c-bdc733a6310a.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato principale dell'attacco ucraino alla base di droni russa a Berdyansk?",
+          "options": [
+            "Nessuna perdita umana",
+            "Solo distruzione di equipaggiamento",
+            "Le forze russe hanno respinto l'attacco",
+            "Circa 30 morti e 70 feriti"
+          ],
+          "answer": 3,
+          "explanation": "Le fonti ucraine hanno riportato almeno 30 morti e 70 feriti tra i soldati russi."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-11-29-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Nordio propone rateizzazione arretrati stipendi magistrati",
+      "summary": "Durante il congresso dell'Associazione Nazionale Magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha suggerito di rateizzare o differire il pagamento degli arretrati stipendiali, pur riconoscendo la validità delle sentenze. La proposta ha creato tensioni con la premier Meloni, che aveva già comunicato il rifiuto di firmare il decreto per l'adeguamento. Nordio ha poi precisato di essere in sintonia con il governo, definendo le voci di contrasto un malinteso.",
+      "context": "La vicenda evidenzia la tensione tra l'esecutivo e la magistratura su temi economici e di autonomia. Il rischio di una frattura politica interna al governo ha richiesto una rapida chiarificazione per evitare instabilità istituzionale e mantenere unita la maggioranza.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHBmVU03VGdVVTRyemN6WnQ3T3gwSHBVeTk0SUliZnZwZThnenItRURHNFNjcHdFTnhRd2pfVzBWaEpZQWp4UFYxVFVWWWlUbnJ5QWdHaV9tREtDVzBSdGVnSGlvdURCM1ctdW1jVlJWR3pXNjFIUE12MTlkNHhDanJ4aDBqblFWc1doRXdPTzZ4TkItR29oNGQ3OWNTWWdmZXRLeUpqQ0cwaVp2TTJxY25kRUVtTXpKeHFCb3R5Z1BKek9uZURV?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/28/ed7e4983427286d60eb85b97fd30ae9d.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stata la proposta principale di Nordio riguardo agli arretrati?",
+          "options": [
+            "Pagamento immediato e integrale",
+            "Rinuncia totale al credito",
+            "Annullamento delle sentenze",
+            "Rateizzazione o differimento del pagamento"
+          ],
+          "answer": 3,
+          "explanation": "Nordio ha auspicato che la magistratura accettasse una soluzione basata sulla sensibilità, come la rateizzazione o lo spalmamento dei pagamenti."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-11-29-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "La geologia terrestre e la nascita della tettonica a placche",
+      "summary": "Un gruppo di ricerca dell'Universita di Curtin ha scoperto che il motore geologico della Terra ha subito una trasformazione radicale circa 2,5 miliardi di anni fa. Analizzando migliaia di rocce in tutto il mondo, gli studiosi hanno individuato una specifica impronta chimica presente nelle rocce piu antiche e scomparsa proprio in quel periodo, segnando l'avvento del moderno sistema di tettonica a placche.",
+      "context": "Capire quando e nata la tettonica a placche e fondamentale per comprendere l'evoluzione del pianeta, poiche questo movimento continuo di crosta regola il clima e il campo magnetico terrestre nel corso dei millenni.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+        "credit": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+      },
+      "quiz": [
+        {
+          "question": "Quale evento geologico importante e avvenuto circa 2,5 miliardi di anni fa secondo i ricercatori?",
+          "options": [
+            "La nascita della moderna tettonica a placche",
+            "La totale scomparsa della crosta terrestre",
+            "La formazione dei primi oceani",
+            "L'inversione del campo magnetico terrestre"
+          ],
+          "answer": 0,
+          "explanation": "La scomparsa di una specifica impronta chimica nelle rocce risalente a 2,5 miliardi di anni fa indica il passaggio al moderno sistema di tettonica a placche."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-11-29-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "S&P taglia le stime di crescita per l'Italia: Pil frenato da invecchiamento e bassa produttività",
+      "summary": "L'agenzia di rating S&P Global Ratings ha rivisto al ribasso le stime di crescita per l'Italia, prevedendo un incremento del Pil dello zero virgola otto per cento quest'anno, dello zero virgola cinque per cento l'anno prossimo e dello zero virgola sette per cento in quello successivo. Questa velocità risulta dimezzata rispetto al resto dell'Eurozona. Secondo il capoeconomista Sylvain Broyer, a pesare sono l'invecchiamento della popolazione e la scarsa produttività, aggravate da riforme strutturali poco incisive nel quadro del piano nazionale di ripresa e resilienza.",
+      "context": "Le stime ridotte confermano i limiti strutturali dell'economia italiana, caratterizzata da una bassa crescita della produttività e da un contesto demografico sfavorevole. Per il futuro economico del Paese, restano centrali la capacità di attuare riforme reali e di sostenere la competitività aziendale.",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "url": "https://www.repubblica.it/economia/2026/11/26/news/sp_aggiorna_le_stime_l_italia_rallenta_perche_invecchia_e_la_produttivita_non_cresce-425752425/"
+        },
+        {
+          "name": "Il Sole 24 Ore",
+          "url": "https://www.ilsole24ore.com/art/per-pmi-produttivita-palo-giu-costo-lavoro-AJcc0Y5B"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/11/26/161229492-d6f85497-0de7-464a-a466-38a9db938155.jpg",
+        "credit": "la Repubblica",
+        "link": "https://www.repubblica.it/economia/2026/11/26/news/sp_aggiorna_le_stime_l_italia_rallenta_perche_invecchia_e_la_produttivita_non_cresce-425752425/"
+      },
+      "quiz": [
+        {
+          "question": "Quali fattori principali frenano la crescita del Pil italiano secondo S&P?",
+          "options": [
+            "Invecchiamento della popolazione e bassa produttività",
+            "Eccessivo aumento dei salari e inflazione incontrollata",
+            "Blocco totale degli scambi commerciali con l'estero",
+            "Crollo drastico dei margini di profitto aziendali"
+          ],
+          "answer": 0,
+          "explanation": "L'agenzia S&P ha motivato il rallentamento economico italiano indicando specificamente l'invecchiamento demografico e la bassa produttività."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-11-29-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Zlatan Ibrahimovic nel cast della terza stagione di MobLand",
+      "summary": "L'ex calciatore Zlatan Ibrahimovic entra nel cast della terza stagione della serie televisiva crime MobLand, diretta da Guy Ritchie. Ibrahimovic interpreterà uno scagnozzo al servizio del nuovo antagonista della serie, un orologiaio interpretato da Stanley Tucci. Le riprese della produzione internazionale di Paramount+ sono iniziate a metà novembre a Londra e dintorni.",
+      "context": "L'ingresso di un ex atleta di fama globale in una grande produzione internazionale conferma la tendenza a sfruttare la notorietà mediatica per attirare pubblico. Serie con cast di alto profilo aiutano le piattaforme di streaming a competere nel mercato globale.",
+      "sources": [
+        {
+          "name": "La Gazzetta dello Sport",
+          "url": "https://www.gazzetta.it/spettacolo-tv-gossip/28-11-2026/ibrahimovic-recita-in-mobland-3-sara-il-cattivo-contro-tom-hardy.shtml"
+        }
+      ],
+      "image": {
+        "url": "https://dimages2.gazzettaobjects.it/files/og_thumbnail/files/fp/uploads/2026/10/03/6ac0de822c42c.r_d.1480-928-0.jpeg",
+        "credit": "La Gazzetta dello Sport",
+        "link": "https://www.gazzetta.it/spettacolo-tv-gossip/28-11-2026/ibrahimovic-recita-in-mobland-3-sara-il-cattivo-contro-tom-hardy.shtml"
+      },
+      "quiz": [
+        {
+          "question": "Quale ruolo interpreterà Zlatan Ibrahimovic nella terza stagione di MobLand?",
+          "options": [
+            "Un ambasciatore britannico",
+            "Uno scagnozzo al servizio di un orologiaio",
+            "Il capo di una famiglia criminale",
+            "Un investigatore privato"
+          ],
+          "answer": 1,
+          "explanation": "Ibrahimovic veste i panni di uno scagnozzo al servizio del nuovo antagonista, un orologiaio interpretato da Stanley Tucci."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-11-29-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Formula 1: George Russell in pole position in Qatar",
+      "summary": "Il pilota della Mercedes George Russell ha conquistato la pole position nel Gran Premio del Qatar di Formula Uno sul circuito di Losail. Il britannico ha preceduto il compagno di squadra e neocampione del mondo Kimi Antonelli, garantendo alla scuderia una prima fila tutta Mercedes. In terza e quarta posizione si sono classificate le due McLaren di Lando Norris e Oscar Piastri. Giornata difficile invece per la Ferrari, con Charles Leclerc settimo e Lewis Hamilton nono, staccati di oltre un secondo dai tempi dei migliori.",
+      "context": "Le qualifiche in Qatar confermano la competitività della Mercedes su questo tipo di tracciato ad alta velocità. Per la Ferrari continuano invece i problemi di adattamento su asfalti lisci, una difficoltà emersa più volte nel corso della stagione e da monitorare in vista dei prossimi appuntamenti.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/11/28/in-qatar-russell-in-pole-davanti-ad-antonelli-sprofondo-rosse_f3131b00-843e-4f44-8eff-b4c6b1868500.html"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/4f7f12b06605cb8f25e8f96041293018f2b6ef02/313_0_3999_3199/master/3999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1564ac53f6cb26e078e584668754f812",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha conquistato la pole position nel Gran Premio del Qatar di Formula Uno?",
+          "options": [
+            "George Russell",
+            "Kimi Antonelli",
+            "Lando Norris",
+            "Max Verstappen"
+          ],
+          "answer": 0,
+          "explanation": "George Russell ha ottenuto il miglior tempo nelle qualifiche del Gran Premio del Qatar, precedendo il compagno di squadra Kimi Antonelli."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-11-29-5"
+    },
+    {
+      "category": "storia",
+      "tag": "29 novembre 1944",
+      "title": "La prima operazione per la tetralogia di Fallot",
+      "summary": "Nei giorni scorsi del 1944, Alfred Blalock e Vivien Thomas eseguono la prima operazione chirurgica su un essere umano per correggere la tetralogia di Fallot. L'intervento introduce l'uso di un collegamento tra le arterie per aumentare l'afflusso di sangue ai polmoni nei bambini affetti da questa grave malformazione cardiaca congenita.",
+      "context": "Questo intervento ha cambiato la storia della cardiochirurgia pediatrica, trasformando una condizione spesso mortale in una patologia trattabile. Ha aperto la strada alle moderne tecniche di chirurgia cardiaca e ai successivi interventi di correzione completa dei difetti cardiaci congeniti.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Tetralogia_di_Fallot"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Tetralogy_of_Fallot_it.svg/1280px-Tetralogy_of_Fallot_it.svg.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Tetralogy_of_Fallot_it.svg"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha eseguito la prima operazione chirurgica per correggere la tetralogia di Fallot su un umano?",
+          "options": [
+            "Lucio Parenzan e Helen Taussig",
+            "Niels Stensen e Alfred Blalock",
+            "Étienne-Louis Arthur Fallot e Niels Stensen",
+            "Alfred Blalock e Vivien Thomas"
+          ],
+          "answer": 3,
+          "explanation": "La prima operazione è stata eseguita da Alfred Blalock e Vivien Thomas nel 1944."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-11-29-6"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Dietrich Buxtehude",
+      "title": "La musica perduta del maestro che incantò Bach",
+      "summary": "Dietrich Buxtehude fu uno dei compositori e organisti più importanti del diciassettesimo secolo, capace di influenzare profondamente il giovane Johann Sebastian Bach. Nonostante la vastità della sua opera musicale giunta fino a noi, la sua produzione più celebre all'epoca, ovvero i concerti vocali noti come Abendmusiken, è andata completamente perduta: non ne è sopravvissuto alcuno spartito.",
+      "context": "Nel diciassettesimo secolo la musica sacra luterana rappresentava il cuore della vita culturale e civile nelle città della Germania settentrionale. Le esibizioni pubbliche, finanziate spesso da mercanti e istituzioni locali, univano devozione e spettacolo, ponendo le basi per lo sviluppo della grande scuola organistica tedesca.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Dietrich_Buxtehude"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Imagebuxtehude.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Imagebuxtehude.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale parte della produzione musicale di Dietrich Buxtehude è andata interamente perduta?",
+          "options": [
+            "Le composizioni per organo",
+            "I concerti vocali Abendmusiken",
+            "Le fughe e le fantasie",
+            "Le arie nuziali"
+          ],
+          "answer": 1,
+          "explanation": "Delle produzioni all'epoca più celebrate di Buxtehude, i concerti vocali Abendmusiken, non si è conservato alcuno spartito."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-11-29-7"
+    }
+  ]
+}
