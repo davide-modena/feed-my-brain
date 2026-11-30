@@ -1,0 +1,400 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:33:07.965Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Spagna: destra al governo, Vox entra in coalizione",
+      "summary": "In Spagna, il Partito Popolare di Alberto Nuñez Feijoo e l'estrema destra di Vox hanno conquistato la maggioranza assoluta in Parlamento dopo le elezioni anticipate. Il PP ha ottenuto il 32,5% dei voti e 132 seggi, mentre Vox è salito al 16,5% con 52 seggi. Il blocco di destra, supportato da due deputati di UPN, raggiunge i 176 seggi, superando il PSOE di Pedro Sánchez (116 seggi). L'affluenza ha superato il 78%. È la prima volta che Vox partecipa al governo dopo la fine del franchismo.",
+      "context": "La vittoria segna una svolta politica in Spagna dopo otto anni di governo progressista. L'ingresso di Vox, un partito di estrema destra, nel governo centrale ha implicazioni significative per le politiche sociali e la stabilità politica nel contesto europeo, attirando le congratulazioni di leader come Meloni e Trump.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
+        },
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/11/la-spagna-svolta-a-destra-partito-popolare-e-vox-vincono-le-elezioni-034f3142-7729-4aec-a902-2f8ba2e55eb9.html"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quale partito ha ottenuto la maggioranza assoluta in Parlamento in Spagna?",
+          "options": [
+            "Il Partito Socialista (PSOE)",
+            "Union del Pueblo navarro (UPN)",
+            "Il blocco di destra (PP e Vox)",
+            "Il Frente Amplio"
+          ],
+          "answer": 2,
+          "explanation": "Il Partito Popolare e Vox, insieme a due deputati di UPN, hanno raggiunto i 176 seggi, la maggioranza assoluta necessaria per governare."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-11-30-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Meloni incontra Feijóo e Abascal, pronta collaborazione",
+      "summary": "Dopo le elezioni spagnole vinte dal centrodestra, la premier Giorgia Meloni ha inviato un messaggio di congratulazioni ad Alberto Núñez Feijóo e Santiago Abascal. Meloni ha definito l'affluenza record un segnale positivo per l'Europa e ha dichiarato, a nome del governo italiano, di essere in attesa di lavorare insieme per il bene delle due nazioni. Anche altri esponenti italiani hanno espresso soddisfazione per la sconfitta del socialista Pedro Sánchez.",
+      "context": "La vittoria del Partito Popolare e di Vox rafforza il blocco del centrodestra in Europa. Per l'Italia, questo risultato facilita la cooperazione politica e istituzionale con Madrid, consolidando un asse mediterraneo di governo. È un segnale di stabilità per le dinamiche dell'Unione Europea.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/29/dd0e3849809255a53eb560b181041af9.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha dichiarato la premier Meloni riguardo alla futura relazione con il nuovo governo spagnolo?",
+          "options": [
+            "Che è in attesa di lavorare insieme a beneficio delle nazioni",
+            "Che non ci saranno cambiamenti nelle politiche estere",
+            "Che la Spagna dovrà seguire le linee guida italiane",
+            "Che l'Italia sosterrà la Spagna finanziariamente"
+          ],
+          "answer": 0,
+          "explanation": "Meloni ha specificamente dichiarato di essere in attesa di lavorare insieme per il bene delle due nazioni."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-11-30-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Jensen Huang testimonierà davanti al Congresso USA questa settimana",
+      "summary": "Jensen Huang, amministratore delegato di Nvidia, testimonierà davanti al Congresso degli Stati Uniti questa settimana. Martedì parteciperà a una sessione chiusa con tre commissioni della Camera, tra cui quelle per l’intelligence e gli affari esteri, dove sarà interrogato sul suo legame con Alice Huang, sospettata di spionaggio cinese, e sulla vendita di chip a intermediari potenzialmente coinvolti nello smuggling verso la Cina. Giovedì affronterà una audizione pubblica davanti al Comitato Bancario del Senato.",
+      "context": "Le audizioni riflettono le preoccupazioni di sicurezza nazionale sugli scambi di semiconduttori con la Cina e sul possibile coinvolgimento di spie. Il caso potrebbe influenzare la regolamentazione delle esportazioni e la posizione di Nvidia nel mercato.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+      },
+      "quiz": [
+        {
+          "question": "Quale tipo di udienza Jensen Huang affronterà per primo questa settimana?",
+          "options": [
+            "Una sessione chiusa davanti a commissioni della Camera",
+            "Un'intervista televisiva",
+            "Una audizione pubblica davanti al Senato",
+            "Nessuna udienza"
+          ],
+          "answer": 0,
+          "explanation": "Il primo incontro è una sessione chiusa con tre commissioni della Camera, prevista per martedì."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-11-30-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Kanye West pubblica il nuovo singolo Out of My Mind",
+      "summary": "Il rapper Ye ha pubblicato il nuovo singolo “Out of My Mind” su tutte le piattaforme di streaming venerdì 27 novembre 2026. Il brano dura poco meno di due minuti, combina canto e rap su beat elettronici veloci, batteria pulsante e campioni vocali. È il secondo singolo solista dopo l’album “Bully” di marzo e segue “Gemini Season” di giugno. Ye lo aveva già anticipato durante la sfilata Yeezy Season 01 a Los Angeles il 4 novembre.",
+      "context": "Il nuovo singolo conferma l’attività musicale di Ye dopo l’album “Bully” e dimostra la sinergia tra la sua musica e le sfilate di moda, un elemento da osservare nei prossimi progetti.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/11/P108TGFC-e1794603682455.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la data di pubblicazione del singolo “Out of My Mind” di Ye?",
+          "options": [
+            "27 novembre 2026",
+            "28 novembre 2026",
+            "4 novembre 2026",
+            "30 novembre 2026"
+          ],
+          "answer": 0,
+          "explanation": "Il brano è stato rilasciato su piattaforme di streaming il 27 novembre 2026."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-11-30-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "L'Europa vota per il primo programma spaziale umano continentale",
+      "summary": "I ministri europei si riuniranno a Roma il 15 dicembre per decidere se avviare il primo programma spaziale umano del continente. Il progetto, dal costo stimato di 10 miliardi di euro, prevede la costruzione di una navetta spaziale europea e di piattaforme di lancio e atterraggio, probabilmente in Guyana francese. L'obiettivo è ridurre la dipendenza dagli Stati Uniti per l'accesso allo spazio, garantendo maggiore autonomia strategica e industriale all'Europa.",
+      "context": "La decisione arriva in un contesto di crescente incertezza geopolitica e commerciale nello spazio. L'Europa cerca di diventare una potenza spaziale autonoma, affiancando USA, Russia e Cina, per proteggere i propri interessi e creare opportunità industriali, riducendo la vulnerabilità legata alle politiche spaziali americane.",
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=26edfdb360dae5e8586afdab96d5cd98",
+        "credit": "The Guardian Science",
+        "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo principale del programma spaziale umano europeo in discussione?",
+          "options": [
+            "Costruire una base permanente sulla Luna",
+            "Ridurre la dipendenza dagli Stati Uniti per l'accesso allo spazio",
+            "Sostituire completamente la Stazione Spaziale Internazionale",
+            "Competere con la Cina nel lancio di satelliti commerciali"
+          ],
+          "answer": 1,
+          "explanation": "Il testo specifica che il programma mira a tagliare la dipendenza dell'Europa dagli Stati Uniti per portare gli astronauti nello spazio, garantendo maggiore autonomia."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-11-30-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Black Friday USA: vendite in crescita ma accuse di sconti falsi",
+      "summary": "Negli Stati Uniti le vendite del Black Friday sono aumentate del 5,8%, con un forte rialzo sull'e-commerce. Tuttavia, un'analisi del think tank Groundwork Collaborative accusa Amazon di ingannare i clienti: circa il 30% dei prodotti promossi aveva prezzi identici o inferiori nei giorni precedenti. I prezzi medi delle offerte erano quasi il 20% più alti rispetto al periodo pre-sconto. Amazon ha respinto le accuse definendole false e basate su dati errati.",
+      "context": "Il caso evidenzia la tensione tra la fiducia dei consumatori negli sconti stagionali e le pratiche commerciali opache. Con l'inflazione ancora elevata, la trasparenza dei prezzi diventa cruciale per la spesa delle famiglie, influenzando le future normative sulla concorrenza e la pubblicità ingannevole.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/27/6341bae5cfc8cc364987bb54952192b9.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale accusa mossa da Groundwork Collaborative ad Amazon?",
+          "options": [
+            "I prezzi promozionali erano più alti di quelli precedenti",
+            "I sconti erano riservati solo ai membri premium",
+            "I prodotti in offerta erano difettosi",
+            "Amazon ha ritardato le consegne"
+          ],
+          "answer": 0,
+          "explanation": "Lo studio ha rilevato che molti prodotti 'in sconto' avevano prezzi medi superiori a quelli praticati nei giorni immediatamente precedenti la promozione."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-11-30-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "La serie tv sulla tragedia della diossina di Seveso a cinquant'anni dal disastro",
+      "summary": "A cinquant'anni dal disastro ambientale avvenuto il 10 luglio 1976, la docuserie in tre episodi \"Seveso - Il disastro della diossina\" ricostruisce la nube tossica fuoriuscita dallo stabilimento ICMESA di Meda. Diretta da Chiara Battistini e prodotta da Fandango e Feltrinelli, la serie sarà disponibile dal 4 dicembre sulla piattaforma streaming HBO Max per raccontare le conseguenze di quella catastrofe sulla popolazione e sulle norme di sicurezza industriale.",
+      "context": "Il disastro di Seveso ha rappresentato una svolta fondamentale per la coscienza ecologica europea e per la normativa sulla sicurezza industriale, portando all'approvazione delle direttive comunitarie per prevenire i grandi incidenti chimici.",
+      "sources": [
+        {
+          "name": "Vanity Fair Italia",
+          "url": "https://www.vanityfair.it/article/seveso-il-disastro-della-diossina-cinquantanni-dopo-una-serie-tv-racconta-la-tragedia"
+        }
+      ],
+      "image": {
+        "url": "https://media-assets.vanityfair.it/photos/6b09e8d31fa2893bece45364/16:9/w_1280,c_limit/seveso.jpg",
+        "credit": "Vanity Fair Italia",
+        "link": "https://www.vanityfair.it/article/seveso-il-disastro-della-diossina-cinquantanni-dopo-una-serie-tv-racconta-la-tragedia"
+      },
+      "quiz": [
+        {
+          "question": "Come si intitola la docuserie che racconta il disastro di Seveso a cinquant'anni di distanza?",
+          "options": [
+            "Seveso - Il disastro della diossina",
+            "La nube tossica",
+            "ICMESA - Memorie chimiche",
+            "Brianza avvelenata"
+          ],
+          "answer": 0,
+          "explanation": "La docuserie in tre episodi che racconta il disastro si intitola \"Seveso - Il disastro della diossina\"."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-11-30-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Italia vince la quarta Coppa Davis consecutiva battendo la Spagna",
+      "summary": "L'Italia ha conquistato la quarta Coppa Davis consecutiva battendo la Spagna in finale a Bologna. Il successo è arrivato grazie al doppio decisivo, dove Lorenzo Musetti e Andrea Vavassori hanno superato Carlos Alcaraz e Marcel Granollers per 6-2, 7-5. Jannik Sinner, assente al torneo, ha commentato la vittoria definendola incredibile.",
+      "context": "La vittoria conferma la dominanza azzurra nel tennis a squadre maschile. È il quarto trofeo di fila, un record storico. La squadra ha dimostrato di poter vincere anche senza il suo numero uno, Sinner, che ha seguito la competizione da spettatore.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/29/italia-quarto-trionfo-di-fila-in-davis-battuta-la-spagna-di-alcaraz_bd033ff6-91d9-40db-9ba4-ebbd3d3166bc.html"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/tennis/2026/11/30/jannik-sinner-italia-coppa-davis-profezia-2025-video"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/tennis/video/2026/11/30/italia-vince-la-coppa-davis-2026-1144100"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/29/3bac7fb3a0898e7cd90a66787a4c5dc0.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/29/italia-quarto-trionfo-di-fila-in-davis-battuta-la-spagna-di-alcaraz_bd033ff6-91d9-40db-9ba4-ebbd3d3166bc.html"
+      },
+      "quiz": [
+        {
+          "question": "Come ha vinto l'Italia la finale contro la Spagna?",
+          "options": [
+            "Per il ritiro della squadra spagnola",
+            "In tre set di singolare",
+            "Vincendo tutti i singolari",
+            "Grazie al doppio decisivo di Musetti e Vavassori"
+          ],
+          "answer": 3,
+          "explanation": "Il doppio di Musetti e Vavassori ha deciso la finale vincendo in due set."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-11-30-7"
+    },
+    {
+      "category": "storia",
+      "tag": "30 novembre 1786",
+      "title": "La Toscana abolisce la pena di morte nel 1786",
+      "summary": "Il 30 novembre 1786 il Granducato di Toscana ha emanato il Codice leopoldino, voluto dal granduca Pietro Leopoldo. Con questa riforma il territorio è diventato il primo Stato al mondo ad abolire formalmente la pena di morte in epoca moderna, eliminando anche la tortura e introducendo criteri di maggiore mitezza nelle pene.",
+      "context": "La riforma ha segnato una svolta epocale nel diritto penale, ispirandosi alle idee illuministe di Cesare Beccaria contro la crudeltà delle pene. Ha lasciato in eredità il principio della funzione rieducativa della giustizia e l'idea che la severità debba cedere il passo alla proporzionalità.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Codice_leopoldino"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Johann_Daniel_Donat%2C_Emperor_Leopold_II_in_the_Regalia_of_the_Golden_Fleece_%281806%29.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Johann_Daniel_Donat%2C_Emperor_Leopold_II_in_the_Regalia_of_the_Golden_Fleece_(1806).png"
+      },
+      "quiz": [
+        {
+          "question": "Quale importante primato ha raggiunto il Granducato di Toscana il 30 novembre 1786?",
+          "options": [
+            "Ha reso obbligatorio l'uso della tortura nei processi",
+            "Ha eliminato completamente il sistema carcerario",
+            "Ha introdotto la prima costituzione democratica europea",
+            "Ha abolito per primo la pena di morte in epoca moderna"
+          ],
+          "answer": 3,
+          "explanation": "Il Codice leopoldino ha reso la Toscana il primo Stato al mondo ad abolire formalmente la pena di morte."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-11-30-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Raymond Kopa",
+      "title": "Il pallone rubato ai soldati nemici",
+      "summary": "Da bambino, durante la seconda guerra mondiale, il futuro fuoriclasse del calcio francese Raymond Kopa compi un piccolo atto di resistenza. Nella Francia settentrionale occupata, mentre i soldati tedeschi usavano un campo locale per giocare, Kopa e i suoi amici riuscirono a rubare un pallone al nemico per poter continuare a giocare.",
+      "context": "Durante la seconda guerra mondiale, la Francia settentrionale fu occupata dalle truppe tedesche. In quegli anni difficili, la popolazione locale visse pesanti restrizioni, ma lo sport e il calcio rappresentavano spesso una forma di resistenza quotidiana e di normalità per i più giovani.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Raymond_Kopa"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Raymond_Kopa_1963b.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Raymond_Kopa_1963b.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Come si procurò un pallone Raymond Kopa da bambino durante la seconda guerra mondiale?",
+          "options": [
+            "Lo acquistò con i primi guadagni da minatore",
+            "Lo vinse in un torneo giovanile clandestino",
+            "Lo rubò ad alcuni soldati tedeschi occupanti",
+            "Glielo regalò la squadra locale del Nœux-les-Mines"
+          ],
+          "answer": 2,
+          "explanation": "Da bambino, Kopa e i suoi amici approfittarono dell'occupazione tedesca per sottrarre un pallone ai soldati che avevano requisito il campo da gioco."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-11-30-9"
+    }
+  ]
+}
