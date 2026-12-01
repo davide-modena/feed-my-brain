@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T23:41:10.813Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Pakistan invia truppe in Arabia Saudita",
+      "summary": "Il 30 novembre 2026 l’Arabia Saudita ha chiesto aiuto a Pakistano e Turchia per contrastare gli Houthi yemeniti. Il giorno dopo Islamabad ha inviato truppe e consulenti turchi nel regno, in attuazione del patto di sicurezza della Mecca firmato ad agosto tra Arabia Saudita, Turchia e Pakistan. Il sostegno arriva dopo che Riyad ha concesso a Islamabad tre miliardi di dollari di aiuti finanziari.",
+      "context": "La decisione mostra l’intreccio di alleanze nel Golfo, dove l’Arabia Saudita, sotto pressione da Iran e Houthi, ricorre a paesi amici per rafforzare la difesa, mentre il Pakistan dipende dagli aiuti sauditi.",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/notizie/pierre-haski/2026/12/01/perche-il-pakistan-invia-soldati-in-arabia-saudita"
+        }
+      ],
+      "image": {
+        "url": "https://media.internazionale.it/images/2026/12/01/365216-hd.jpg",
+        "credit": "Internazionale",
+        "link": "https://www.internazionale.it/notizie/pierre-haski/2026/12/01/perche-il-pakistan-invia-soldati-in-arabia-saudita"
+      },
+      "quiz": [
+        {
+          "question": "Perché il Pakistan ha inviato soldati in Arabia Saudita?",
+          "options": [
+            "Per difendere direttamente il territorio pakistano",
+            "Per rispondere a una richiesta della NATO",
+            "Per sostenere le operazioni degli Stati Uniti nella regione",
+            "Per adempiere al patto di sicurezza firmato con l'Arabia Saudita"
+          ],
+          "answer": 3,
+          "explanation": "Il Pakistan ha inviato truppe per onorare il patto di sicurezza della Mecca e in cambio del sostegno finanziario di tre miliardi di dollari ricevuto dall'Arabia Saudita."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-02-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Strisciuglio (Fs): rendere ordinaria l'esperienza del PNRR",
+      "summary": "Il 1 dicembre 2026, il responsabile delle Ferrovie dello Stato, Strisciuglio, ha dichiarato l'obiettivo di rendere ordinaria l'esperienza straordinaria del Piano Nazionale di Ripresa e Resilienza. L'intervento, pubblicato in collaborazione con ANSA, sottolinea la necessità di consolidare i risultati raggiunti attraverso i fondi europei per garantire stabilità e continuità ai progetti infrastrutturali italiani.",
+      "context": "Questa dichiarazione segna la transizione dalla fase di emergenza e accelerazione dei lavori a quella di gestione ordinaria. È fondamentale monitorare come le infrastrutture finanziate dal PNRR verranno mantenute e integrate nel sistema ferroviario nazionale a lungo termine.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/native/ansacom/2026/12/01/strisciuglio-fs-rendere-ordinaria-lesperienza-straordinaria-del-pnrr_b2d02513-e37b-41ae-b527-958339baa404.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/1/65fd7e1d7ee126a96c52e9e6818c247b.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/native/ansacom/2026/12/01/strisciuglio-fs-rendere-ordinaria-lesperienza-straordinaria-del-pnrr_b2d02513-e37b-41ae-b527-958339baa404.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo principale dichiarato da Strisciuglio riguardo al PNRR?",
+          "options": [
+            "Rendere ordinaria l'esperienza straordinaria del piano",
+            "Interrompere i lavori per valutare i costi",
+            "Aumentare i biglietti ferroviari per coprire le spese",
+            "Trasferire la gestione del piano all'Unione Europea"
+          ],
+          "answer": 0,
+          "explanation": "La fonte cita esplicitamente la volontà di 'rendere ordinaria l'esperienza straordinaria del Pnrr'."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-02-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Google separa cronologia ricerche e addestramento AI",
+      "summary": "Google sta introducendo un'impostazione che permette agli utenti di escludere le proprie attività di ricerca dall'addestramento dei modelli di intelligenza artificiale generativa senza dover disattivare la cronologia dei servizi di ricerca. Questa modifica, annunciata il 1 dicembre 2026, consente di mantenere attive le funzioni di personalizzazione e la visualizzazione delle ricerche passate, bloccando solo l'utilizzo dei dati per l'AI. L'opzione sarà disponibile nelle prossime settimane dalla pagina delle impostazioni della cronologia.",
+      "context": "La mossa corregge una politica precedente che legava il blocco dell'addestramento AI alla disattivazione totale della cronologia. Offre agli utenti un controllo più granulare sulla privacy, separando l'uso dei dati per la personalizzazione da quello per lo sviluppo dei modelli AI.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale novità introdotta da Google per la gestione dei dati?",
+          "options": [
+            "La cronologia ricerche viene disattivata automaticamente per tutti",
+            "L'addestramento AI avviene solo con dati anonimizzati",
+            "Si può bloccare l'addestramento AI mantenendo attiva la cronologia ricerche",
+            "I dati delle ricerche non vengono più salvati su server Google"
+          ],
+          "answer": 2,
+          "explanation": "La nuova impostazione permette di escludere i dati dall'addestramento AI senza dover spegnere la cronologia dei servizi di ricerca."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-02-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Drake domina le classifiche di fine anno 2026",
+      "summary": "Drake chiude il 2026 con risultati record. L'album Iceman è arrivato all'ottavo posto nella classifica Billboard 200 di fine anno, unico rap nella top‑10. Il rapper è stato secondo nella classifica Top Artist di Billboard e primo tra i cantautori Hot 100, con 45 crediti di scrittura. Su Apple Music Iceman è stato l'album più ascoltato e Drake è stato artista dell'anno.",
+      "context": "Questi risultati confermano la posizione dominante di Drake nella musica pop e rap del 2026, mostrando la sua capacità di produrre album di successo e di scrivere hit. Sarà interessante vedere se manterrà il primato nei prossimi anni.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/drake-2026-year-end-achievements/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/11/attachment-drake-youtube-billboard.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/drake-2026-year-end-achievements/"
+      },
+      "quiz": [
+        {
+          "question": "Quale posizione ha raggiunto l'album Iceman nella classifica Billboard 200 di fine anno 2026?",
+          "options": [
+            "No. 8",
+            "No. 5",
+            "No. 10",
+            "No. 1"
+          ],
+          "answer": 0,
+          "explanation": "L'album Iceman è stato classificato all'ottavo posto nella classifica Billboard 200 di fine anno 2026."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-02-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Una biopsia liquida genomica per identificare i tumori rari nel Regno Unito",
+      "summary": "Il servizio sanitario nazionale inglese ha introdotto un programma nazionale per offrire un test del sangue genetico a circa quattromila pazienti all'anno affetti da tumori misteriosi o di origine sconosciuta. La biopsia liquida genomica analizza i frammenti di DNA tumorale circolante nel sangue per individuare il tipo di tessuto d'origine, aiutando i medici a scegliere trattamenti mirati più rapidamente.",
+      "context": "Individuare l'origine dei tumori rari è spesso complesso ma cruciale per la sopravvivenza dei pazienti. L'introduzione di test genetici avanzati nel sistema sanitario pubblico rappresenta un passo importante verso la medicina personalizzata e la diagnosi precoce.",
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b40bf9095656c0a872d6012b58c8265ad34d3f98/429_0_6532_5225/master/6532.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=244bcb9ecf276a9c62bd3d73fbfbe252",
+        "credit": "The Guardian Science",
+        "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
+      },
+      "quiz": [
+        {
+          "question": "A cosa serve il nuovo test del sangue introdotto nel sistema sanitario inglese?",
+          "options": [
+            "A diagnosticare esclusivamente le malattie cardiache ereditarie",
+            "A misurare la pressione sanguigna e i livelli di colesterolo",
+            "A identificare il tumore primario nei pazienti con tumori di origine sconosciuta",
+            "A sostituire totalmente la chemioterapia tradizionale"
+          ],
+          "answer": 2,
+          "explanation": "Il test analizza il DNA tumorale nel sangue per aiutare i medici a identificare il tessuto d'origine dei tumori difficili da diagnosticare."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-02-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Warren Buffett, morto l'Oracolo di Omaha",
+      "summary": "È morto oggi, all'età di 96 anni, il celebre finanziere statunitense Warren Buffett, noto come l'Oracolo di Omaha. Sotto la sua guida, l'ex compagnia tessile Berkshire Hathaway ha raggiunto un valore di mille miliardi di dollari, mantenendo però uno stile di vita frugale per tutta la durata della sua carriera a Wall Street.",
+      "context": "La scomparsa di Buffett segna la fine di un'era per la finanza mondiale. Considerato uno dei più grandi investitori di tutti i tempi, il suo approccio basato sul valore a lungo termine ha influenzato generazioni di operatori di mercato.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/02/news/morto_warren_buffett_oracolo_omaha_miliardario_wall_street-425764847/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/02/001622430-ccec4fc9-fff9-46d1-a978-da881b8a323e.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/2026/12/02/news/morto_warren_buffett_oracolo_omaha_miliardario_wall_street-425764847/?rss"
+      },
+      "quiz": [
+        {
+          "question": "A quale età è morto Warren Buffett?",
+          "options": [
+            "99 anni",
+            "90 anni",
+            "96 anni",
+            "86 anni"
+          ],
+          "answer": 2,
+          "explanation": "Warren Buffett è morto all'età di 96 anni."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-02-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Addio a Sir Michael Caine, leggenda del cinema britannico e premio Oscar",
+      "summary": "È morto a Londra all'età di 93 anni l'attore britannico Michael Caine. La scomparsa è stata annunciata dalla famiglia, che ha precisato che l'attore si è spento serenamente a casa, circondato dai suoi cari. Nel corso di una carriera durata oltre settant'anni, Caine ha recitato in più di cento film, vincendo due premi Oscar come miglior attore non protagonista per i film Hannah e le sue sorelle e Le regole della casa del sidro.",
+      "context": "La scomparsa di Michael Caine segna la fine di un'era per il cinema internazionale. Con la sua versatilità ha attraversato decenni di storia cinematografica, passando dai classici britannici agli enormi successi di Hollywood, e lasciando un segno indelebile in generazioni di spettatori e registi.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/01/morto-sir-michael-caine-160-film-e-due-oscar_5acbf41c-2277-42fd-8e6d-7a7e5ac2099f.html"
+        },
+        {
+          "name": "Movieplayer",
+          "url": "https://movieplayer.it/news/michael-caine-morte-attore_172251/"
+        },
+        {
+          "name": "The Guardian Film",
+          "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2017/9/5/4726fadd3c1bd8dbd4ec05f7862f5a0c.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/01/morto-sir-michael-caine-160-film-e-due-oscar_5acbf41c-2277-42fd-8e6d-7a7e5ac2099f.html"
+      },
+      "quiz": [
+        {
+          "question": "Quanti premi Oscar ha vinto Michael Caine nel corso della sua carriera?",
+          "options": [
+            "Tre",
+            "Due",
+            "Uno",
+            "Nessuno"
+          ],
+          "answer": 1,
+          "explanation": "Michael Caine ha vinto due premi Oscar come miglior attore non protagonista per i film Hannah e le sue sorelle e Le regole della casa del sidro."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-02-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "L'italiano Jet Leg è campione del mondo 2026 al Red Bull Bc One",
+      "summary": "Il breaker italiano Simone Arasi, noto come B-Boy Jet Leg, ha vinto il titolo mondiale 2026 alla Red Bull BC One World Final di Toronto, in Canada. Alla sua seconda partecipazione alla competizione, l'italiano ha superato in semifinale il canadese Phil Wizard e ha battuto in finale il giapponese Hiro10, imponendosi nella più importante competizione internazionale di breaking uno contro uno.",
+      "context": "Questa vittoria segna un traguardo storico per il breaking italiano in una delle competizioni più prestigiose al mondo. Il successo conferma la crescita del movimento nazionale in vista dei prossimi appuntamenti internazionali della disciplina.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/01/breaking-red-bull-bc-one-world-italiano-jet-leg-e-campione-del_af1c4ea7-59fe-40f2-83ee-68d09ac1f59c.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/1/78db5ac76c95a7a47cd35497685b217b.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/01/breaking-red-bull-bc-one-world-italiano-jet-leg-e-campione-del_af1c4ea7-59fe-40f2-83ee-68d09ac1f59c.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha vinto il titolo mondiale maschile di breaking alla Red Bull BC One World Final 2026?",
+          "options": [
+            "L'italiano B-Boy Jet Leg",
+            "Il francese B-Girl Syssy",
+            "Il giapponese Hiro10",
+            "Il canadese Phil Wizard"
+          ],
+          "answer": 0,
+          "explanation": "L'italiano Simone Arasi, noto come B-Boy Jet Leg, ha conquistato il titolo mondiale 2026 battendo in finale il giapponese Hiro10."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-02-7"
+    },
+    {
+      "category": "storia",
+      "tag": "2 dicembre 1942",
+      "title": "La prima reazione nucleare a catena di Enrico Fermi",
+      "summary": "Il 2 dicembre 1942, sotto la guida del fisico Enrico Fermi, un gruppo di ricerca attiva all'Università di Chicago ha realizzato la prima reazione nucleare a catena auto-sostenuta della storia. L'esperimento, rientrante nel Progetto Manhattan, è stato comunicato al presidente statunitense Franklin D. Roosevelt attraverso il celebre messaggio in codice che annunciava lo sbarco del navigatore italiano nel nuovo mondo.",
+      "context": "Questo esperimento ha aperto la strada all'era atomica e alla costruzione delle prime armi nucleari durante la seconda guerra mondiale. Ha trasformato la fisica teorica in una tecnologia militare e energetica dalle conseguenze globali senza precedenti.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Progetto_Manhattan"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/1280px-Enrico_Fermi_1943-49.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Enrico_Fermi_1943-49.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Dove è stata realizzata la prima reazione nucleare a catena guidata da Enrico Fermi?",
+          "options": [
+            "Presso il dipartimento del commercio a Washington",
+            "Nei laboratori di Los Alamos nel Nuovo Messico",
+            "All'Università di Berkeley in California",
+            "Sotto le lavanderie di Stagg Field all'Università di Chicago"
+          ],
+          "answer": 3,
+          "explanation": "L'esperimento storico si è svolto il 2 dicembre 1942 sotto le lavanderie di Stagg Field all'Università di Chicago."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-02-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Mstislav Mstislavič",
+      "title": "Il principe dimenticato che fu l'unico 'gran principe' anomalo",
+      "summary": "Mstislav Mstislavič, vissuto tra il XII e il XIII secolo e noto come l'Audace, fu un principe della Rus' di Kiev capace di scalare le gerarchie familiari grazie alle sue doti militari e politiche. Divenne principe di Novgorod e di Galizia, sconfiggendo i rivali nella battaglia del fiume Lipica. Fu l'unico sovrano non attivo a Kiev a essere definito dalle fonti 'gran principe', pur subendo una dura sconfitta contro i mongoli nel 1223.",
+      "context": "Mstislav visse durante la frammentazione politica della Rus' di Kiev, un periodo caratterizzato da intensi conflitti dinastici tra i vari rami della stirpe dei Rjurikidi e dalla crescente pressione di popolazioni esterne come i mongoli. La sua figura riflette la complessità e la fluidità delle alleanze medievali orientali.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Mstislav_Mstislavi%C4%8D"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/%D0%9C%D1%81%D1%82%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A3%D0%B4%D0%B0%D1%82%D0%BD%D1%8B%D0%B9.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:%D0%9C%D1%81%D1%82%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A3%D0%B4%D0%B0%D1%82%D0%BD%D1%8B%D0%B9.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo il principe Mstislav Mstislavič si distingue in modo unico nelle fonti medievali?",
+          "options": [
+            "Fu l'unico sovrano non attivo a Kiev a essere definito gran principe",
+            "Fu il primo sovrano a sconfiggere definitivamente i mongoli",
+            "Riuscì a unificare pacificamente tutti i principati russi",
+            "Regnò ininterrottamente su Kiev per oltre cinquant'anni"
+          ],
+          "answer": 0,
+          "explanation": "Mstislav fu l'unico sovrano non attivo a Kiev o nella capitale dinastica ad essere definito 'gran principe' dalle fonti medievali."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-02-9"
+    }
+  ]
+}
