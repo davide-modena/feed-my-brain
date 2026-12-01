@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:34:51.731Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Kim Jong-un in visita di Stato in Cina su invito di Xi",
+      "summary": "Il leader nordcoreano Kim Jong-un è arrivato a Pechino su invito del presidente cinese Xi Jinping, in quella che è la prima visita di Stato di un rappresentante di Pyongyang in Cina dal 1982. Accompagnato dalla moglie Ri Sol-ju e da alti funzionari, ha incontrato Xi per discutere relazioni bilaterali e questioni di interesse comune, definendo il rapporto in una “nuova fase storica”.",
+      "context": "Questa visita segna un rafforzamento dei legami tra Cina e Corea del Nord, con implicazioni per la sicurezza regionale e per le dinamiche tra le potenze occidentali e la zona asiatica.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/maratona/2026/12/cina-corea-del-nord-kim-jong-un-in-visita-di-stato-su-invito-di-xi-bfa71008-11a6-438a-a9e8-dcf95a1d08dd.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/06/07/1780816720621_rainewsdaddeededeaaf.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/maratona/2026/12/cina-corea-del-nord-kim-jong-un-in-visita-di-stato-su-invito-di-xi-bfa71008-11a6-438a-a9e8-dcf95a1d08dd.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la caratteristica principale della visita di Kim Jong-un in Cina?",
+          "options": [
+            "È stata una visita culturale",
+            "È stata organizzata da un organismo internazionale",
+            "È la prima visita di Stato dal 1982",
+            "È avvenuta senza la moglie"
+          ],
+          "answer": 2,
+          "explanation": "La notizia sottolinea che è la prima visita di Stato di un leader nordcoreano in Cina dal 1982."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-01-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Inflazione italiana stabile al 5,5% a novembre",
+      "summary": "L'Istat ha comunicato che l'inflazione in Italia si è mantenuta al 5,5% su base annua a novembre 2026, con un lieve calo mensile dello 0,3%. I prezzi dei beni energetici e degli alimenti non lavorati continuano a salire, portando il costo del carrello della spesa al 2,6%. Al contempo, i prezzi dei servizi rallentano. La fiducia dei consumatori aumenta, mentre quella delle imprese cala a causa della contrazione degli ordini e delle preoccupazioni sull'occupazione.",
+      "context": "L'elevata inflazione erosa il potere d'acquisto delle famiglie, rendendo cruciali le politiche di sostegno al reddito. La divergenza tra ottimismo dei consumatori e pessimismo delle imprese segnala un rallentamento dell'attività produttiva, con rischi per la stabilità economica futura.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/inflazione-novembre-conferma-55-volano-prezzi-energia-e-cibo-cappuccio-afacce7a-b4ea-4d6d-a12a-f8a239259f01.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/01/1796084265139_son_cappuccio_su_inflazione.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/video/2026/12/inflazione-novembre-conferma-55-volano-prezzi-energia-e-cibo-cappuccio-afacce7a-b4ea-4d6d-a12a-f8a239259f01.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato l'andamento dell'inflazione italiana a novembre 2026 rispetto all'anno precedente?",
+          "options": [
+            "È rimasta invariata al 3,8%",
+            "È salita al 6,1%",
+            "Si è confermata al 5,5%",
+            "È scesa al 4,2%"
+          ],
+          "answer": 2,
+          "explanation": "Le stime preliminari Istat indicano un'inflazione annua stabile al 5,5%."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-01-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Anthropic annuncia la capacità del suo modello di violare la crittografia",
+      "summary": "L'azienda di intelligenza artificiale Anthropic si prepara ad annunciare che il suo modello linguistico Claude è riuscito a violare lo standard di crittografia ML-KEM. Sviluppato per resistere ai futuri computer quantistici, lo standard è promosso dall'Istituto nazionale di standard e tecnologia degli Stati Uniti. Gli esperti precisano che la scoperta non ha implicazioni immediate sulla crittografia classica attuale.",
+      "context": "La capacità dell'intelligenza artificiale di risolvere problemi complessi in matematica e crittografia solleva interrogativi sulla sicurezza futura dei dati. Monitorare l'evoluzione di questi modelli aiuta a comprendere la necessità di nuove contromisure crittografiche.",
+      "sources": [
+        {
+          "name": "AOL",
+          "url": "https://www.aol.com/articles/artificial-intelligence-giant-reportedly-set-221148000.html"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/11/30/not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success/"
+        }
+      ],
+      "image": {
+        "url": "https://hermes.media.transform.aol.com/a0061ddfe7ec03b6b68be7368ada3c5143427569/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/30/15335fc4-6c35-3d6c-abee-9a2b390df562/34b67212-5483-4395-8462-0750b556195a.jpg",
+        "credit": "AOL",
+        "link": "https://www.aol.com/articles/artificial-intelligence-giant-reportedly-set-221148000.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale standard di crittografia è riuscito a violare il modello di Anthropic?",
+          "options": [
+            "SHA-256",
+            "ML-KEM",
+            "RSA-2048",
+            "AES-256"
+          ],
+          "answer": 1,
+          "explanation": "Il modello Claude di Anthropic ha violato lo standard ML-KEM progettato per la resistenza quantistica."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-01-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "La colonna sonora di GTA 6 debutta al primo posto della Billboard 200",
+      "summary": "L'album musicale del videogioco Grand Theft Auto 6 è diventato la prima colonna sonora di un videogioco a raggiungere il primo posto nella classifica Billboard 200. L'album, che include trentaquattro tracce con artisti come Travis Scott, Lana Del Rey e Dua Lipa, ha ottenuto questo risultato per la settimana terminata il ventisei novembre, registrando vendite record.",
+      "context": "Questo traguardo dimostra come la musica nei videogiochi sia ormai un fenomeno culturale di massa capace di competere direttamente con le uscite discografiche tradizionali. In futuro, le colonne sonore videoludiche potrebbero avere un peso commerciale sempre maggiore.",
+      "sources": [
+        {
+          "name": "HipHopWired",
+          "url": "https://hiphopwired.com/3069801/grand-theft-auto-the-album-tops-billboard-chart-detaiuls/"
+        }
+      ],
+      "image": {
+        "url": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/11/17951902489197.png?strip=all&quality=85&w=1680&crop=0,0,100,960px",
+        "credit": "HipHopWired",
+        "link": "https://hiphopwired.com/3069801/grand-theft-auto-the-album-tops-billboard-chart-detaiuls/"
+      },
+      "quiz": [
+        {
+          "question": "Quale record ha stabilito la colonna sonora di Grand Theft Auto 6?",
+          "options": [
+            "È la prima colonna sonora composta interamente da un solo artista",
+            "È l'album più venduto di tutti i tempi in formato digitale",
+            "È il disco più costoso mai prodotto per un videogioco",
+            "È la prima colonna sonora di un videogioco a raggiungere il primo posto nella Billboard 200"
+          ],
+          "answer": 3,
+          "explanation": "L'album musicale del gioco ha fatto la storia diventando la prima colonna sonora di un videogioco a debuttare in cima alla classifica Billboard 200."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-01-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Un simulatore quantistico del MIT mostra particelle mai viste prima",
+      "summary": "Un esperimento condotto al Massachusetts Institute of Technology mostra l'osservazione sperimentale delle paraparticelle, una terza classe oltre a bosoni e fermioni. Utilizzando un simulatore quantistico con 16 qubit superconduttori disposti a scala, i ricercatori hanno verificato un modello matematico recente, evidenziando un comportamento particellare basato su un grado di libertà interno non locale.",
+      "context": "Questa osservazione supera la classica divisione tra bosoni e fermioni nella fisica delle particelle. Confermare modelli teorici complessi tramite simulatori quantistici avanzati apre nuove strade per studiare stati della materia finora solo ipotizzati.",
+      "sources": [
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/meccanica-quantistica-simulatore-particelle-mai-viste-prima-studio/"
+        }
+      ],
+      "image": {
+        "url": "https://www.galileonet.it/wp-content/uploads/2026/11/dynamic-wang-ERdTJQTtsbE-unsplash-scaled.jpg",
+        "credit": "Galileo",
+        "link": "https://www.galileonet.it/meccanica-quantistica-simulatore-particelle-mai-viste-prima-studio/"
+      },
+      "quiz": [
+        {
+          "question": "Quale nuova classe di particelle è stata osservata nel simulatore quantistico del MIT?",
+          "options": [
+            "I fotoni liberi",
+            "Le paraparticelle",
+            "I leptoni",
+            "I quark pesanti"
+          ],
+          "answer": 1,
+          "explanation": "L'esperimento ha dimostrato l'osservazione sperimentale delle paraparticelle, una terza classe oltre a bosoni e fermioni."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-01-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Accordo STMicroelectronics al Mimit",
+      "summary": "Il ministero delle Imprese e del Made in Italy ha ospitato la firma di un accordo quadro da 9,7 miliardi di euro per STMicroelectronics, valido fino al 2034. L'intesa, che prevede oltre duemila nuovi posti di lavoro e nessuna uscita forzata, coinvolge azienda, sindacati, ministero ed enti locali di Lombardia e Sicilia. Al centro del piano ci sono il potenziamento del sito di Agrate, il nuovo campus di Catania e un centro di ricerca a Cornaredo.",
+      "context": "L'accordo rafforza la produzione di semiconduttori in Italia sfruttando anche i fondi europei del Chips Act. La capacità di produrre chip avanzati è strategica per la catena di fornitura tecnologica europea, riducendo la dipendenza dai mercati asiatici e americani.",
+      "sources": [
+        {
+          "name": "Il Sole 24 Ore",
+          "url": "https://www.ilsole24ore.com/art/stm-firmato-l-accordo-mimit-piano-97-miliardi-fino-2034-AJWUmTXC"
+        }
+      ],
+      "image": {
+        "url": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/01/Immagini/Ritagli/Operatore%20in%20camera%20bianca-U20042850880Loz-1440x752@IlSole24Ore-Web.png?r=1170x507",
+        "credit": "Il Sole 24 Ore",
+        "link": "https://www.ilsole24ore.com/art/stm-firmato-l-accordo-mimit-piano-97-miliardi-fino-2034-AJWUmTXC"
+      },
+      "quiz": [
+        {
+          "question": "A quanto ammonta il valore complessivo del piano industriale previsto dall'accordo firmato al Mimit?",
+          "options": [
+            "Circa 20 miliardi di euro",
+            "Circa 5,1 miliardi di euro",
+            "Circa 1,5 miliardi di euro",
+            "Circa 9,7 miliardi di euro"
+          ],
+          "answer": 3,
+          "explanation": "L'accordo quadro firmato al ministero prevede investimenti complessivi per circa 9,7 miliardi di euro fino al 2034."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-01-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Ryan Gosling nel primo trailer di Star Wars: Starfighter",
+      "summary": "Disney ha pubblicato il primo trailer di Star Wars: Starfighter, diretto da Shawn Levy e in uscita la prossima estate. Il film vede Ryan Gosling nei panni di un pilota ribelle di nome Kade Auberon. La storia si svolge dopo gli eventi del 2019 e presenta nuovi personaggi e luoghi, tra cui un bambino sensibile alla Forza protetto da Auberon. Nel cast figurano anche Amy Adams, Mia Goth, Matt Smith e Aaron Pierre.",
+      "context": "Questo film rappresenta un tentativo di rinnovamento per la saga di Star Wars, allontanandosi dai vecchi personaggi per esplorare un universo in ricostruzione. È importante per capire la nuova direzione cinematografica che Lucasfilm intende seguire nei prossimi anni.",
+      "sources": [
+        {
+          "name": "The Guardian Film",
+          "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/eb5cd0610885c9eba34a99e1fd0e55f6c09c8de8/338_0_1670_1336/master/1670.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=61e9645ba01a27be62a172e6bc80e113",
+        "credit": "The Guardian Film",
+        "link": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling"
+      },
+      "quiz": [
+        {
+          "question": "Chi interpreta il protagonista Kade Auberon nel film Star Wars: Starfighter?",
+          "options": [
+            "Pedro Pascal",
+            "Matt Smith",
+            "Adam Driver",
+            "Ryan Gosling"
+          ],
+          "answer": 3,
+          "explanation": "Ryan Gosling interpreta il pilota ribelle Kade Auberon nel nuovo film diretto da Shawn Levy."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-01-6"
+    },
+    {
+      "category": "storia",
+      "tag": "1 dicembre 1959",
+      "title": "Firmato il Trattato Antartico per la ricerca scientifica",
+      "summary": "Dodici nazioni hanno firmato a Washington il Trattato Antartico per destinare il continente a riserva scientifica e vietare ogni attività militare. L'accordo stabilisce che l'Antartide sia utilizzata solo per scopi pacifici, bloccando le rivendicazioni territoriali e vietando test nucleari e depositi radioattivi.",
+      "context": "Questo accordo ha congelato le dispute territoriali durante la guerra fredda, creando un modello unico di cooperazione internazionale e smilitarizzazione scientifica. Ha lasciato in eredità una gestione globale della regione basata sulla ricerca condivisa e sulla trasparenza.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Trattato_Antartico"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flag_of_the_Antarctic_Treaty.svg/1280px-Flag_of_the_Antarctic_Treaty.svg.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Flag_of_the_Antarctic_Treaty.svg"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il principale obiettivo del Trattato Antartico firmato nel 1959?",
+          "options": [
+            "Sfruttare le risorse minerarie del continente",
+            "Destinare l'Antartide a scopi pacifici e scientifici vietando le attività militari",
+            "Suddividere il territorio in parti uguali tra Stati Uniti e Unione Sovietica",
+            "Creare una base militare congiunta per la ricerca spaziale"
+          ],
+          "answer": 1,
+          "explanation": "Il trattato stabilisce che l'Antartide sia usata solo per scopi pacifici e di ricerca scientifica, vietando attività e basi militari."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-01-7"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Campagne germanico-sarmatiche di Costantino",
+      "title": "Quando un inseguimento militare scatenò una guerra civile",
+      "summary": "Nel 323 un esercito di Goti oltrepassò il Danubio per devastare i territori romani di Mesia inferiore e Tracia. L'imperatore Costantino I decise di inseguirli e attaccarli, ma lo fece sconfinando in un'area dell'impero che non era di sua competenza, bensì del collega Licinio. Questo attacco sul territorio altrui fece scoppiare la fase finale della guerra civile tra i due augusti, culminata con la sconfitta di Licinio e l'ascesa di Costantino a unico imperatore romano.",
+      "context": "Nel basso impero romano la divisione del potere tra diversi augusti creava frequenti tensioni territoriali e giurisdizionali. La gestione delle frontiere richiedeva interventi rapidi che spesso scavalcavano i confini politici interni, trasformando le operazioni di difesa contro i barbari in pretesti per conflitti di potere.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Campagne_germanico-sarmatiche_di_Costantino"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Statua_di_Costantino_ai_musei_capitolini.jpg/1280px-Statua_di_Costantino_ai_musei_capitolini.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Statua_di_Costantino_ai_musei_capitolini.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Perché l'intervento di Costantino contro i Goti nel 323 scatenò la guerra civile con Licinio?",
+          "options": [
+            "Perché Costantino aveva attaccato i Goti sconfinando in un territorio di competenza di Licinio",
+            "Perché i Goti erano alleati personali di Licinio",
+            "Perché Costantino si era rifiutato di pagare un tributo a Licinio",
+            "Perché Licinio voleva conquistare la Britannia"
+          ],
+          "answer": 0,
+          "explanation": "Costantino attaccò i Goti all'interno della provincia romana governata da Licinio, violando la sua sfera di giurisdizione e innescando il conflitto definitivo."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-01-8"
+    }
+  ]
+}
