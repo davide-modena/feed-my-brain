@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:30:36.283Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Attacchi dei coloni contro le chiese in Cisgiordania",
+      "summary": "Durante la notte tra lunedì e martedì tre chiese palestinesi in Cisgiordania – due cattoliche a Taybeh e Aboud e il monastero ortodosso di San Caritone – sono state incendiate e vandalizzate da coloni israeliani. Il primo ministro Benjamin Netanyahu e altri membri del governo hanno definito gli atti vergognosi, hanno lanciato un’operazione contro sei avamposti coloni e stanziato 340 000 dollari per il restauro della chiesa più danneggiata.",
+      "context": "Gli attacchi evidenziano l’escalation della violenza dei coloni contro i cristiani palestinesi e hanno spinto il governo israeliano a una rara condanna pubblica, segnando un possibile cambiamento di politica verso gli insediamenti illegali.",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/notizie/francesca-gnetti/2026/12/04/coloni-chiese-cisgiordania"
+        }
+      ],
+      "image": {
+        "url": "https://media.internazionale.it/images/2026/12/02/365326-hd.jpg",
+        "credit": "Internazionale",
+        "link": "https://www.internazionale.it/notizie/francesca-gnetti/2026/12/04/coloni-chiese-cisgiordania"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stata la risposta principale del governo israeliano agli attacchi dei coloni contro le chiese in Cisgiordania?",
+          "options": [
+            "Chiusura delle chiese",
+            "Sostegno ai coloni",
+            "Condanna pubblica e operazione contro avamposti coloni",
+            "Nessuna azione concreta"
+          ],
+          "answer": 2,
+          "explanation": "Il governo ha condannato gli atti, ha avviato un'operazione contro sei avamposti coloni e ha destinato fondi per il restauro della chiesa di Taybeh."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-04-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Assolti Amara e Armanna nel caso di falso complotto all'Eni",
+      "summary": "I giudici hanno assolto Amara e Armanna dall'accusa di associazione a delinquere. La sentenza riguarda il caso del cosiddetto falso complotto all'Eni, un'inchiesta che li vedeva imputati per aver presuntamente organizzato un'attività illecita. L'esito del processo ha chiarito la posizione dei due imputati, chiudendo questo specifico capitolo giuridico.",
+      "context": "La sentenza pone fine a un procedimento penale che ha destato attenzione per le accuse di organizzazione criminale legate al gruppo petrolifero Eni. L'assoluzione dall'accusa principale di associazione a delinquere è un punto di svolta per gli imputati, sebbene il caso possa avere implicazioni legali o reputazionali residue.",
+      "sources": [
+        {
+          "name": "Repubblica",
+          "url": "https://milano.repubblica.it/cronaca/2026/12/03/news/falso_complotto_eni_assolti_amara_armanna_depistaggio_associazione_a_delinquere-425769487/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/localirep/img/rep-milano/2026/12/03/164656078-73c6c757-4afb-4e47-886d-b8c96daf7f3a.jpg",
+        "credit": "Repubblica",
+        "link": "https://milano.repubblica.it/cronaca/2026/12/03/news/falso_complotto_eni_assolti_amara_armanna_depistaggio_associazione_a_delinquere-425769487/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Da quale specifica accusa sono stati assolti Amara e Armanna?",
+          "options": [
+            "Frode fiscale",
+            "Associazione a delinquere",
+            "Corruzione",
+            "Diffamazione"
+          ],
+          "answer": 1,
+          "explanation": "Il materiale specifica che l'assoluzione riguarda l'accusa di associazione a delinquere."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-04-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Big tech chiedono l'adozione urgente della crittografia post-quantum",
+      "summary": "OpenAI, Anthropic, Cloudflare e Google hanno lanciato un appello urgente per adottare la crittografia post-quantum. La mossa segue settimane di voci secondo cui le aziende di intelligenza artificiale stessero trattenendo scoperte crittografiche che potrebbero minare la sicurezza di Internet. L'obiettivo è prepararsi a tempo per proteggere i dati da future minacce computazionali.",
+      "context": "La transizione alla crittografia post-quantum è complessa e richiede aggiornamenti infrastrutturali globali. Gli esperti temono che l'avanzamento dell'intelligenza artificiale possa accelerare la capacità di decifrare gli attuali standard di sicurezza, rendendo la migrazione una priorità immediata per governi e aziende.",
+      "sources": [
+        {
+          "name": "The Economist",
+          "url": "https://www.economist.com/science-and-technology/2026/12/01/artificial-intelligence-is-coming-for-cryptography"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.sky.com/video/are-you-scared-about-artificial-intelligence-breaking-encryption-13619755"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la motivazione principale dietro l'appello urgente delle big tech?",
+          "options": [
+            "Ridurre i costi energetici dei data center",
+            "Prepararsi a minacce alla sicurezza legate all'intelligenza artificiale",
+            "Sostituire i server obsoleti con hardware più veloce",
+            "Standardizzare i protocolli di comunicazione tra aziende"
+          ],
+          "answer": 1,
+          "explanation": "Le aziende temono che l'IA possa compromettere la crittografia attuale, rendendo necessaria l'adozione di standard post-quantum."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-04-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Sauce Walka arrestato con accuse federali di traffico di esseri umani",
+      "summary": "Il rapper di Houston, noto come Sauce Walka, il cui vero nome è Albert Walker Mondane, è stato arrestato mercoledì sera, 2 dicembre 2026, a Wichita Falls, Texas. L'arresto è stato effettuato da agenti della Texas Department of Public Safety su ordine dell'FBI di Houston. Le autorità lo hanno messo sotto custodia con accuse federali di traffico di esseri umani.",
+      "context": "L'arresto di un artista popolare su accuse federali di traffico di esseri umani attira l'attenzione su possibili legami tra il mondo della musica rap e attività criminali. Sarà importante monitorare gli sviluppi giudiziari e le eventuali ripercussioni sulla sua carriera.",
+      "sources": [
+        {
+          "name": "ABC13 Houston on MSN",
+          "url": "https://www.msn.com/en-us/news/other/houston-rapper-sauce-walka-arrested-on-federal-traffic-human-trafficking-charges-fbi-says/ar-AA2iObnS"
+        },
+        {
+          "name": "primetimer",
+          "url": "https://www.primetimer.com/news/what-are-the-charges-against-sauce-walka-details-explored-as-houston-rapper-on-federal-hold-in-wichita-county"
+        },
+        {
+          "name": "EverythingLubbock.com on MSN",
+          "url": "https://www.msn.com/en-us/news/other/texas-rapper-sauce-walka-arrested-on-federal-charges-in-wichita-falls/ar-AA2iODrh"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-sauce-walka-federal-jail.jpg?format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/sauce-walka-federal-human-trafficking-charges/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'accusa federale che ha portato all'arresto di Sauce Walka?",
+          "options": [
+            "Traffico di esseri umani",
+            "Traffico di armi",
+            "Frode fiscale",
+            "Traffico di droga"
+          ],
+          "answer": 0,
+          "explanation": "L'arresto è stato effettuato per accuse federali di traffico di esseri umani, come indicato dalle comunicazioni dell'FBI."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-04-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Prima immagine della Nebulosa Africa da MeerKat+",
+      "summary": "Il 4 dicembre 2026 il South African Radio Astronomy Observatory, con Max‑Planck‑Gesellschaft e INAF, ha presentato la prima immagine prodotta dal progetto MeerKat+, ottenuta a settembre 2026 in 5,4 ore di osservazione a 2,4 GHz. L’immagine mostra la Nebulosa Africa (nota anche come nebulosa di Circinus X‑1), il resto di una supernova, con una risoluzione e profondità senza precedenti e rivela strutture dettagliate vicino al nucleo neutronico.",
+      "context": "L’immagine dimostra il potenziale di MeerKat+ per la radioastronomia, offrendo dettagli mai visti di un resto di supernova nella Via Lattea e aprendo nuove indagini sui getti di una stella di neutroni.",
+      "sources": [
+        {
+          "name": "INAF Media",
+          "url": "https://www.media.inaf.it/2026/12/03/inaugurazione-meerkat-extension-sudafrica/"
+        }
+      ],
+      "image": {
+        "url": "https://www.media.inaf.it/wp-content/uploads/2026/12/Figura-1_bis-scaled.png",
+        "credit": "INAF Media",
+        "link": "https://www.media.inaf.it/2026/12/03/inaugurazione-meerkat-extension-sudafrica/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il principale risultato della prima immagine prodotta da MeerKat+?",
+          "options": [
+            "Un'immagine in infrarosso del centro della Via Lattea",
+            "Una mappa della distribuzione di gas nell'Universo",
+            "La scoperta di una nuova galassia",
+            "La migliore immagine radio della Nebulosa Africa"
+          ],
+          "answer": 3,
+          "explanation": "La notizia sottolinea che l’immagine è la più profonda e ad alta risoluzione mai realizzata della Nebulosa Africa."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-04-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Jensen Huang accusato al Senato USA per scandalo spionaggio",
+      "summary": "Il CEO di Nvidia, Jensen Huang, ha testimoniato davanti al Senato degli Stati Uniti, dove è stato accusato di aver compromesso la sicurezza nazionale. I senatori gli hanno contestato di aver mentito riguardo a una relazione con una presunta spia cinese e alla possibile diversione di chip avanzati verso la Cina, in violazione delle leggi sull'esportazione. Huang ha negato qualsiasi intenzione di frode, ammettendo però di aver sottovalutato l'impatto geopolitico della sua azienda.",
+      "context": "L'episodio tocca nervi scoperti nell'industria tecnologica globale, dove i semiconduttori sono risorse strategiche. La vicenda evidenzia i rischi di sicurezza legati alla dipendenza da fornitori chiave per l'intelligenza artificiale e mette in luce le tensioni tra interessi aziendali e controlli governativi sugli export di tecnologia sensibile.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+        },
+        {
+          "name": "Money.it",
+          "url": "https://www.money.it/jensen-huang-senato-chip-nvidia-contrabbandati-cina-warren"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/60932ad79233b705c18b1ed85ab5eeeb5cc8d67a/673_390_2731_2186/master/2731.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=317a4ab6d1cf10e69806a292a3be1bd4",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+      },
+      "quiz": [
+        {
+          "question": "Quale accusa principale hanno mosso i senatori a Jensen Huang durante l'audizione?",
+          "options": [
+            "Di aver mentito su una relazione e sulla sicurezza dei chip",
+            "Di aver venduto azioni Nvidia a investitori cinesi",
+            "Di aver rifiutato di pagare le tasse negli Stati Uniti",
+            "Di aver licenziato dipendenti per motivi politici"
+          ],
+          "answer": 0,
+          "explanation": "I senatori lo hanno accusato di aver mentito riguardo alla sua relazione con una presunta spia e di aver messo a rischio la sicurezza nazionale permettendo la possibile diversione di chip verso la Cina."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-04-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Nanni Moretti torna al cinema con Succederà questa notte",
+      "summary": "Nanni Moretti torna in sala con Succederà questa notte, commedia drammatica tratta dalla raccolta Legami di Eshkol Nevo, autore già adattato nel 2021 con Tre Piani. Protagonisti Louis Garrel e Jasmine Trinca nei panni di due persone che si desiderano senza incontrarsi mai al momento giusto. Presentato in concorso all'ultima Mostra di Venezia, il film è prodotto da Fandango, Rai Cinema e Scacher Film ed esce giovedì 3 dicembre in 450 copie distribuite da 01 Distribution. Moretti accompagnerà l'uscita con incontri al pubblico a Roma.",
+      "context": "Moretti rilegge Nevo esplorando le mancate coincidenze amorose. La selezione a Venezia e l'ampia distribuzione confermano il peso dell'autore nel cinema italiano. Da monitorare l'accoglienza critica e l'esito al botteghino per un film che mescola registro intimo e corale.",
+      "sources": [
+        {
+          "name": "La Gazzetta dello Sport",
+          "url": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/03-12-2026/succedera-questa-notte-al-cinema-esce-il-nuovo-film-di-nanni-moretti/al-cinema.shtml"
+        }
+      ],
+      "image": {
+        "url": "https://dimages2.gazzettaobjects.it/files/og_thumbnail/uploads/2026/12/02/6b1050358cfc0.jpeg",
+        "credit": "La Gazzetta dello Sport",
+        "link": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/03-12-2026/succedera-questa-notte-al-cinema-esce-il-nuovo-film-di-nanni-moretti/al-cinema.shtml"
+      },
+      "quiz": [
+        {
+          "question": "Da quale opera letteraria è tratto il film 'Succederà questa notte'?",
+          "options": [
+            "Il romanzo 'La simmetria dei desideri'",
+            "Il romanzo 'Tre Piani'",
+            "Un soggetto originale di Moretti",
+            "La raccolta di racconti 'Legami'"
+          ],
+          "answer": 3,
+          "explanation": "Il film si ispira alla raccolta di racconti 'Legami' di Eshkol Nevo, stesso scrittore di 'Tre Piani' precedentemente adattato dal regista."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-04-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Juventus ai quarti di Coppa Italia: 2-1 al Sassuolo",
+      "summary": "La Juventus batte il Sassuolo 2-1 negli ottavi di finale di Coppa Italia e si qualifica per i quarti di finale. A Torino decidono i gol di Douglas Luiz all'11' con un tiro da fuori area e di Kolo Muani su calcio di rigore. I bianconeri affronteranno la vincente tra Roma e Verona.",
+      "context": "La vittoria rilancia la Juventus dopo l'eliminazione in Champions e l'errore di Kolo Muani a Como. Spalletti elogia la squadra, ora attesa dalla sfida di campionato contro il Bologna.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/coppa-italia-sassuolo-battuto-2-1-la-juventus-ai-quarti_a5fec188-d424-4185-ac9f-3374e6c6ef5d.html"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/coppa-italia/video/2026/12/03/juve-sassuolo-coppa-italia-gol-highlights-1145076"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/coppa-italia-spalletti-kolo-muani-ha-qualita-impressionanti_19da34e5-1815-4710-be40-98e3e9481587.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/3/71a21686e78c521732337fa87fd6ee60.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/coppa-italia-sassuolo-battuto-2-1-la-juventus-ai-quarti_a5fec188-d424-4185-ac9f-3374e6c6ef5d.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha segnato i gol della Juventus nella vittoria per 2-1 contro il Sassuolo in Coppa Italia?",
+          "options": [
+            "Vlahovic e Chiesa",
+            "Koopmeiners e Cambiaso",
+            "Douglas Luiz e Kolo Muani",
+            "McKennie e Yildiz"
+          ],
+          "answer": 2,
+          "explanation": "Douglas Luiz ha aperto le marcature all'11', Kolo Muani ha raddoppiato su rigore."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-04-7"
+    },
+    {
+      "category": "storia",
+      "tag": "4 dicembre 1942",
+      "title": "Istituito a Varsavia il Consiglio per l'assistenza agli ebrei",
+      "summary": "Il 4 dicembre 1942 a Varsavia, sotto occupazione nazista, viene istituito il Consiglio per l'assistenza agli ebrei (Żegota), succedendo al Comitato provvisorio fondato da Zofia Kossak-Szczucka e Wanda Krahelska-Filipowicz. L'organizzazione, unica in Europa sostenuta da un governo in esilio, opera clandestinamente per salvare migliaia di ebrei fornendo documenti falsi, cibo, rifugio e assistenza medica, nonostante la pena di morte per chi aiuta i perseguitati.",
+      "context": "Żegota ha rappresentato l'unica struttura statale clandestina in Europa occupata dedicata al salvataggio degli ebrei. Ha salvato migliaia di vite, inclusi 2.500 bambini grazie a Irena Sendler, lasciando un'eredità di resistenza civile e cooperazione interreligiosa sotto il terrore nazista.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/%C5%BBegota"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cosa rappresentava Żegota nella Polonia occupata dai nazisti?",
+          "options": [
+            "Un'agenzia nazista per il controllo della popolazione ebraica",
+            "Un comitato umanitario internazionale autorizzato dai tedeschi",
+            "L'unica organizzazione clandestina sostenuta da un governo in esilio per salvare gli ebrei",
+            "Un movimento di resistenza ebraica armata nel ghetto di Varsavia"
+          ],
+          "answer": 2,
+          "explanation": "Il materiale afferma che la Polonia fu l'unico paese con un'organizzazione clandestina fondata e sostenuta dal governo per aiutare gli ebrei."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-04-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Guido di Montfort",
+      "title": "Il nobile inglese che uccise il cugino in chiesa e finì nell'Inferno di Dante",
+      "summary": "Guido di Montfort, nobile inglese in esilio, uccise brutalmente il cugino Enrico d'Alemannia nella chiesa di San Silvestro a Viterbo durante il conclave del 1271. Nonostante la scomunica e l'orrore europeo, scontò solo quattro anni di carcere a Lecco, poi riprese a combattere per Carlo d'Angiò. Morì prigioniero a Messina nel 1291 dopo essere stato catturato dai ribelli dei Vespri siciliani. Dante lo condanna nel XII canto dell'Inferno tra i violenti immersi nel sangue.",
+      "context": "Il delitto avvenne in un momento critico per il papato, con la sede vacante più lunga della storia. La vicenda mostra come la violenza feudale e le alleanze politiche potessero prevalere sulla giustizia canonica, mentre la condanna dantesca ne fece un simbolo eterno della ferocia nobiliare.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Guido_di_Montfort"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/GuyMontfort.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:GuyMontfort.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Dopo aver ucciso il cugino Enrico d'Alemannia in una chiesa durante un conclave, quale fu la pena effettiva scontata da Guido di Montfort?",
+          "options": [
+            "Vent'anni di esilio in Terra Santa",
+            "La confisca di tutti i feudi nel Mezzogiorno",
+            "La condanna a morte eseguita a Viterbo",
+            "Quattro anni di reclusione al castello di Lecco"
+          ],
+          "answer": 3,
+          "explanation": "Nonostante la scomunica e la condanna morale europea, Guido fu imprigionato solo dal 1274 al 1278 a Lecco, per poi tornare al servizio di Carlo d'Angiò."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-04-9"
+    }
+  ]
+}
