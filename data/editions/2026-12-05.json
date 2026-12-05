@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:34:24.807Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Pilota salvato dopo l'abbattimento di un jet USA nello Stretto di Hormuz",
+      "summary": "Il pilota di un jet da combattimento statunitense abbattuto nello Stretto di Hormuz è stato recuperato e si trova in buone condizioni, ha confermato il comando centrale degli Stati Uniti (Centcom). L’incidente avviene mentre le forze statunitensi hanno anche neutralizzato un drone marino iraniano che tentava di deporre mine nella stessa zona. L’evento si inserisce nel più ampio conflitto in corso nella regione.",
+      "context": "Lo Stretto di Hormuz è una via marittima strategica per il petrolio globale; l’abbattimento del jet e il salvataggio del pilota evidenziano le tensioni tra Stati Uniti e Iran e la difficoltà di riaprire il tratto.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è lo stato di salute del pilota dopo il recupero?",
+          "options": [
+            "Morto",
+            "Non è stato localizzato",
+            "In buone condizioni",
+            "In condizioni critiche"
+          ],
+          "answer": 2,
+          "explanation": "Centcom ha dichiarato che il pilota è in buone condizioni."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-05-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Roma: corteo per difendere il Servizio sanitario nazionale",
+      "summary": "Sabato 5 dicembre 2026, a Roma si è tenuta una manifestazione per tutelare il Servizio sanitario nazionale. Ventotto sigle sindacali della sanità pubblica hanno organizzato un corteo che è partito alle 15 da Piazza Vittorio Emanuele II per arrivare a Via dei Fori Imperiali. I partecipanti chiedono al governo un cambio di rotta per evitare lo smantellamento del sistema di salute pubblica, definendolo una fondamentale infrastruttura sociale. All'evento ha preso parte anche Maurizio Landini, segretario generale della Cgil.",
+      "context": "La protesta evidenzia la preoccupazione per la sostenibilità e la qualità del sistema sanitario pubblico italiano. È un segnale di forte opposizione sindacale contro le politiche governative percepite come insufficienti o dannose per i servizi essenziali, richiedendo un impegno concreto da parte delle istituzioni.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/dopo-il-venerdi-nero-degli-scioperi-oggi-in-piazza-la-sanita-tutelare-il-servizio-pubblico-38b7b3c3-5d20-4c88-aa4b-2f89bea4bacc.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/04/1796386768853_rainewsbfbfaeddfbca.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/articoli/2026/12/dopo-il-venerdi-nero-degli-scioperi-oggi-in-piazza-la-sanita-tutelare-il-servizio-pubblico-38b7b3c3-5d20-4c88-aa4b-2f89bea4bacc.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual era l'obiettivo principale della manifestazione tenutasi a Roma il 5 dicembre 2026?",
+          "options": [
+            "Opporsi all'assunzione di nuovi medici specializzandi",
+            "Chiedere aumenti salariali immediati per il personale medico",
+            "Difendere il Servizio sanitario nazionale dallo smantellamento",
+            "Protestare contro la chiusura di specifici ospedali regionali"
+          ],
+          "answer": 2,
+          "explanation": "I manifestanti hanno chiesto un cambio di rotta per proteggere il Servizio sanitario nazionale, definito come una grande infrastruttura sociale a rischio."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-05-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "TSMC avvia costruzione quinto stabilimento in Arizona",
+      "summary": "TSMC ha posato la prima pietra del suo quinto impianto di produzione di chip in Arizona, a Phoenix. All'evento hanno partecipato il presidente Donald Trump e dirigenti di Apple, AMD, Broadcom e Qualcomm. L'azienda prepara la produzione di chip a 3 nanometri negli Stati Uniti, con inizio previsto nella seconda metà del 2027. Apple produrrà oltre 100 milioni di chip per i suoi dispositivi, mentre Qualcomm userà i processori per la serie Snapdragon X.",
+      "context": "L'evento segnala l'espansione della produzione di semiconduttori avanzati al di fuori di Taiwan, riducendo la dipendenza dalla supply chain asiatica. TSMC ha già investito 100 miliardi di dollari nella manifattura USA, consolidando la sua presenza strategica in un settore critico per la sicurezza tecnologica.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+      },
+      "quiz": [
+        {
+          "question": "Quale tecnologia di produzione sarà utilizzata per la prima volta negli Stati Uniti da TSMC?",
+          "options": [
+            "Processo a 1 nanometro",
+            "Processo a 3 nanometri",
+            "Processo a 5 nanometri",
+            "Processo a 7 nanometri"
+          ],
+          "answer": 1,
+          "explanation": "Il materiale specifica che TSMC si prepara a produrre chip utilizzando il processo a 3 nanometri per la prima volta negli Stati Uniti."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-05-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "YFN Lucci conquista il primo numero uno nella classifica rap di Billboard",
+      "summary": "Il 5 dicembre 2026 l'album ‘everything I said I am. / everything she said she is.’ di YFN Lucci è arrivato al primo posto nella classifica Top Rap Albums di Billboard, registrando 30 000 unità equivalenti nella prima settimana. Di queste, 28 000 provengono dallo streaming (28,4 milioni di riproduzioni) e 2 000 da vendite fisiche. Parallelamente, l'album si è piazzato al terzo posto nella classifica Top R&B/Hip-Hop Albums e al quattordicesimo nella classifica generale Billboard 200.",
+      "context": "Il risultato segna il primo numero uno di YFN Lucci dopo più di un decennio di carriera, dimostrando l'importanza dello streaming nella classifica rap e anticipando una possibile crescita della sua popolarità.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/yfn-lucci-scores-first-no-212659109.html"
+        }
+      ],
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/b0417dd22e3b6bb49f4a13c2e055453d4c117dd776aeb40e1a75787ba2cabbb8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Fac98f5baede594af49a2d19a1cc002d4.jpg",
+        "credit": "Yahoo",
+        "link": "https://www.yahoo.com/entertainment/music/new-albums/articles/yfn-lucci-scores-first-no-212659109.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato principale dell'album di YFN Lucci nella classifica rap di Billboard del 5 dicembre 2026?",
+          "options": [
+            "Primo posto nella Top Rap Albums",
+            "Secondo posto nella Top Rap Albums",
+            "Primo posto nella Top R&B/Hip-Hop Albums",
+            "Nessuna posizione nella classifica"
+          ],
+          "answer": 0,
+          "explanation": "L'album ha raggiunto il primo posto nella classifica Top Rap Albums di Billboard."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-05-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Cinque morti in un incendio al centro nucleare di Sarov",
+      "summary": "Nella serata del 3 dicembre 2026, un incendio durante lavori di manutenzione ha causato la morte di cinque dipendenti nel centro di ricerca nucleare di Sarov, in Russia. La struttura, parte del gruppo statale Rosatom, è uno dei principali siti per lo sviluppo di armi atomiche. Le autorità russe e l'Agenzia internazionale per l'energia atomica hanno riferito che l'episodio ha coinvolto un'area produttiva non nucleare. I livelli di radioattività sono risultati nella norma, senza rischi per l'ambiente o la popolazione circostante.",
+      "context": "Sarov è una città segreta, nota storicamente come Arzamas-16, dove fu sviluppata la prima bomba atomica sovietica. L'incidente ha riacceso l'attenzione sulla trasparenza e la sicurezza dei siti nucleari russi, pur in assenza di evidenze di contaminazione radioattiva.",
+      "sources": [
+        {
+          "name": "Focus",
+          "url": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni"
+        },
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/sarov-cose-il-centro-nucleare-russo-dove-e-avvenuto-lincidente/"
+        },
+        {
+          "name": "Virgilio",
+          "url": "https://www.virgilio.it/notizie/incidente-nel-centro-di-ricerca-nucleare-di-sarov-in-russia-5-morti-no-rischi-per-ambiente-e-popolazione-1801054"
+        }
+      ],
+      "image": {
+        "url": "https://www.focus.it/images/2026/12/05/sarov_1200x675.jpg",
+        "credit": "Focus",
+        "link": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni"
+      },
+      "quiz": [
+        {
+          "question": "Quale affermazione descrive correttamente l'incidente avvenuto a Sarov?",
+          "options": [
+            "Un incendio in un'area non nucleare ha causato cinque morti",
+            "Un attacco di droni ha provocato la fuga di radiazioni",
+            "Un'esplosione di una testata nucleare ha distrutto il centro",
+            "Un rilascio radioattivo ha contaminato l'area circostante"
+          ],
+          "answer": 0,
+          "explanation": "Le fonti confermano che si è trattato di un incendio in un impianto di produzione non nucleare che ha causato cinque vittime, senza rischi radiologici."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-05-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Stati Uniti: il mercato del lavoro delude, 6.000 posti persi a novembre",
+      "summary": "A novembre gli Stati Uniti hanno registrato una perdita netta di 6.000 posti di lavoro, il primo calo dal luglio precedente, smentendo le previsioni degli economisti che stimavano un aumento di 86.000 unità. Il tasso di disoccupazione è sceso leggermente al 4,0%, ma i dati di settembre e ottobre sono stati rivisti al ribasso per un totale di 78.000 posti in meno. L'aumento dei salari orari è rallentato al 3,0%, il ritmo più lento da maggio 2021.",
+      "context": "I dati arrivano poco prima della riunione finale della Federal Reserve per l'anno. Nonostante il rallentamento dell'occupazione, la banca centrale è attesa a un ulteriore rialzo dei tassi d'interesse per contrastare l'inflazione, stimata al 3,9% annualizzato a ottobre, spinta dai prezzi dell'energia.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cd2483beb58c1ea7f2024b9953dc3ccf",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+      },
+      "quiz": [
+        {
+          "question": "Quale era la previsione degli economisti per i nuovi posti di lavoro a novembre, prima della pubblicazione dei dati ufficiali?",
+          "options": [
+            "Un aumento di 86.000 posti",
+            "Un aumento di 144.000 posti",
+            "Una perdita di 6.000 posti",
+            "Un aumento di 76.000 posti"
+          ],
+          "answer": 0,
+          "explanation": "Il materiale specifica che gli economisti si aspettavano un guadagno di 86.000 posti, mentre i dati reali hanno mostrato una perdita di 6.000."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-05-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Sylvester Stallone riceverà il premio alla carriera dei Golden Globe",
+      "summary": "Sylvester Stallone riceverà il Cecil B. DeMille Award, lo storico premio alla carriera assegnato dai Golden Globe. L'attore sarà premiato durante la cerimonia televisiva \"Golden Eve\", che precederà la serata principale dei premi, in programma il 10 gennaio. Entrambi gli eventi andranno in onda su Cbs e Paramount+. Le candidature per le categorie competitive saranno invece annunciate lunedì 7 dicembre.",
+      "context": "I Golden Globe premiano cinema e televisione e sono considerati un indicatore fondamentale in vista degli Oscar. Il Cecil B. DeMille Award celebra da 75 anni le principali icone dello spettacolo internazionale.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/04/a-stallone-il-premio-cecil-b.-de-mille-alla-carriera-dei-golden-globe_ce73d91e-8659-454b-8868-da697ab6db77.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2024/3/18/884526b4b3f2c3195d8d71092caf4574.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/04/a-stallone-il-premio-cecil-b.-de-mille-alla-carriera-dei-golden-globe_ce73d91e-8659-454b-8868-da697ab6db77.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale riconoscimento riceverà Sylvester Stallone durante gli eventi legati ai Golden Globe?",
+          "options": [
+            "La presidenza onoraria della giuria internazionale",
+            "Il premio alla miglior regia dell'anno",
+            "Il premio come miglior attore protagonista",
+            "Il Cecil B. DeMille Award alla carriera"
+          ],
+          "answer": 3,
+          "explanation": "A Sylvester Stallone andrà il Cecil B. DeMille Award, il premio alla carriera assegnato dai Golden Globe."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-05-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Roma perde 1-0 contro il Bologna",
+      "summary": "La Roma ha subito la prima sconfitta in campionato, perdendo 1-0 contro il Bologna al Dall'Ara. Il gol dei felsinei è stato segnato da Nicolò Pobega al 44' con un tiro da fuori area. A fine primo tempo il Bologna ha avuto un rigore, parato dal portiere Skorupski. La Roma ha dovuto fare a meno di Wesley per un infortunio muscolare. L'allenatore Gasperini ha rimarcato le numerose occasioni sprecate.",
+      "context": "La sconfitta fa scendere la Roma al secondo posto con 33 punti, a due dalla Lazio e un punto davanti all'Inter, mentre il Bologna sale a 22 punti, avvicinandosi alla zona di lotta.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/prima-sconfitta-per-la-roma-in-campionato-ko-a-bologna_349b7a69-6717-4f36-b3cd-e526da14dcf4.html"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/il-rammarico-di-gasperini-abbiamo-sprecato-tante-occasioni_951343e3-c980-4ca3-a735-8070f2e43a01.html"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/gasperini-bologna-roma-intervista-video"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/4/dd7392b0aece265725f5424eb2a2db53.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/prima-sconfitta-per-la-roma-in-campionato-ko-a-bologna_349b7a69-6717-4f36-b3cd-e526da14dcf4.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato della partita tra Roma e Bologna?",
+          "options": [
+            "1-0 per il Bologna",
+            "2-1 per la Roma",
+            "1-0 per la Roma",
+            "0-0"
+          ],
+          "answer": 0,
+          "explanation": "Il Bologna ha vinto 1-0, grazie al gol di Pobega."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-05-7"
+    },
+    {
+      "category": "storia",
+      "tag": "5 dicembre 1994",
+      "title": "L'Ucraina cede le armi nucleari in cambio di garanzie di sicurezza",
+      "summary": "Il 5 dicembre 1994, l'Ucraina ha firmato il memorandum di Budapest, rinunciando alle armi nucleari ereditate dall'Unione Sovietica. In cambio, Russia, Stati Uniti, Regno Unito, Cina e Francia si sono impegnati a rispettare la sua sovranità e integrità territoriale. L'accordo ha permesso all'Ucraina di aderire al Trattato di non proliferazione nucleare, trasferendo le testate alla Russia.",
+      "context": "L'accordo ha ridotto la minaccia nucleare globale ma ha lasciato l'Ucraina dipendente da garanzie diplomatiche non vincolanti. La sua efficacia è stata messa in crisi dalle invasioni russe del 2014 e del 2022, che hanno violato gli impegni presi, sollevando dubbi sull'affidabilità delle promesse di sicurezza internazionali.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Memorandum_di_Budapest"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Presidents_after_signing_the_Trilateral_Statement%2C_Moscow%2C_1994.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Presidents_after_signing_the_Trilateral_Statement%2C_Moscow%2C_1994.png"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha ottenuto l'Ucraina in cambio della rinuncia alle armi nucleari?",
+          "options": [
+            "Aiuti economici diretti dalla Russia",
+            "Garanzie di sicurezza e rispetto dei confini",
+            "Il controllo operativo sulle testate nucleari",
+            "L'adesione immediata alla NATO"
+          ],
+          "answer": 1,
+          "explanation": "Il memorandum prevedeva che i firmatari rispettassero l'indipendenza, la sovranità e l'integrità territoriale dell'Ucraina."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-05-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Totò",
+      "title": "La finta malattia con cui Totò evitò la trincea",
+      "summary": "Durante la prima guerra mondiale, nel 1917, Totò venne destinato al fronte francese con il Regio Esercito. Alla stazione di Alessandria, allarmato dai racconti del comandante sui soldati con cui avrebbe dovuto viaggiare in treno, fu colto da malore: secondo varie fonti simulò un attacco epilettico per farsi ricoverare, evitando la partenza. Trasferito poi a Livorno, subì continui soprusi da un graduato, esperienza da cui nacque la sua celeberrima frase: «Siamo uomini o caporali?».",
+      "context": "La Grande Guerra mobilitò milioni di giovani italiani, costretti ad affrontare la dura vita militare e la rigidità gerarchica delle caserme. Quell'autoritarismo esasperato segnò profondamente l'immaginario di Totò, trasformandosi poi in una satira universale contro il potere ottuso e le angherie.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Tot%C3%B2"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/it/0/08/AntonioDeCurtisFoto.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:AntonioDeCurtisFoto.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Da quale esperienza nacque il celebre detto di Totò «Siamo uomini o caporali?»?",
+          "options": [
+            "Dalle dure critiche ricevute dai giornalisti per i suoi film",
+            "Dalla rivalità artistica con i capicomici del teatro di varietà",
+            "Dagli scontri con i precettori subiti durante gli anni di collegio",
+            "Dalle umiliazioni subite da un graduato durante il servizio militare"
+          ],
+          "answer": 3,
+          "explanation": "Il motto nacque a Livorno durante la prima guerra mondiale, a causa dei continui soprusi inflitti a Totò da un superiore dell'esercito."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-05-9"
+    }
+  ]
+}
