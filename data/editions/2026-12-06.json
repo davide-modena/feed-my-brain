@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:36:35.236Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Lo scandalo finanziario che scuote la Turchia di Erdoğan",
+      "summary": "In Turchia una serie di scandali finanziari sta indebolendo il governo di Recep Tayyip Erdoğan, già alle prese con forti proteste contro l'inflazione e il carovita. L'episodio più grave riguarda la holding Tera Group: una rete di oltre cento fondi ha orchestrato uno schema Ponzi gonfiando artificialmente il valore di titoli azionari. La frode ha travolto quasi mezzo milione di risparmiatori.",
+      "context": "La crisi economica e la perdita di potere d'acquisto aumentano la tensione sociale in Turchia verso le elezioni del 2028. Gli scandali che toccano il sistema di potere mettono a dura prova la tenuta politica del presidente Erdoğan.",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/notizie/alessandro-lubello/2026/12/05/scandalo-finanziario-erdogan-turchia"
+        }
+      ],
+      "image": {
+        "url": "https://media.internazionale.it/images/2026/12/02/365341-hd.jpg",
+        "credit": "Internazionale",
+        "link": "https://www.internazionale.it/notizie/alessandro-lubello/2026/12/05/scandalo-finanziario-erdogan-turchia"
+      },
+      "quiz": [
+        {
+          "question": "Quale meccanismo era alla base della maxi-truffa orchestrata da Tera Group?",
+          "options": [
+            "La manipolazione sistematica delle statistiche ufficiali sull'inflazione",
+            "Una speculazione al ribasso organizzata da banche d'affari internazionali",
+            "Un sistema di false fatturazioni legato ai pedaggi delle autostrade",
+            "Uno schema Ponzi basato su fondi che gonfiavano il valore di titoli azionari"
+          ],
+          "answer": 3,
+          "explanation": "La rete di fondi legata a Tera Group gonfiava il valore delle azioni per promettere rendite straordinarie, attirando risparmiatori all'interno di uno schema Ponzi."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-06-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Meloni promette 2,5 miliardi contro il caro bollette",
+      "summary": "Secondo quanto riferito da ANSA e Il Sole 24 ORE, la presidente del Consiglio Giorgia Meloni ha annunciato lo stanziamento di circa 2,5 miliardi di euro per contrastare l'aumento dei costi energetici. Parlando dal palco della manifestazione politica Atreju, la premier ha spiegato che le risorse potrebbero essere introdotte già prima di Natale. Durante l'intervento, Meloni ha inoltre rivendicato la compattezza della propria maggioranza e attaccato le forze di opposizione in vista delle future elezioni.",
+      "context": "L'intervento economico mira a limitare l'impatto dei costi dell'energia su famiglie e imprese con l'arrivo della stagione invernale. La misura si inserisce nel quadro degli equilibri di bilancio che il governo deve mantenere rispetto ai vincoli europei.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT1V5Y0FUWWNCbmU2cXJPVkVEZ3BTVjhJbnJVSWlBdU5oUmdnQndCd1VmWTJsQWNFZ0ItRjZGTjRsclNrdHN2aEk0SW5Nb0Z5LUZ4dlp5M1JvY0lvbk5sZUM3X3JtN3Y3djRXenBpUk1mSEVnOFUzTUpWc1RjOGdLemxCV3RveEtRbVBiZFdnODdQV1VnTC01QkV6b05CR2tiQThZekR4eWlkWUFhaVJpQTlKTm5HcmRUZ1dVMFNEeHA1ZEx6VEpCZDJaaU1YTVUxb2tMeUZGd2xRWlhUUXJYRzBvSS1kbng5NlVVTU5scGJROW0wOVY1YtIB_gFBVV95cUxQZGItMEFqaERfYUZyN2Z6dVVuM2ItakZTQXRXS0RwdVNmb2Nib2N2MWx4b2N6R2MtSi05SXNZSXJNQjZqckV5R3ZpQmZYLXdkX2FWa0Z1T3NzT2FzN2JkZ3Z1NFFwUS14b2h4TDlLdXNOWWs4X0NHdlZGcEstak1KRkw4aDhFZVJJbUs4N2JTeVVtWUpOVHlUeWZTUHV5UHZkMEZtOFJ5b29GOE5oRDUzOWNxRkJISVo0X1J3ZjZDQ09GMzZCMDZCa2tFLWZWaG9hR0U0M25wLXA4Q2lJWUdrYnJuR2gzdFVJSW9YdDNoVjhDdUlBY3RkaUVIOXF5QQ?oc=5"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnhUYVpKQkZEYlZadE9rUkVESjlvYXFHMkF2alJYUE5DSEVRQzRfMnJVVzFlNXl5ZzE0TUZRTld5YVZLSk9FVTZhbjlfRmJ3R3RkNnE1aHVDMTMtRE95cmtDWDBoWVZaRVJtR1NKdzBmT2ZjaG0tYXZjNnROakhjcFlRMEkyTTlPZTRaZDVXM3NPa0Zsam9IX2tEcEtiRHhUZ2VZZ3Vldi01U2FWN2VF?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/0bebd0991bb4123b91ededcc175f9a67.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html"
+      },
+      "quiz": [
+        {
+          "question": "A quale scopo principale sono destinati i 2,5 miliardi di euro annunciati da Giorgia Meloni?",
+          "options": [
+            "A sostenere la campagna elettorale a Milano",
+            "A reintrodurre il reddito di cittadinanza",
+            "A finanziare una nuova tassa di successione",
+            "A contrastare i rincari delle bollette energetiche"
+          ],
+          "answer": 3,
+          "explanation": "La presidente del Consiglio ha annunciato lo stanziamento di 2,5 miliardi di euro specificamente per mitigare il costo dell'energia per cittadini e imprese."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-06-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "La California impone alle aziende il diritto all'operatore umano",
+      "summary": "In California è stata approvata una legge che garantirà ai clienti il diritto di parlare con un operatore umano anziché con un risponditore automatico o un chatbot basato su intelligenza artificiale. A partire dal 2027, le aziende dovranno consentire questo passaggio, pena multe fino a cinquemila dollari per la prima violazione e diecimila per le successive. Il provvedimento ha superato la forte opposizione delle lobby tecnologiche e delle associazioni di banche e autonoleggi.",
+      "context": "Mentre altri Stati americani impongono soltanto di segnalare l'uso dell'intelligenza artificiale, la California è la prima a obbligare le aziende all'intervento umano tempestivo. Il provvedimento crea un precedente nel bilanciamento tra automazione aziendale e tutela dei consumatori.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa prevede la nuova legge approvata in California a partire dal 2027?",
+          "options": [
+            "La sostituzione di tutti i centralini telefonici con assistenti vocali",
+            "Una sanzione per i consumatori che rifiutano di parlare con i chatbot",
+            "Il divieto assoluto di impiegare l'intelligenza artificiale nel commercio",
+            "L'obbligo per le aziende di garantire il contatto con un operatore umano"
+          ],
+          "answer": 3,
+          "explanation": "La legge californiana impone alle aziende di consentire agli utenti di interagire con una persona reale, punendo le violazioni con multe progressive."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-06-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Drake batte i record con un concerto virtuale su Fortnite",
+      "summary": "Ieri il rapper canadese Drake ha tenuto un concerto virtuale all'interno di Fortnite, intitolato \"Out of Time\", che ha chiuso il settimo capitolo del videogioco. Durante l'evento è stato svelato che dietro il misterioso personaggio mascherato \"Captain X\" c'era proprio l'artista. Secondo la società produttrice Epic Games, oltre 19 milioni di giocatori contemporanei hanno assistito allo spettacolo, stabilendo un nuovo record mondiale per i concerti digitali.",
+      "context": "Fortnite integra regolarmente grandi eventi musicali nel proprio universo, dopo le precedenti esibizioni di artisti come Travis Scott ed Eminem. Questa collaborazione conferma come i videogiochi siano diventati canali promozionali di massa alternativi ai tour tradizionali per l'industria discografica.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/drake-fortnite-out-of-time-cr-epic-games-billboard-1800.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/"
+      },
+      "quiz": [
+        {
+          "question": "Quale primato ha raggiunto il concerto virtuale di Drake su Fortnite?",
+          "options": [
+            "È stato il primo evento musicale a pagamento mai trasmesso all'interno della piattaforma",
+            "Ha stabilito il record di durata consecutiva per una performance trasmessa in streaming",
+            "Ha segnato l'esordio assoluto di un'esibizione musicale nel videogioco di Epic Games",
+            "Ha registrato il record per i concerti digitali con oltre 19 milioni di utenti contemporanei"
+          ],
+          "answer": 3,
+          "explanation": "Con più di 19 milioni di partecipanti collegati nello stesso momento, l'evento ha fatto segnare il nuovo primato mondiale per i concerti virtuali."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-06-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "La glucosamina associata a una più rapida progressione dell'Alzheimer",
+      "summary": "Uno studio dell'Università della Florida ha collegato l'uso della glucosamina, un comune integratore per i dolori articolari, a un'accelerazione dell'Alzheimer. Analizzando le cartelle cliniche tra il 2012 e il 2024 insieme a esperimenti di laboratorio su tessuti cerebrali e topi, i ricercatori hanno rilevato che chi assume questo composto ha una probabilità più alta di passare dal declino cognitivo lieve alla demenza. La sostanza altererebbe il metabolismo del cervello.",
+      "context": "La glucosamina è ampiamente diffusa tra gli anziani per alleviare l'artrosi. Sebbene i risultati siano preliminari e richiedano conferme tramite sperimentazioni cliniche sull'uomo, la scoperta solleva dubbi sull'assunzione incontrollata di integratori da banco nei soggetti a rischio neurodegenerativo.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
+        "credit": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+      },
+      "quiz": [
+        {
+          "question": "Quale effetto imprevisto della glucosamina è emerso dallo studio?",
+          "options": [
+            "Un repentino aumento della pressione sanguigna",
+            "L'annullamento dei benefici contro i dolori da artrosi",
+            "Un peggioramento delle infiammazioni alle articolazioni",
+            "Una progressione più rapida dal declino cognitivo alla demenza"
+          ],
+          "answer": 3,
+          "explanation": "L'analisi ha associato l'uso di questo integratore per le articolazioni a una maggiore probabilità di accelerare il passaggio dal deterioramento cognitivo lieve alla demenza."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-06-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Verso un'intesa europea sull'euro digitale",
+      "summary": "Il Parlamento europeo e il Consiglio dell'Unione europea puntano a concludere a breve i negoziati sull'euro digitale. Tra i nodi principali da sciogliere c'è l'accesso universale alla futura moneta della Banca centrale europea, pensato per tutelare i soggetti esclusi dal sistema bancario a causa di sanzioni di Paesi terzi non riconosciute dall'Unione. Restano aperte anche questioni economiche, in particolare il tetto alle commissioni sui pagamenti e l'impatto sui piccoli esercenti.",
+      "context": "L'euro digitale mira a rafforzare la sovranità economica dell'Unione e a offrire un'alternativa pubblica ai circuiti di pagamento privati internazionali. La protezione dalle sanzioni estere è considerata strategica per evitare che decisioni esterne condizionino cittadini e istituzioni europee.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/6/5/b56a2a583c00d0f099afcaabe83bf577.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è uno dei principali nodi politici da risolvere nei negoziati sull'euro digitale?",
+          "options": [
+            "Il divieto di utilizzo dell'euro digitale per effettuare pagamenti online ed esteri",
+            "L'accesso universale per chi è colpito da sanzioni di Paesi terzi non riconosciute dall'Ue",
+            "L'eliminazione graduale e completa del denaro contante in tutti gli Stati membri",
+            "L'obbligo per i cittadini di convertire i propri risparmi bancari nella nuova moneta"
+          ],
+          "answer": 1,
+          "explanation": "Le istituzioni europee discutono se garantire l'accesso all'euro digitale anche a chi rischia l'esclusione bancaria per sanzioni estere non riconosciute dall'Ue."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-06-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Capri Hollywood premia Randi e Gordon con il premio Lina Wertmüller",
+      "summary": "Il festival Capri Hollywood, nella sua 31ª edizione, ha assegnato il Premio “Capri – Lina Wertmüller” a Paola Randi e Audrey Gordon. La cerimonia si svolgerà il 30 dicembre, durante il gala dedicato a Lina Wertmüller. Randi è premiata per “Se domani non torno”, film sulla violenza contro le donne; Gordon per “I pesci non chiudono gli occhi”, tratto dal romanzo di Erri De Luca, che combina documentario e finzione.",
+      "context": "Il premio onora la memoria di Lina Wertmüller, prima donna candidata all'Oscar per la regia, e mette in luce registe emergenti che affrontano temi sociali. Seguirà il festival di fine anno a Capri.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/05/capri-hollywood-a-randi-e-gordon-il-premio-lina-wertmuller_ba247f30-d38a-459e-8e58-b755fe99fd14.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/d3f0e165ed5b39df7b0deeecc0a11a35.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/05/capri-hollywood-a-randi-e-gordon-il-premio-lina-wertmuller_ba247f30-d38a-459e-8e58-b755fe99fd14.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha ricevuto il Premio “Capri – Lina Wertmüller” nella 31ª edizione del festival?",
+          "options": [
+            "Vincent Riotta e Pascal Vicedomini",
+            "Monica Guerritore e Anna Magnani",
+            "Greta Gerwig e Micaela Ramazzotti",
+            "Paola Randi e Audrey Gordon"
+          ],
+          "answer": 3,
+          "explanation": "Il premio è stato assegnato a Paola Randi e Audrey Gordon, come indicato nella notizia."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-06-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Napoli-Lecce 0-1: Geubbels decide al Maradona",
+      "summary": "Il Lecce batte il Napoli 0-1 nella 14ª giornata di Serie A al Maradona. Il gol decisivo è di Geubbels al 9', dopo un rigore parato da Falcone a McTominay. L'allenatore Allegri definisce la sconfitta inaspettata e critica la scarsa incisività offensiva della squadra, che in 14 partite ha segnato poco e perso sei volte.",
+      "context": "La sconfitta conferma le difficoltà del Napoli, che resta a metà classifica nonostante le vittorie di Roma, Como e Inter. La squadra deve reagire subito per la partita di Champions League contro il Brugge e per il derby contro il Milan.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-napoli-lecce-0-1_5c891bdf-8e55-44a8-b073-f7cf14fa424c.html"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/05/napoli-lecce-allegri-intervista-video"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/allegri-non-ci-aspettavamo-sconfitta-girone-dandata-disastroso_a5e981ec-9001-4ece-bf96-23d0f1dcb995.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/f0487ed6865ac67ed25420f83792d319.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-napoli-lecce-0-1_5c891bdf-8e55-44a8-b073-f7cf14fa424c.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il fattore decisivo per la vittoria del Lecce?",
+          "options": [
+            "Un gol di testa nel finale",
+            "Un autogol difensivo",
+            "Un rigore trasformato da McTominay",
+            "Un tiro dalla distanza di Geubbels"
+          ],
+          "answer": 3,
+          "explanation": "Geubbels ha segnato il gol dell'1-0 al 9' minuto con un tiro dalla distanza deviato."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-06-7"
+    },
+    {
+      "category": "storia",
+      "tag": "6 dicembre 1992",
+      "title": "La demolizione della moschea di Babri ad Ayodhya",
+      "summary": "Il 6 dicembre 1992 ad Ayodhya, in India, estremisti indù di destra legati al partito nazionalista Bharatiya Janata e a organizzazioni alleate hanno assaltato e demolito la moschea di Babri Masjid, risalente al sedicesimo secolo. La folla ha abbattuto l'antico edificio islamico sostenendo che fosse stato costruito sopra il luogo sacro di nascita della divinità Rama, rivendicando l'area per erigere un tempio a lui dedicato.",
+      "context": "L'evento ha segnato una svolta profonda nella politica indiana, innescando violenti scontri religiosi in tutto il paese e rafforzando il nazionalismo indù. La disputa ha alimentato decenni di tensioni comunitarie fino alla successiva consacrazione di un tempio dedicato a Rama.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Moschea"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Al-Haram_mosque_-_Flickr_-_Al_Jazeera_English.jpg/1280px-Al-Haram_mosque_-_Flickr_-_Al_Jazeera_English.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Al-Haram_mosque_-_Flickr_-_Al_Jazeera_English.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo gli estremisti indù hanno demolito la moschea di Babri ad Ayodhya?",
+          "options": [
+            "Ritenevano che sorgesse sul luogo di nascita della divinità Rama",
+            "Volevano ampliare la sede locale del loro partito politico",
+            "Intendevano costruire al suo posto una cattedrale cristiana",
+            "L'edificio rischiava il crollo imminente per problemi strutturali"
+          ],
+          "answer": 0,
+          "explanation": "Gli estremisti sostenevano che la moschea fosse stata costruita sopra il luogo natale della divinità Rama e rivendicavano il terreno per erigervi un tempio."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-06-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Billy Bowlegs",
+      "title": "La guerra seminole scatenata da un bananeto",
+      "summary": "Nel dicembre 1855 scoppiò la terza guerra seminole tra gli Stati Uniti e i nativi guidati da Billy Bowlegs. La miccia del conflitto fu una provocazione mirata: alcuni agrimensori governativi devastarono la piantagione di banani del capotribù nelle paludi della Florida. Per reazione, Bowlegs attaccò l'accampamento responsabile, aprendo anni di costosa guerriglia contro le truppe americane.",
+      "context": "Negli anni Cinquanta dell'Ottocento, il governo statunitense premeva per espellere gli ultimi nativi dalla Florida per bonificare le Everglades e aprire la regione ai coloni, ricorrendo a continue provocazioni per completare la deportazione.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Billy_Bowlegs"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Billy_Bowlegs_%281858%29.jpg/1280px-Billy_Bowlegs_%281858%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Billy_Bowlegs_(1858).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Che cosa fece scoppiare la terza guerra seminole nel 1855?",
+          "options": [
+            "La fuga organizzata di decine di prigionieri dalle paludi",
+            "L'assalto a una nave militare americana lungo la costa",
+            "Il rifiuto di consegnare alcuni guerrieri accusati di furto",
+            "La devastazione provocatoria della piantagione di banani del capotribù"
+          ],
+          "answer": 3,
+          "explanation": "Il conflitto iniziò dopo che alcuni agrimensori statunitensi distrussero di proposito la piantagione di banani di Billy Bowlegs per spingerlo a reagire con le armi."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-06-9"
+    }
+  ]
+}
