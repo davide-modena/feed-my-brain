@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T05:34:00.943Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Eisenkot annuncia governo di minoranza in Israele",
+      "summary": "Il 7 dicembre 2026, Gadi Eisenkot, leader del partito Yashar e ex capo dell'esercito, ha comunicato al presidente Isaac Herzog la formazione di un governo di emergenza e di minoranza, destinato a sostituire Benjamin Netanyahu. L’annuncio arriva poche ore prima della scadenza del mandato di Netanyahu e prevede un voto di fiducia entro sette giorni, con il sostegno di partiti arabi o di destra estrema.",
+      "context": "Il governo di minoranza segna la fine della lunga leadership di Netanyahu e riflette la frammentazione politica in Israele; il voto di fiducia e le trattative con gli ultraortodossi saranno cruciali per la stabilità.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUJJOTFsYlhkcndZa0JpZ1d0RV9GSUVsbVBqN1lnc0REZ2pRbXptbmlhYmd1R0YwdmNjcXMydEEtV0QtV1pXbUtuelREd1BYSmpEaTlNVWNZT1FrMkE2WUdQZGRnWnhmd0VtMzQ2TkNDSXlJcl84alNZUEw2U1l6Y3V0djhhdFpQdWN4bVFQcmZlOGN5RW5TU0s0a255b0Jsb0RWOFFhOEJObFFnTnVab0V3VWY0WkZuYVVjR1Zvb05RNFZQaTc00gHMAUFVX3lxTE80WFg0MWJReTg0QzBMUk1Qem5mQnhvcTMzUFV1Wm9ldE5YOGxUR0RxYjU0LUZ6RVJZSnZsclZhbkREb2hzemJJOWhMb2RVUUcyU2d5VVRFRVkyWEhmejZpeHF2Nm05YVJBQ1ZYdWJ0dm0tYlNRb18xSi0tN09nZmZxMU5rN3M2M1Z3RWtYbG5uN2NuTVhVVXE3cXlUemZ4WVRqTGllcUMwRHN4SjYtblJjSWZVUXFvWDlaWGVhaC16UkMtamxva19aVHk2Tw?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/1/b76bdcaa7cda90a51030ce06d7318d1f.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html"
+      },
+      "quiz": [
+        {
+          "question": "Che tipo di governo ha annunciato Gadi Eisenkot?",
+          "options": [
+            "Governo di emergenza di minoranza",
+            "Governo di unità nazionale",
+            "Governo di coalizione con Likud",
+            "Governo di maggioranza"
+          ],
+          "answer": 0,
+          "explanation": "Eisenkot ha dichiarato la creazione di un governo di emergenza e di minoranza, non una maggioranza né un'unità nazionale."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-07-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Mattarella in Giordania per difendere i diritti dei civili in guerra",
+      "summary": "Il presidente Sergio Mattarella ha partecipato alla conferenza 'On Humanity in War' sulla sponda giordana del Mar Morto. L'incontro, promosso dal re Abdullah II e dal Comitato internazionale della Croce Rossa, riunisce oltre 100 delegazioni per riaffermare il rispetto del diritto internazionale umanitario. Mattarella ha denunciato le violazioni delle regole di guerra e la sofferenza delle popolazioni civili, sottolineando l'impegno dell'Italia per il multilateralismo e la protezione dei diritti fondamentali.",
+      "context": "La conferenza risponde alla crisi del diritto internazionale e alle crescenti violazioni umanitarie nei conflitti attuali. L'evento mira a trasformare gli impegni morali in regole concrete, coinvolgendo 133 paesi per proteggere civili, ospedali e infrastrutture. È un segnale diplomatico importante per il ruolo dell'Italia nella governance globale.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/mattarella-e-i-diritti-dei-civili-in-guerra-lattenzione-dellitalia-e-altissima_6c438fb4-1b01-4df5-8224-69ec5b9e62da.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/26/072b85161e6359496102cca740246fd9.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/mattarella-e-i-diritti-dei-civili-in-guerra-lattenzione-dellitalia-e-altissima_6c438fb4-1b01-4df5-8224-69ec5b9e62da.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo principale della conferenza a cui ha partecipato Mattarella?",
+          "options": [
+            "Firmare nuovi trattati di alleanza militare",
+            "Organizzare elezioni internazionali per i conflitti attivi",
+            "Rafforzare le regole umanitarie per proteggere i civili in guerra",
+            "Creare una nuova valuta per i paesi in guerra"
+          ],
+          "answer": 2,
+          "explanation": "La conferenza mira a rilanciare il tema dei diritti dei civili e a trasformare gli impegni in regole concrete per limitare la sofferenza nei conflitti."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-07-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Apple prepara un App Store per agenti di intelligenza artificiale",
+      "summary": "Secondo il giornalista di Bloomberg Mark Gurman, Apple sta valutando di creare un App Store dedicato agli agenti di intelligenza artificiale. L’idea prevede di confezionare ogni app con un proprio agente IA, a cui Siri potrebbe collegarsi, consentendo aggiornamenti del modello IA senza abbandonare il tradizionale modello di distribuzione. Gurman definisce l’approccio “legacy” rispetto alle soluzioni più avanzate.",
+      "context": "Apple punta a mantenere il suo modello di distribuzione consolidato mentre entra nella corsa all’IA generativa, dove concorrenti come Google e Microsoft offrono piattaforme aperte. L’evoluzione sarà da monitorare.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      },
+      "quiz": [
+        {
+          "question": "Cosa sta valutando di introdurre Apple secondo Mark Gurman?",
+          "options": [
+            "Un servizio di streaming video",
+            "Un dispositivo indossabile",
+            "Un App Store dedicato agli agenti di IA",
+            "Un nuovo sistema operativo per auto"
+          ],
+          "answer": 2,
+          "explanation": "Gurman ha riferito che Apple potrebbe creare un App Store specifico per agenti di intelligenza artificiale."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-07-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Don Toliver debutta a Saturday Night Live dopo l'uscita di NITROUS",
+      "summary": "Il rapper e cantante di Houston Don Toliver ha fatto il suo debutto come ospite musicale al programma televisivo Saturday Night Live il 5 dicembre 2026, un giorno dopo aver pubblicato il suo sesto album, NITROUS. Durante l'episodio condotto da Amanda Seyfried, ha eseguito i brani \"VOGUE\" e \"E85\". L'album, uscito il 4 dicembre, include collaborazioni con SZA, Usher, Ye, Justin Timberlake e altri artisti.",
+      "context": "Il debutto a Saturday Night Live segna il passaggio di Don Toliver dal panorama hip‑hop al mainstream televisivo, dopo il successo di OCTANE e le nomination ai Grammy 2027.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/"
+        },
+        {
+          "name": "Complex",
+          "url": "https://www.complex.com/music/a/markelibert/new-hip-hop-releases-don-toliver-nitrous"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Don-Toliver-Perform-Getty-Hero-Billboard-1548.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/"
+      },
+      "quiz": [
+        {
+          "question": "Che evento ha fatto Don Toliver il giorno dopo l'uscita di NITROUS?",
+          "options": [
+            "Il suo debutto a Saturday Night Live",
+            "Ha pubblicato un video musicale",
+            "Ha annunciato un tour mondiale",
+            "Ha vinto un Grammy"
+          ],
+          "answer": 0,
+          "explanation": "Il 5 dicembre 2026, un giorno dopo l'uscita di NITROUS, Don Toliver è apparso come ospite musicale a Saturday Night Live."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-07-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "La Germania restituisce all'Grecia 8.000 reperti archeologici rubati dai nazisti",
+      "summary": "Il lando tedesco della Sassonia-Anhalt ha restituito all'ambasciata greca a Berlino oltre 8.000 reperti archeologici. Gli oggetti, inclusi strumenti di pietra e frammenti ossei, erano stati estratti dalla grotta di Seidi in Beozia nel 1941 dal preistorico Rudolf Stampfuß, funzionario del partito nazista. Considerati persi da decenni, sono stati riscoperti durante un inventario presso il Museo di Preistoria di Halle.",
+      "context": "La restituzione rappresenta un passo significativo nella riparazione dei danni culturali subiti durante l'occupazione nazista. I reperti, che risalgono a 24.000-42.000 anni fa, sono fondamentali per lo studio della presenza umana nel Paleolitico in Grecia e verranno riuniti con altri ritrovamenti nel Museo Archeologico di Tebe.",
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/1a06f1d400eff4231e5ee5ca0fe97fc0a52fafe2/40_0_1200_960/master/1200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7dc4e9d1d1190d56da3ae3d4e54c3916",
+        "credit": "The Guardian Science",
+        "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece"
+      },
+      "quiz": [
+        {
+          "question": "Dove sono stati riscoperti i reperti archeologici prima della loro restituzione alla Grecia?",
+          "options": [
+            "Nel Museo Archeologico di Tebe",
+            "Nel Museo di Preistoria di Halle",
+            "In una grotta in Beozia",
+            "Nell'ambasciata tedesca ad Atene"
+          ],
+          "answer": 1,
+          "explanation": "Gli oggetti sono stati trovati durante un inventario presso il Museo di Preistoria di Halle, in Sassonia-Anhalt."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-07-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Dazi USA: piccoli retailer in crisi per i costi importati",
+      "summary": "I piccoli rivenditori americani stanno affrontando gravi difficoltà durante la stagione degli acquisti natalizi a causa dei dazi imposti dall'amministrazione Trump. Il tasso medio dei dazi è salito al 9,8%, costringendo molti negozi a ridurre gli ordini speciali e ad aumentare i prezzi. Alcune aziende di giochi e decorazioni hanno sospeso le operazioni negli Stati Uniti, mentre i proprietari segnalano costi elevati e scorte limitate.",
+      "context": "La notizia evidenzia l'impatto diretto delle politiche commerciali restrittive sulla piccola imprenditoria e sui consumatori finali. Con la proposta di nuovi dazi su 14 partner commerciali, la pressione sui costi potrebbe aumentare ulteriormente, influenzando l'inflazione e la competitività del mercato interno.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4363e32a0d89b869f6859b440d29c9ee",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale conseguenza dei dazi per i piccoli rivenditori di giocattoli e decorazioni?",
+          "options": [
+            "Sostegno finanziario diretto dal governo federale",
+            "Divieto totale di importare prodotti dall'Europa",
+            "Aumento dei prezzi al consumatore e riduzione delle scorte disponibili",
+            "Chiusura immediata di tutti i negozi fisici"
+          ],
+          "answer": 2,
+          "explanation": "I dazi aumentano i costi di importazione, che vengono trasferiti ai consumatori sotto forma di prezzi più alti, e limitano la disponibilità dei prodotti."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-07-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Accordo quinquennale tra Skydance e Mediawan",
+      "summary": "La societa americana Skydance ha firmato un accordo di durata quinquennale con il gruppo europeo Mediawan. L'intesa prevede lo sviluppo e la produzione congiunta di serie televisive e film in sette diversi mercati internazionali, tra cui Regno Unito, Francia, Germania, Italia, Spagna, Messico e Australia. I progetti saranno realizzati coinvolgendo i talenti creativi locali delle case di produzione collegate a Mediawan.",
+      "context": "Questa alleanza permette alle grandi case di produzione di espandere la propria offerta globale sfruttando reti locali. Si inserisce in un mercato in rapida evoluzione in cui i colossi dell'intrattenimento cercano costantemente nuovi contenuti internazionali.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101/"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-5.jpg?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101/"
+      },
+      "quiz": [
+        {
+          "question": "Qual e la durata dell'accordo siglato tra Skydance e Mediawan?",
+          "options": [
+            "Due anni",
+            "Dieci anni",
+            "Cinque anni",
+            "Tre anni"
+          ],
+          "answer": 2,
+          "explanation": "L'accordo tra le due societa ha una durata quinquennale per la produzione internazionale."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-07-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Manchester City: pubblicati i dettagli della sentenza da 958 pagine sulle violazioni finanziarie",
+      "summary": "Nei giorni scorsi è stata pubblicata una sentenza integrale di 958 pagine da parte di una commissione indipendente, che rivela i dettagli sui contratti fittizi e sui finanziamenti mascherati del Manchester City per oltre 900 milioni di sterline. Il documento accusa dirigenti di vertice come il presidente Khaldoon Al Mubarak e il direttore Simon Pearce di essere a conoscenza e di aver approvato gli schemi finanziari per aggirare le regole della Premier League. Il club continua a negare le accuse e si prepara a presentare appello.",
+      "context": "Questa sentenza rappresenta un passaggio cruciale nel confronto legale ed economico tra la Premier League e il Manchester City. La vicenda evidenzia i controlli sempre più rigidi sulla sostenibilità finanziaria nel calcio europeo e le possibili sanzioni future per i club.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg",
+        "credit": "BBC Sport",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Cosa è emerso dalla sentenza integrale di 958 pagine pubblicata sul Manchester City?",
+          "options": [
+            "Il club è stato scagionato da tutte le accuse.",
+            "I vertici del club erano a conoscenza di contratti fittizi e finanziamenti mascherati per oltre 900 milioni.",
+            "La Premier League ha ritirato le accuse di violazione finanziaria.",
+            "Gli sponsor hanno deciso di interrompere i contratti con la squadra."
+          ],
+          "answer": 1,
+          "explanation": "La sentenza dettagliata mostra che i dirigenti erano a conoscenza di contratti fittizi usati per gonfiare le finanze del club."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-07-7"
+    },
+    {
+      "category": "storia",
+      "tag": "7 dicembre 2000",
+      "title": "Proclamata a Nizza la Carta dei diritti fondamentali dell'Unione europea",
+      "summary": "A Nizza è stata solennemente proclamata la Carta dei diritti fondamentali dell'Unione europea. Il documento riunisce in un unico testo i diritti civili, politici, economici e sociali riconosciuti ai cittadini dell'Unione europea, offrendo una base comune di tutela giuridica.",
+      "context": "La Carta ha trasformato i principi dispersi nella giurisprudenza europea in un testo chiaro e vincolante grazie al successivo Trattato di Lisbona. Ha rafforzato la tutela dei diritti dei cittadini, ponendo limiti precisi all'operato delle istituzioni comunitarie e degli Stati membri.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Carta_dei_diritti_fondamentali_dell%27Unione_europea"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/01CFREU-Preamble-crop.jpg/1280px-01CFREU-Preamble-crop.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:01CFREU-Preamble-crop.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il principale effetto giuridico attribuito successivamente alla Carta dei diritti fondamentali?",
+          "options": [
+            "Ha lo stesso valore giuridico dei trattati europei ed è vincolante",
+            "Ha sostituito completamente la Convenzione europea dei diritti dell'uomo",
+            "È diventata una raccomandazione senza valore vincolante",
+            "Si applica esclusivamente ai cittadini extracomunitari"
+          ],
+          "answer": 0,
+          "explanation": "Con il Trattato di Lisbona, la Carta ha ottenuto lo stesso valore giuridico dei trattati, diventando pienamente vincolante."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-07-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Contea di Kalawao",
+      "title": "La contea dove non si entra: la colonia di isolamento delle Hawaii",
+      "summary": "La contea di Kalawao, nello Stato americano delle Hawaii, è la più piccola e remota del Paese. Situata sull'isola di Molokai, dalla seconda metà dell'Ottocento e fino al 1969 ha ospitato una colonia coatta per malati di lebbra. Isolata da imponenti pareti rocciose, l'area è stata amministrata direttamente dallo Stato e oggi è abitata solo da pochi superstiti e dai loro discendenti.",
+      "context": "La gestione della lebbra attraverso l'isolamento forzato era una pratica comune in epoca coloniale. Alle Hawaii, l'istituzione di colonie coatte rifletteva sia la paura sociale verso la malattia sia l'influenza delle autorità sanitarie e religiose, come i missionari cristiani.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Contea_di_Kalawao"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/KalaupapaVillageCliffs.jpg/1280px-KalaupapaVillageCliffs.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:KalaupapaVillageCliffs.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo la contea di Kalawao è storicamente nota?",
+          "options": [
+            "Per essere stata una colonia coatta per malati di lebbra",
+            "Per essere stata la prima contea fondata dopo l'indipendenza",
+            "Per essere la capitale finanziaria dello Stato delle Hawaii",
+            "Per ospitare la più grande piantagione di caffè delle isole"
+          ],
+          "answer": 0,
+          "explanation": "Kalawao ha ospitato una colonia di isolamento per malati di lebbra dal 1866 al 1969."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-07-9"
+    }
+  ]
+}
