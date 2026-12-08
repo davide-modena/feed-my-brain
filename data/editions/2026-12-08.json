@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:36:11.502Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "USA: Hegseth minaccia stop aiuti a Ucraina e ritiro truppe in caso di shutdown",
+      "summary": "Il segretario alla Difesa Pete Hegseth ha preparato una bozza che prevede, in caso di shutdown del governo, la sospensione di tutti gli aiuti agli Stati Uniti a Kiev, inclusi intelligence, logistica e munizioni, e il ritiro di migliaia di soldati statunitensi dall’Europa. Il provvedimento sarebbe firmato subito se il Congresso non approva un finanziamento entro la scadenza di venerdì, mentre il Senato sta lavorando a un provvedimento temporaneo per evitare il blocco.",
+      "context": "La minaccia di fermare gli aiuti a Kiev e di ritirare truppe europee mette pressione sul Congresso per evitare lo shutdown, ma potrebbe alterare la sicurezza dell’Europa orientale e il sostegno occidentale all’Ucraina.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/usa-hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown-washington-9c9449aa-f50e-46b4-a6f1-8cc85f8652fc.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/06/06/1780765382256_large.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/articoli/2026/12/usa-hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown-washington-9c9449aa-f50e-46b4-a6f1-8cc85f8652fc.html"
+      },
+      "quiz": [
+        {
+          "question": "Cosa prevede il segretario alla Difesa Pete Hegseth in caso di shutdown del governo?",
+          "options": [
+            "Nessuna modifica alle politiche attuali",
+            "Sospensione degli aiuti a Ucraina e ritiro di truppe dall’Europa",
+            "Riduzione delle tasse domestiche",
+            "Aumento della presenza militare in Europa"
+          ],
+          "answer": 1,
+          "explanation": "La bozza prevede di fermare gli aiuti a Kiev e di ritirare le truppe statunitensi dall’Europa in caso di shutdown."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-08-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Stellantis riduce i turni a Mirafiori e non rinnova 330 contratti",
+      "summary": "Stellantis ha comunicato che dallo stabilimento di Mirafiori a Torino, dove si producono le 500 elettrica e ibrida, opererà su un solo turno a partire da gennaio. L'azienda non rinnoverà i contratti dei 330 lavoratori interinali under 30 assunti dieci mesi fa, giustificando la scelta con la necessità di adeguare la produzione alla domanda di mercato. La cassa integrazione è stata prorogata fino al 18 dicembre.",
+      "context": "La mossa riflette i dati di produzione in calo e le difficoltà finanziarie del gruppo, segnalate anche da Moody's. I sindacati annunciano proteste, evidenziando il contrasto con gli accordi di investimento raggiunti in Germania da Mercedes-Benz.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/mirafiori-taglia-la-produzione-stellantis-non-rinnova-330-giovani-interinali-f485f75d-77b2-4c19-a156-1ad223feb520.html"
+        },
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/stellantis-mirafiori-taglia-turni-e-interinali-operai-lasciano-a-casa-il-futuro-castagneri-b56d9878-11c4-45e1-90df-7fec6db87eda.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/05/19/1779184684967_FCBFDA.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/articoli/2026/12/mirafiori-taglia-la-produzione-stellantis-non-rinnova-330-giovani-interinali-f485f75d-77b2-4c19-a156-1ad223feb520.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la motivazione ufficiale fornita da Stellantis per la riduzione della produzione a Mirafiori?",
+          "options": [
+            "Chiusura definitiva dello stabilimento",
+            "Rimodulazione della produzione alle esigenze di mercato",
+            "Carenza di materie prime importate",
+            "Sciopero generale indetto dai sindacati"
+          ],
+          "answer": 1,
+          "explanation": "L'azienda ha dichiarato di dover rimodulare la produzione in base alla domanda attuale del mercato."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-08-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "NASA: prime immagini dallo Spazio Telescopio Roman",
+      "summary": "La NASA ha pubblicato le prime sette immagini dello Spazio Telescopio Nancy Grace Roman, lanciato ad agosto. Le foto includono un'immagine di 10 gigapixel del centro della Via Lattea e una vista panoramica della galassia Fornax A. Il telescopio, che si avvia verso la sua orbita operativa, è progettato per studiare materia oscura, energia oscura ed esopianeti con una precisione senza precedenti.",
+      "context": "Queste immagini sono una prova di concetto per le future survey cosmiche. La capacità del Roman di coprire ampie aree del cielo in tempi brevi permetterà di mappare miliardi di galassie e potenzialmente scoprire oltre 100.000 nuovi esopianeti, offrendo dati cruciali per comprendere l'espansione dell'universo.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0%2C2.547352578574%2C100%2C94.905294842852&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo scientifico principale delle future survey dello Spazio Telescopio Roman?",
+          "options": [
+            "Fotografare gli asteroidi della fascia principale",
+            "Monitorare le tempeste solari in tempo reale",
+            "Studiare materia oscura, energia oscura ed esopianeti",
+            "Mappare la superficie di Marte in alta definizione"
+          ],
+          "answer": 2,
+          "explanation": "Il materiale specifica che le survey sono progettate per trovare indizi su energia oscura, materia oscura e pianeti oltre il nostro sistema solare."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-08-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Cardi B annuncia un nuovo album e un tour mondiale per il 2027",
+      "summary": "La cantante Cardi B ha annunciato che pubblicherà un nuovo album e partirà per un nuovo tour nel 2027. L'artista ha rivelato i piani per il futuro nei giorni scorsi a Los Angeles, durante un evento organizzato dalla rivista Variety, dove ha ricevuto un premio alla carriera. Reduce dal successo del suo recente tour e da diversi riconoscimenti discografici, la rapper ha inoltre escluso un suo futuro impegno nel mondo del cinema.",
+      "context": "Gli annunci arrivano dopo un periodo di grandi successi commerciali per Cardi B, tra cui record di incassi nei palazzetti e diverse candidature ai premi Grammy. Le mosse confermano la centralità dell'artista nella scena musicale contemporanea.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/cardi-b-album-tour-2027-no-acting/"
+        },
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-cardi-b-album-tour.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/cardi-b-album-tour-2027-no-acting/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha annunciato Cardi B per il 2027?",
+          "options": [
+            "Un film biografico e un libro",
+            "Un tour di concerti in Europa",
+            "Il ritiro definitivo dalle scene",
+            "Un nuovo album e un tour"
+          ],
+          "answer": 3,
+          "explanation": "Cardi B ha dichiarato l'uscita di un nuovo disco e l'avvio di un tour per il 2027."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-08-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Prime immagini e scoperte dallo spazio per il telescopio Nancy Grace Roman della NASA",
+      "summary": "La NASA ha pubblicato le prime immagini panoramiche catturate dal telescopio spaziale Nancy Grace Roman. Le foto, mostrate durante un incontro a San Francisco, includono vaste aree della Nebulosa Carina, la galassia Large Magellanic Cloud e la nebulosa di Orione. Lo strumento ha dimostrato una straordinaria velocità, completando in poche ore osservazioni che ad altri telescopi avrebbero richiesto anni.",
+      "context": "Il telescopio Nancy Grace Roman amplia la capacità di esplorazione dell'universo grazie a un campo visivo centinaia di volte più ampio rispetto a Hubble e James Webb. Questo strumento permetterà di accelerare la ricerca su energia oscura e pianeti extrasolari.",
+      "sources": [
+        {
+          "name": "Science News",
+          "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg",
+        "credit": "Science News",
+        "link": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale caratteristica distintiva del telescopio Nancy Grace Roman emersa da queste prime immagini?",
+          "options": [
+            "Un campo visivo molto più ampio che permette di scansionare lo spazio a grande velocità",
+            "L'utilizzo di uno specchio liquido",
+            "La sostituzione definitiva del telescopio Hubble",
+            "La capacità di viaggiare fuori dal sistema solare"
+          ],
+          "answer": 0,
+          "explanation": "Il telescopio si distingue per la capacità di coprire vaste porzioni di cielo a una velocità notevolmente superiore rispetto ai telescopi precedenti."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-08-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Giorgetti: tassi alti costano 14 miliardi in più all'Italia",
+      "summary": "Il ministro dell'Economia Giancarlo Giorgetti ha avvertito che l'aumento dei tassi di interesse comporta per l'Italia un costo aggiuntivo di 14 miliardi di euro tra quest'anno e il prossimo. Ha definito la decisione di bloccare il Superbonus come un'operazione coraggiosa necessaria per fermare l'emorragia di fondi e ridurre il debito, liberando risorse per sanità e scuola. Giorgetti ha inoltre espresso preoccupazione per una possibile bolla legata all'intelligenza artificiale, paragonando il rischio a quello della crisi del 2008.",
+      "context": "L'intervento evidenzia la tensione tra la necessità di ridurre il debito pubblico italiano e gli effetti dei tassi elevati. Il blocco del Superbonus è visto come una scelta politica difficile ma fondamentale per la sostenibilità finanziaria, mentre l'allarme sulla bolla dell'IA segnala nuovi rischi macroeconomici globali.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html"
+        },
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/07/news/bolla_ia_giorgetti_superbonus_debito-425779514/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/2/4a8ccb848607d33c0c8af6b43e19e61b.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html"
+      },
+      "quiz": [
+        {
+          "question": "Quanto costerà in più all'Italia il pagamento degli interessi tra quest'anno e il prossimo secondo Giorgetti?",
+          "options": [
+            "14 miliardi di euro",
+            "10 miliardi di euro",
+            "5 miliardi di euro",
+            "20 miliardi di euro"
+          ],
+          "answer": 0,
+          "explanation": "Giorgetti ha specificato che l'aumento dei tassi comporterà un costo aggiuntivo di 14 miliardi di euro."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-08-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Golden Globes 2027: annunciate le nomination",
+      "summary": "Lunedì 7 dicembre 2026 sono state annunciate le candidature all'84ª edizione dei Golden Globes. Il film 'Odissea' di Christopher Nolan guida con nove nomination, seguito da 'The Invite' e 'La Bola Negra' con sette. In TV 'Beef - Lo scontro' ne ha cinque. La cerimonia si terrà il 10 gennaio 2027, condotta da Nikki Glaser per il terzo anno. Tra gli italiani, 'Artificial' di Guadagnino ottiene tre candidature, mentre 'L'Estranea' di Strippoli è escluso.",
+      "context": "I Golden Globes aprono la stagione dei premi che culminerà agli Oscar di marzo. La forte presenza internazionale nelle categorie principali riflette la composizione dell'elettorato (400 giornalisti esteri). Da seguire la corsa tra Nolan e i film europei, e l'esclusione di 'Dune: Parte Tre'.",
+      "sources": [
+        {
+          "name": "Movieplayer",
+          "url": "https://movieplayer.it/news/golden-globes-2027-tutte-nomination_172353/"
+        },
+        {
+          "name": "Il Mattino",
+          "url": "https://www.ilmattino.it/schede/golden_globes_2027_chi_e_stato_candidato_nominations_odissea_dune_bola_negra_quando_vengono_consegnati-miglior_canzone_originale-13-9937344.html"
+        },
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/07/nella-corsa-ai-golden-globe-domina-lodissea-strippoli-e-fuori_b9157384-b818-4953-973e-a0db8a060330.html"
+        }
+      ],
+      "image": {
+        "url": "https://movieplayer.net-cdn.it/t/images/2026/12/07/golden_globes_2027_nomination_1_jpg_1200x0_crop_q85.jpg",
+        "credit": "Movieplayer",
+        "link": "https://movieplayer.it/news/golden-globes-2027-tutte-nomination_172353/"
+      },
+      "quiz": [
+        {
+          "question": "Quale film ha ricevuto il maggior numero di candidature ai Golden Globes 2027?",
+          "options": [
+            "Odissea",
+            "The Invite",
+            "Dune: Parte Tre",
+            "La Bola Negra"
+          ],
+          "answer": 0,
+          "explanation": "Odissea di Christopher Nolan ha ottenuto nove nomination, più di qualsiasi altro film."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-08-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Emmanuel Clase condannato per aver truccato lanci su commissione di scommettitori",
+      "summary": "Il lanciatore dei Cleveland Guardians Emmanuel Clase è stato dichiarato colpevole ieri a Brooklyn di cospirazione con scommettitori sportivi: per anni ha lanciato apposta palle fuori dalla zona di strike per far vincere scommesse «prop» su singoli lanci. Anche Luis Ortiz condannato per riciclaggio. I giocatori d'azzardo hanno incassato almeno 460.000 dollari. Entrambi rischiano il carcere.",
+      "context": "La sentenza evidenzia il rischio che le scommesse legalizzate influenzino l'integrità dello sport: la MLB ha abbracciato i siti di betting, ma il caso mostra come atleti possano essere corrotti per manipolare anche singoli lanci.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/07/emmanuel-clase-luis-ortiz-sports-gambling-rigged-pitches"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/c762fb0f7eaf7696370f301a85555a307161fa2e/461_0_4612_3689/master/4612.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0f54c33b7d057601329c7f698702828d",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/07/emmanuel-clase-luis-ortiz-sports-gambling-rigged-pitches"
+      },
+      "quiz": [
+        {
+          "question": "Di cosa è stato condannato Emmanuel Clase?",
+          "options": [
+            "Aver scommesso su partite della MLB",
+            "Aver truccato lanci su commissione di scommettitori",
+            "Aver rubato segnali agli avversari",
+            "Aver usato sostanze dopanti"
+          ],
+          "answer": 1,
+          "explanation": "Clase è stato riconosciuto colpevole di cospirazione per aver lanciato apposta palle fuori zona per favorire scommesse «prop»."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-08-7"
+    },
+    {
+      "category": "storia",
+      "tag": "8 dicembre 1991",
+      "title": "I leader di Russia, Bielorussia e Ucraina firmano la fine dell'URSS e creano la CSI",
+      "summary": "L'8 dicembre 1991, nella riserva naturale di Belovežskaja Pušča in Bielorussia, i presidenti di Russia (Boris El'cin), Ucraina (Leonid Kravčuk) e il capo del Soviet Supremo bielorusso (Stanislaŭ Šuškevič) firmano l'Accordo di Belaveža. Il trattato dichiara cessata l'esistenza dell'Unione Sovietica come soggetto di diritto internazionale e istituisce la Comunità degli Stati Indipendenti (CSI). L'accordo viene ratificato nei giorni successivi dai tre parlamenti nazionali.",
+      "context": "L'accordo sancisce la dissoluzione formale dell'URSS dopo 69 anni, trasferendo il seggio all'ONU alla Russia. La CSI nasce come quadro di cooperazione tra ex repubbliche, ma con poteri limitati rispetto all'unione centrale.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Accordo_di_Belave%C5%BEa"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg/1280px-RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Cosa stabilì l'Accordo di Belaveža firmato l'8 dicembre 1991?",
+          "options": [
+            "La divisione dell'arsenale nucleare sovietico tra i firmatari",
+            "L'ingresso delle tre repubbliche nella NATO",
+            "La fine dell'URSS e la creazione della Comunità degli Stati Indipendenti",
+            "Una riforma federale per mantenere unita l'Unione Sovietica"
+          ],
+          "answer": 2,
+          "explanation": "L'accordo dichiarò cessata l'esistenza dell'URSS come soggetto di diritto internazionale e istituì al suo posto la CSI."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-08-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Bombardamento navale di Genova (1941)",
+      "title": "Il bombardamento di Genova ordinato da Churchill per tenere Franco fuori dalla guerra",
+      "summary": "Il 9 febbraio 1941 la Royal Navy bombardò Genova (operazione Grog). L'attacco fu ordinato direttamente da Churchill non solo per colpire i cantieri, ma per dimostrare a Francisco Franco, in arrivo a Bordighera per incontrare Mussolini il 12 febbraio, che l'Italia non sapeva difendere le proprie coste. Gli inglesi sapevano che nel porto c'era solo la corazzata Duilio, non le tre attese, ma colpirono ugualmente per fare scena prima del vertice italo-spagnolo.",
+      "context": "Dopo la 'notte di Taranto' (novembre 1940), la flotta italiana si era rifugiata nel Tirreno. Temendo che l'ingresso della Spagna nell'Asse consegnasse Gibilterra ai nemici, Londra usò la forza navale come arma politica. L'ammiraglio Somerville, sotto inchiesta per la battaglia di Capo Teulada, fu costretto a rischiare l'operazione nonostante il maltempo per non compromettere la carriera.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Bombardamento_navale_di_Genova_(1941)"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Italy_provincial_location_map_2016.svg/1280px-Italy_provincial_location_map_2016.svg.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Italy_provincial_location_map_2016.svg"
+      },
+      "quiz": [
+        {
+          "question": "Qual era la ragione politica principale che spinse Churchill a ordinare il bombardamento di Genova il 9 febbraio 1941?",
+          "options": [
+            "Rispondere al bombardamento francese di Genova e Savona del giugno 1940",
+            "Dimostrare la debolezza militare italiana a Francisco Franco alla vigilia del suo incontro con Mussolini",
+            "Impedire un ipotetico sbarco italiano nelle Baleari minaccioso per Gibilterra",
+            "Distruggere le tre corazzate italiane che si credeva fossero in riparazione nel porto"
+          ],
+          "answer": 1,
+          "explanation": "Churchill volle colpire Genova prima del 12 febbraio, data dell'incontro Mussolini-Franco a Bordighera, per scoraggiare l'ingresso della Spagna in guerra a fianco dell'Asse mostrando l'impotenza italiana."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-08-9"
+    }
+  ]
+}
