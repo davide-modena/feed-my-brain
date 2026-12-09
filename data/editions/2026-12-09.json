@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:34:56.784Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "AI e clima: le emissioni di OpenAI stimate a 116 milioni di tonnellate entro il 2030",
+      "summary": "Il 2 dicembre 2026 le organizzazioni ClientEarth e Leitmotiv hanno chiesto all'ONU di esaminare le emissioni di OpenAI, l'azienda dietro ChatGPT. Basandosi sui dati di capacità di calcolo forniti dall'azienda, stimano che tra il 2026 e il 2030 le attività di OpenAI possano generare circa 116 milioni di tonnellate di CO2, più delle emissioni annue di Norvegia e Irlanda insieme. La denuncia sottolinea l'assenza di un piano di riduzione e di una politica sui diritti umani da parte di OpenAI.",
+      "context": "La notizia evidenzia come la rapida espansione dell'intelligenza artificiale possa diventare una fonte significativa di gas serra, spingendo le autorità internazionali a valutare le emissioni delle aziende tecnologiche con la stessa attenzione riservata ai grandi produttori di combustibili fossili.",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/notizie/alberto-puliafito/2026/12/09/intelligenze-artificiali-emissioni-gas-serra-clima"
+        }
+      ],
+      "image": {
+        "url": "https://media.internazionale.it/images/2026/12/04/365592-hd.jpg",
+        "credit": "Internazionale",
+        "link": "https://www.internazionale.it/notizie/alberto-puliafito/2026/12/09/intelligenze-artificiali-emissioni-gas-serra-clima"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la quantità di CO2 stimata per le attività di OpenAI entro il 2030?",
+          "options": [
+            "116 milioni di tonnellate",
+            "500 milioni di tonnellate",
+            "1,8 miliardi di tonnellate",
+            "30 milioni di tonnellate"
+          ],
+          "answer": 0,
+          "explanation": "La denuncia di ClientEarth e Leitmotiv stima circa 116 milioni di tonnellate di CO2 tra il 2026 e il 2030."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-09-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "55 miliardi per le tredicesime, ma l'inflazione riduce il potere d'acquisto",
+      "summary": "Le tredicesime degli italiani valgono 54,6 miliardi di euro, con oltre la metà destinata ai consumi natalizi. Nonostante un aumento del 4% rispetto al 2025, l'inflazione al 5,5% a novembre erode il valore reale. La spesa media per famiglia si attesta a 1.900 euro, invariata rispetto all'anno precedente. Il Nord riceverà 29,3 miliardi, contro i 14 del Sud e gli 11,3 del Centro.",
+      "context": "La tredicesima è un pilastro dei consumi invernali, ma l'alta inflazione ne limita l'efficacia economica. Le forti disparità territoriali evidenziano squilibri strutturali nel reddito disponibile. L'impatto sui consumi dipenderà dalla capacità di assorbire i rincari senza ridurre altre spese essenziali.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/55-miliardi-per-le-tredicesime-ma-inflazione-le-rosicchia-musilli-72559a8e-7e01-4ba5-bb58-78edcc428195.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/9/1796775839215_SON_musilli_tredicesime.transferframe.jpeg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/video/2026/12/55-miliardi-per-le-tredicesime-ma-inflazione-le-rosicchia-musilli-72559a8e-7e01-4ba5-bb58-78edcc428195.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale causa della riduzione del potere d'acquisto delle tredicesime nel 2026?",
+          "options": [
+            "La diminuzione del numero di lavoratori dipendenti",
+            "L'aumento dell'inflazione rispetto alla crescita delle mensilità",
+            "La riduzione delle tasse sul reddito",
+            "L'aumento delle spese per le bollette"
+          ],
+          "answer": 1,
+          "explanation": "L'inflazione al 5,5% supera l'aumento del 4% delle tredicesime, riducendo il loro valore reale."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-09-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Microsoft: Nadella propone cinque misure per regolare l'IA",
+      "summary": "Satya Nadella, amministratore delegato di Microsoft, ha pubblicato un documento il 8 dicembre 2026 proponendo cinque misure urgenti per regolare l'intelligenza artificiale. Le proposte includono limiti legali sulle capacità pericolose, valutazioni di sicurezza governative obbligatorie per i modelli avanzati, controlli sui fornitori di servizi cloud per prevenire abusi, miglioramento della resilienza agli incidenti e rafforzamento della cooperazione internazionale. L'azienda chiede al Congresso degli Stati Uniti di approvare una legislazione bipartisan sulla sicurezza dell'IA entro la prima metà del 2027.",
+      "context": "La mossa riflette la crescente preoccupazione del settore tecnologico per i rischi associati all'IA autonoma, come gli attacchi informatici automatizzati e la minaccia alla crittografia. La proposta segna un tentativo di bilanciare l'innovazione con la sicurezza, anticipando un possibile quadro normativo stringente a livello globale.",
+      "sources": [
+        {
+          "name": "CNBCTV18",
+          "url": "https://www.cnbctv18.com/technology/ai-safety-cant-wait-microsofts-satya-nadella-proposes-five-steps-to-regulate-artificial-intelligence-20051062.htm"
+        }
+      ],
+      "image": {
+        "url": "https://images.cnbctv18.com/uploads/2026/07/satya-nadella-2026-07-28618fc5dd5ad09aa200d8855880c646.jpg?im=FitAndFill,width=1200,height=675",
+        "credit": "CNBCTV18",
+        "link": "https://www.cnbctv18.com/technology/ai-safety-cant-wait-microsofts-satya-nadella-proposes-five-steps-to-regulate-artificial-intelligence-20051062.htm"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo temporale indicato da Microsoft per l'approvazione della legislazione sulla sicurezza dell'IA negli Stati Uniti?",
+          "options": [
+            "Non è stato indicato un termine",
+            "Nella prima metà del 2027",
+            "Entro la fine del 2026",
+            "Entro il 2028"
+          ],
+          "answer": 1,
+          "explanation": "Nel documento, Microsoft ha esortato il Congresso a passare una legislazione completa nella prima metà del 2027."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-09-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "A$AP Rocky ottiene la prima certificazione diamante per F**kin Problems",
+      "summary": "Il singolo del 2012 \"F**kin’ Problems\" di A$AP Rocky, realizzato con la partecipazione di Drake, 2 Chainz e Kendrick Lamar, ha ottenuto la certificazione diamante dalla Recording Industry Association of America per aver superato i dieci milioni di unità tra vendite e streaming. Per A$AP Rocky e 2 Chainz si tratta del primo riconoscimento di questo tipo nella loro carriera.",
+      "context": "La certificazione diamante rappresenta uno dei traguardi più importanti nell'industria musicale statunitense. Questo riconoscimento evidenzia il successo duraturo dei brani hip-hop nell'era dello streaming e l'importanza delle collaborazioni tra artisti di primo piano.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/asap-rocky-fkin-problems-diamond-drake-2-chainz-kendrick-1236399489/"
+        },
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/hip-hop-songs-diamond/"
+        },
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/rappers-gone-diamond/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/asap-rocky-fuckin-problems-video-billboard-1800.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/asap-rocky-fkin-problems-diamond-drake-2-chainz-kendrick-1236399489/"
+      },
+      "quiz": [
+        {
+          "question": " quale traguardo ha raggiunto il brano F**kin Problems?",
+          "options": [
+            "La certificazione diamante",
+            "Il primo posto nella classifica rock",
+            "Il premio come album dell anno",
+            "Dieci miliardi di copie fisiche vendute"
+          ],
+          "answer": 0,
+          "explanation": "Il singolo ha ottenuto la certificazione diamante dalla Recording Industry Association of America."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-09-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "La Luna e il legame con il sonno in un nuovo studio pubblicato su Pnas",
+      "summary": "Un nuovo studio pubblicato sulla rivista Pnas e guidato da Guadalupe Rodríguez Ferrante della University of Washington ha analizzato il possibile legame tra la Luna e il sonno umano e animale. Esaminando i dati di cittadini, comunità rurali e scimmie raccolti tramite dispositivi al polso, i ricercatori hanno osservato che il sonno mostra una periodicità legata ai cicli di luna piena e luna nuova, suggerendo una possibile influenza della gravità.",
+      "context": "Gli studi sui cicli biologici e l'ambiente offrono nuove chiavi di lettura per comprendere i ritmi circadiani. Se confermati, questi dati potrebbero ampliare la comprensione di come le forze naturali esterne influenzino la fisiologia degli esseri viventi.",
+      "sources": [
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/non-solo-maree-la-luna-e-quel-legame-misterioso-con-il-sonno/"
+        }
+      ],
+      "image": {
+        "url": "https://www.galileonet.it/wp-content/uploads/2026/12/ganapathy-kumar-ve_uN9V8xqU-unsplash-1.jpg",
+        "credit": "Galileo",
+        "link": "https://www.galileonet.it/non-solo-maree-la-luna-e-quel-legame-misterioso-con-il-sonno/"
+      },
+      "quiz": [
+        {
+          "question": "Quale fattore legato alla Luna è stato al centro del nuovo studio sul sonno?",
+          "options": [
+            "La temperatura della superficie lunare",
+            "La quantità di polvere cosmica",
+            "I campi magnetici durante le eclissi",
+            "Gli effetti della gravità di Sole e Luna"
+          ],
+          "answer": 3,
+          "explanation": "La ricerca si è concentrata sull'influenza gravitazionale esercitata da Luna e Sole e sulla sua periodicità ogni quindici giorni."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-09-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Anthropic patteggia un maxi risarcimento da 8,6 milioni con gli editori per l'uso dei libri nell'addestramento dell'IA",
+      "summary": "La società Anthropic ha raggiunto un accordo per pagare un risarcimento di 8,6 milioni di dollari agli editori. Questa somma rappresenta la prima tranche di un'intesa più ampia del valore complessivo di 1,5 miliardi di dollari, legata all'utilizzo dei libri protetti da copyright per l'addestramento dei sistemi di intelligenza artificiale. Nonostante l'accordo, una parte degli scrittori ha rifiutato la tariffa proposta e ha deciso di proseguire con il processo.",
+      "context": "Questa causa affronta il nodo legale dell'uso di opere protette da copyright per addestrare i modelli linguistici senza autorizzazione. È un precedente chiave per i rapporti futuri tra l'industria editoriale e le aziende tecnologiche.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/09/news/copyright_ia_libri_risarcimento_anthropic_editore_harry_potter-425781517/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/09/013244921-f73dc38e-db17-46f8-a873-089932434392.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/2026/12/09/news/copyright_ia_libri_risarcimento_anthropic_editore_harry_potter-425781517/?rss"
+      },
+      "quiz": [
+        {
+          "question": "A quanto ammonta la prima tranche del risarcimento pagato da Anthropic agli editori?",
+          "options": [
+            "8,6 milioni di dollari",
+            "1,5 miliardi di dollari",
+            "50 milioni di dollari",
+            "860 mila dollari"
+          ],
+          "answer": 0,
+          "explanation": "L'accordo prevede un primo pagamento di 8,6 milioni di dollari, parte di un'intesa complessiva da 1,5 miliardi."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-09-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Il ritorno degli Avengers con Doomsday e le sfide al botteghino",
+      "summary": "Il film Avengers: Doomsday, diretto da Anthony e Joe Russo, uscirà in Italia il sedici dicembre, distribuito da Walt Disney. Il kolossal segna il ritorno nel mondo Marvel di Robert Downey Junior nel ruolo del malvagio dottor Doom e riunisce una vasta squadra di supereroi da diverse linee temporali per affrontare una minaccia senza precedenti. L'uscita in contemporanea con un altro titolo molto atteso ha acceso il dibattito sui possibili incassi record al botteghino.",
+      "context": "I film sui supereroi rappresentano uno dei pilastri commerciali dell'industria cinematografica globale contemporanea. La capacità di attrarre il pubblico in sala attraverso grandi eventi crossmediali e formati premium resta cruciale per la salute finanziaria delle grandi case di produzione.",
+      "sources": [
+        {
+          "name": "The Guardian Film",
+          "url": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing"
+        },
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/08/il-ritorno-degli-avengers-con-doomsday-ce-unintensita-da-mitologia-greca_b01ce260-9520-43a5-860a-dddde6e1d7fc.html"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/d5d4adbd2752416040b3751ea86374afdcc088eb/1031_0_2171_1738/master/2171.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aac214a8047cac6accfe1ba2a00a708a",
+        "credit": "The Guardian Film",
+        "link": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing"
+      },
+      "quiz": [
+        {
+          "question": "Chi interpreta il malvagio dottor Doom in Avengers: Doomsday?",
+          "options": [
+            "Anthony Mackie",
+            "Pedro Pascal",
+            "Robert Downey Junior",
+            "Chris Hemsworth"
+          ],
+          "answer": 2,
+          "explanation": "Robert Downey Junior torna nel mondo Marvel interpretando il ruolo del dottor Doom dal lato oscuro."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-09-6"
+    },
+    {
+      "category": "storia",
+      "tag": "9 dicembre 1979",
+      "title": "L'Organizzazione mondiale della sanità annuncia l'eradicazione del vaiolo",
+      "summary": "L'Organizzazione mondiale della sanità ha annunciato la scomparsa ufficiale del vaiolo, a due anni di distanza dall'ultimo caso registrato in Somalia. Questo traguardo storico è stato raggiunto grazie a una massiccia campagna di vaccinazione di massa condotta in molti Paesi nel corso degli anni settanta. Attualmente, le uniche riserve note del virus sono conservate in sicurezza all'interno di due laboratori situati in Russia e negli Stati Uniti.",
+      "context": "L'eradicazione del vaiolo ha dimostrato per la prima volta che l'umanità può sconfiggere una malattia infettiva letale attraverso la cooperazione globale e la vaccinazione. Questo successo ha aperto la strada alle future campagne di immunizzazione di massa.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Vaiolo"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Smallpox_child.jpg/1280px-Smallpox_child.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Smallpox_child.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale evento ha permesso di dichiarare la scomparsa del vaiolo?",
+          "options": [
+            "Il miglioramento delle condizioni igieniche globali",
+            "La scoperta di una cura farmacologica definitiva",
+            "Una campagna di vaccinazione di massa negli anni settanta",
+            "La quarantena obbligatoria per tutti i malati"
+          ],
+          "answer": 2,
+          "explanation": "L'eradicazione del vaiolo è stata ottenuta grazie alla vaccinazione di massa intrapresa da molti Paesi nel corso degli anni settanta."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-09-7"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Sof'ja Tolstaja",
+      "title": "Quando Tolstoj spinse giù da un balcone la sua futura suocera",
+      "summary": "Prima di sposare la contessa Sof'ja Bers, Lev Tolstoj aveva nutrito un forte interesse per la madre di lei, Ljubov. Quando erano entrambi molto giovani, lo scrittore si era innamorato della donna e, accecato dalla gelosia, l'aveva spinta giù da un balcone, lasciandola claudicante per molto tempo. Anni dopo, Tolstoj avrebbe sposato la figlia di lei, Sof'ja, con cui visse per quarantotto anni.",
+      "context": "La vicenda si inserisce nella complessa biografia sentimentale di Lev Tolstoj, segnata da un'inquietudine profonda e dal costante tentativo di trovare nella vita coniugale un rimedio alle proprie contraddizioni morali ed esistenziali. Le sue scelte personali e familiari furono spesso al centro dell'attenzione pubblica russa.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Sof%27ja_Tolstaja"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/S_A_Tolstaya.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:S_A_Tolstaya.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale insolito legame univa la famiglia di Sof'ja Tolstaja a Lev Tolstoj prima del matrimonio?",
+          "options": [
+            "Tolstoj aveva finanziato gli studi universitari di Sof'ja",
+            "Tolstoj era stato innamorato della madre di Sof'ja in gioventù",
+            "La famiglia di Sof'ja aveva ospitato Tolstoj durante il suo esilio",
+            "La madre di Sof'ja era stata la prima copista dei libri di Tolstoj"
+          ],
+          "answer": 1,
+          "explanation": "Da giovane Tolstoj si era innamorato della madre di Sof'ja, Ljubov, arrivando a spingerla giù da un balcone per gelosia."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-09-8"
+    }
+  ]
+}
