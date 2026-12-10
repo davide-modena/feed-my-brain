@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:39:05.065Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Fed rialza i tassi di interesse negli USA",
+      "summary": "Oggi la Federal Reserve ha aumentato di 0,25 punti percentuali il tasso di interesse di riferimento, portandolo nella fascia tra il 4 % e il 4,25 %. La decisione, presa all’unanimità, è motivata dall’inflazione al 3,8 %, quasi il doppio del target del 2 %. Il presidente della Fed, Kevin Warsh, ha indicato la necessità di ulteriori rialzi nel 2027, nonostante le pressioni del presidente Donald Trump, che ha accusato la banca centrale di voler danneggiare l’economia.",
+      "context": "Il rialzo dei tassi è il principale strumento della Fed per contenere l’inflazione e mantenere la stabilità dei prezzi; segnala che la politica monetaria resterà restrittiva nel prossimo anno, con possibili ulteriori aumenti.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnV3SzhqUE5tMTZDUWN0QXZuRUZEVjlQMDZfZWxkU2ZIT0NmSXh0UzdmZ0dQYjlqQldxUkFOazY5Ti1aeUNxQ2YzeXMycTEtdGlhd2hrWU0xNHB6MTU2Nktvb2hDWTZpc2VoVVAtNC1wOFFycEJHVlZ4VGI5Vk9YNGFxNTVWT1BvRkoyMG9hRUU4ZEk?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stata la decisione principale della Federal Reserve nella riunione di oggi?",
+          "options": [
+            "Ha aumentato il tasso di interesse al 5‑5,25 %",
+            "Ha mantenuto invariato il tasso di interesse",
+            "Ha ridotto il tasso di interesse al 2‑2,25 %",
+            "Ha aumentato il tasso di interesse al 4‑4,25 % per combattere l’inflazione"
+          ],
+          "answer": 3,
+          "explanation": "La Fed ha alzato il tasso a 4‑4,25 % per affrontare un’inflazione del 3,8 %, quasi il doppio del target."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-10-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Scontro in governo sul condono: Giuli blocca il silenzio-assenso",
+      "summary": "Il governo italiano non ha raggiunto un'intesa definitiva sul condono fiscale, previsto per il 10 dicembre in commissione Bilancio. Il ministro Alessandro Giuli ha opposto un veto al meccanismo del silenzio-assenso, che avrebbe validato automaticamente le richieste dei cittadini se i Comuni non avessero risposto nei termini. La maggioranza continua a negoziare, con possibili slittamenti fino al 15 dicembre, mentre resta escluso il condono per le aree a rischio idrogeologico.",
+      "context": "Il condono edilizio è una misura controversa che mira a sanare abusi edilizi, ma genera tensioni tra la necessità di incassare risorse e la tutela del territorio. Lo scontro interno alla maggioranza evidenzia le difficoltà nel bilanciare le richieste dei vari ministri e i vincoli di legge, ritardando l'approvazione del pacchetto di misure fiscali.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTNNVEpqcklnOGhZakNwT3JJc25PUXVjVlhDSUNtOVE1MHNfOTVmbmhHejdPV2ItQmJza04zT0lDWXpJUmo2UTBNUXI2VlBqVkl3dDRqQTdvNmNDZDlRcFJweXdzWHFNUU05OWhld2dsN18zSmh1WjdKYW9OWGRaZHBaNnZqUmxPMFFXUVJDNWpBazNTcDV5cUNkZlFkcHdNUk1ORkR0Wm1FeHVuZW5XSzJHSlFDa3pDemZTcDlNSk1zV29OX3BmeVE0Z1dpYkQzaEE?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2025/8/6/00ac73472bb06dda4f6854c5795315b8.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale meccanismo ha bloccato il ministro Giuli, impedendo l'accordo immediato sul condono?",
+          "options": [
+            "Lo stralcio dello spalmacrediti del superbonus",
+            "L'esclusione totale delle aree a rischio idrogeologico",
+            "Il silenzio-assenso per le richieste dei cittadini",
+            "La stretta sulla deducibilità dell'Irap"
+          ],
+          "answer": 2,
+          "explanation": "Giuli si è opposto al silenzio-assenso, che avrebbe validato automaticamente le istanze se i Comuni non avessero risposto nei tempi stabiliti."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-10-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "California: decine di proposte legislative per regolare l'IA",
+      "summary": "Dall'inizio della nuova sessione legislativa californiana, lunedì 7 dicembre, sono state presentate almeno 20 proposte di legge per regolare l'intelligenza artificiale. I testi, anticipati rispetto al rientro ufficiale in capitol a gennaio, mirano a stabilire tutele per i modelli avanzati. Tra le misure proposte ci sono obblighi di valutazione dei rischi, una moratoria temporanea sull'auto-miglioramento autonomo e l'istituzione di un meccanismo di spegnimento d'emergenza per i sistemi pericolosi.",
+      "context": "La mossa posiziona la California come leader nella regolamentazione nazionale dell'IA, bilanciando l'innovazione tecnologica con la sicurezza pubblica. L'attenzione si concentra sui rischi dei sistemi autonomi e sulla necessità di supervisione indipendente, riflettendo le priorità del governatore eletto Xavier Becerra.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/california-lawmakers-launch-session-dozens-030104585.html"
+        }
+      ],
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/bdee040440a4c367c3671fe31d33c5eed8235e5e110a88c525d1d46b17f85acd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkxtv_tegna_articles_401%2Ffa69e3f1f22bbf4c4506b502ba325acb.jpg",
+        "credit": "Yahoo",
+        "link": "https://www.yahoo.com/news/politics/articles/california-lawmakers-launch-session-dozens-030104585.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale specifica tecnologia è al centro di una proposta di moratoria temporanea?",
+          "options": [
+            "I chatbot utilizzati per il servizio clienti",
+            "I veicoli a guida autonoma su strada pubblica",
+            "I sistemi di intelligenza artificiale capaci di auto-migliorarsi",
+            "I social media che usano algoritmi predittivi"
+          ],
+          "answer": 2,
+          "explanation": "Una delle proposte cerca di stabilire una pausa temporanea per le tecnologie di IA che possono modificare o migliorare se stesse senza intervento umano."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-10-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Warner Music acquisisce il catalogo del rapper svedese Ant Wan",
+      "summary": "La casa discografica Warner Music Group ha comprato i diritti sulle registrazioni e sull'editoria musicale dell'intera opera del rapper svedese Ant Wan. L'accordo comprende sei album in studio e tre dischi brevi dell'artista, ritiratosi nel maggio 2025 dopo una carriera interamente indipendente. Le condizioni economiche non sono state rese note. Il catalogo conta complessivamente oltre un miliardo di riproduzioni tra ascolti in streaming e visualizzazioni video.",
+      "context": "L'acquisizione rientra nei piani della multinazionale per rafforzarsi nell'Europa del nord, puntando su artisti locali di grande impatto commerciale capaci di riempire grandi stadi e dominare le classifiche di ascolto anche dopo il ritiro.",
+      "sources": [
+        {
+          "name": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/"
+        }
+      ],
+      "image": {
+        "url": "https://www.musicbusinessworldwide.com/files/2026/12/Screenshot-2026-12-08-at-18.04.41-e1796753113207.jpg",
+        "credit": "Music Business Worldwide",
+        "link": "https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa prevede l'accordo annunciato tra Warner Music e Ant Wan?",
+          "options": [
+            "La gestione in esclusiva delle sole esibizioni dal vivo dell'artista",
+            "La produzione e distribuzione di una nuova serie di album in studio",
+            "L'acquisto dell'intero catalogo discografico ed editoriale dell'artista",
+            "L'acquisizione della piattaforma svedese di produzione Dopest"
+          ],
+          "answer": 2,
+          "explanation": "L'operazione trasferisce a Warner Music tutti i diritti di registrazione ed editoriali sull'intera opera musicale del rapper, composta da sei album e tre dischi brevi."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-10-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Osservata per la prima volta la riflessione temporale della luce",
+      "summary": "Un gruppo di fisici del Technion-Israel Institute of Technology ha ottenuto per la prima volta la riflessione temporale della luce a frequenze ottiche, descrivendo l'esperimento sulla rivista Science. A differenza della normale riflessione su una superficie fisica, questo fenomeno si verifica quando il materiale attraversato dall'onda modifica le proprie proprietà ottiche ovunque nello stesso istante. Di conseguenza, l'onda inverte la marcia e torna indietro ripercorrendo esattamente la traiettoria di andata.",
+      "context": "Il fenomeno degli specchi temporali era già stato riprodotto con onde sonore, d'acqua e microonde, ma mai nello spettro visibile. Il successo dell'esperimento potrebbe aprire nuove prospettive nelle telecomunicazioni ottiche e nella manipolazione delle onde elettromagnetiche.",
+      "sources": [
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/prima-volta-osservata-riflessione-temporale/"
+        }
+      ],
+      "image": {
+        "url": "https://www.galileonet.it/wp-content/uploads/2026/12/pexels-solenfeyissa-7429495-scaled.jpg",
+        "credit": "Galileo",
+        "link": "https://www.galileonet.it/prima-volta-osservata-riflessione-temporale/"
+      },
+      "quiz": [
+        {
+          "question": "In che modo si produce la riflessione temporale della luce?",
+          "options": [
+            "Rallentando lo scorrere del tempo all'interno del laboratorio",
+            "Deviando la traiettoria della luce attraverso un prisma a diverse angolazioni",
+            "Facendo rimbalzare il raggio luminoso su una parete specchiata ad altissima densità",
+            "Modificando istantaneamente le proprietà dell'intero mezzo attraversato"
+          ],
+          "answer": 3,
+          "explanation": "La riflessione temporale avviene quando il materiale in cui la luce viaggia modifica le sue proprietà ottiche ovunque nello stesso momento."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-10-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "La Fed alza i tassi al 4,25% e sfida le pressioni di Trump",
+      "summary": "La Federal Reserve ha alzato all'unanimità i tassi di interesse statunitensi dello 0,25%, portandoli nella forchetta compresa tra il 4% e il 4,25%. La banca centrale ha inoltre segnalato la previsione di almeno altri due rialzi nel 2027. La decisione sfida apertamente le pressioni della Casa Bianca e del presidente Donald Trump, che chiedeva tagli drastici: il presidente della Fed, Kevin Warsh, ha ribadito la linea dura per contrastare un'inflazione ancora troppo elevata.",
+      "context": "La mossa ribadisce l'indipendenza della banca centrale statunitense dalle pressioni politiche. Alzando il costo del denaro per frenare i prezzi, la Fed mira a riportare l'inflazione al 2%, aprendo però un fronte di duro scontro con l'amministrazione Trump.",
+      "sources": [
+        {
+          "name": "Money.it",
+          "url": "https://www.money.it/la-fed-alza-i-tassi-e-ne-annuncia-altri-due-rialzi-nel-2027-nonostante-il-pressing-di-trump"
+        },
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump_97977992-370d-4e16-969f-892fd019584e.html"
+        },
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/9/16/9710058408f94068f385ba6a25a057a1.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump_97977992-370d-4e16-969f-892fd019584e.html"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo la Federal Reserve ha deciso di aumentare i tassi di interesse?",
+          "options": [
+            "Per contenere un'inflazione considerata ancora troppo elevata",
+            "Per assecondare le esplicite richieste arrivate dalla Casa Bianca",
+            "Per svalutare il dollaro e favorire le esportazioni statunitensi",
+            "Per sostenere l'occupazione dopo un crollo del mercato del lavoro"
+          ],
+          "answer": 0,
+          "explanation": "Nonostante le pressioni di Donald Trump per una riduzione, la Fed ha alzato il costo del denaro per garantire la stabilità dei prezzi e frenare l'inflazione."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-10-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Venticinque film entrano nel patrimonio storico degli Stati Uniti",
+      "summary": "La Biblioteca del Congresso degli Stati Uniti ha inserito 25 nuovi titoli nel National Film Registry, l'elenco delle pellicole da preservare come patrimonio storico e culturale. Tra le opere selezionate figurano successi come \"Rain Man\", vincitore di quattro premi Oscar, la commedia del 1980 \"Dalle 9 alle 5... orario continuato\", il kolossal di supereroi \"The Avengers\", \"Batman\", \"Edward mani di forbice\" e il film d'animazione \"Alla ricerca di Nemo\".",
+      "context": "L'inclusione nel National Film Registry garantisce la conservazione a lungo termine delle copie originali. Ogni anno vengono scelte pellicole rilevanti per l'evoluzione del costume, della società e del cinema americano, assicurandone la tutela per le future generazioni.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/09/dalle-9-alle-5-rain-man-e-the-avengers-tra-i-film-patrimonio-storico_d45ef4de-e245-4fa7-935c-c4a5b697af62.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2021/8/12/f4eb61acfdd1c02a4107e4c811cee97b.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/09/dalle-9-alle-5-rain-man-e-the-avengers-tra-i-film-patrimonio-storico_d45ef4de-e245-4fa7-935c-c4a5b697af62.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale ente seleziona le pellicole da preservare nel National Film Registry?",
+          "options": [
+            "La Biblioteca del Congresso degli Stati Uniti",
+            "L'Academy dei premi Oscar",
+            "La Casa Bianca",
+            "Il Dipartimento della Cultura statunitense"
+          ],
+          "answer": 0,
+          "explanation": "La Biblioteca del Congresso seleziona annualmente le pellicole destinate a essere conservate come patrimonio culturale americano."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-10-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Champions League, il Real Madrid supera l'Arsenal 4-2 a Londra",
+      "summary": "Ieri il Real Madrid ha battuto l'Arsenal per 4-2 all'Emirates Stadium di Londra in Champions League, grazie a un primo tempo travolgente in cui sono stati segnati tutti i gol. Kylian Mbappé è stato protagonista con una doppietta nei primi venti minuti, affiancato dalle reti di Yan Diomande e Jude Bellingham. Per l'Arsenal hanno segnato Martin Ødegaard e Viktor Gyökeres, ma la squadra di Mikel Arteta allunga a sei partite la striscia senza vittorie.",
+      "context": "Il Real Madrid di José Mourinho prosegue a punteggio pieno nella massima competizione europea, trascinato da un Mbappé capocannoniere del torneo con otto reti. L'Arsenal entra invece in crisi, toccando la serie negativa più lunga nei sette anni di gestione del tecnico spagnolo.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
+        "credit": "BBC Sport",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha caratterizzato il punteggio della sfida tra Arsenal e Real Madrid?",
+          "options": [
+            "L'Arsenal ha completato la rimonta vincendo nei minuti finali",
+            "Tutti i sei gol della gara sono stati realizzati durante il primo tempo",
+            "La partita si è decisa ai tempi supplementari dopo un pareggio",
+            "Kylian Mbappé ha segnato tutte e quattro le reti del Real Madrid"
+          ],
+          "answer": 1,
+          "explanation": "Tutti i sei gol del match (4-2 per il Real Madrid) sono stati segnati nel corso del primo tempo."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-10-7"
+    },
+    {
+      "category": "storia",
+      "tag": "10 dicembre 1949",
+      "title": "L'assedio di Chengdu e la fuga di Chiang Kai-shek a Taiwan",
+      "summary": "Il 10 dicembre 1949 l'esercito comunista cinese diede inizio all'assedio di Chengdu, l'ultima grande roccaforte rimasta sotto il controllo dei nazionalisti sulla Cina continentale. Di fronte all'avanzata delle forze di Mao Zedong e all'ormai inevitabile sconfitta nella guerra civile, il capo del partito nazionalista Chiang Kai-shek abbandonò la città e fuggì verso l'isola di Taiwan, dove si rifugiarono i vertici del suo governo e le truppe superstiti.",
+      "context": "La caduta della terraferma sancì la vittoria comunista e la divisione permanente della Cina in due entità politiche rivali: la Repubblica Popolare sul continente e la Repubblica di Cina a Taiwan, una frattura geopolitica che perdura ancora oggi.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Guerra_civile_cinese"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89_%289to12%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89_(9to12).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Perché l'assedio di Chengdu e la partenza di Chiang Kai-shek furono eventi determinanti?",
+          "options": [
+            "Segnarono la perdita dell'ultima roccaforte nazionalista sulla Cina continentale e il ritiro a Taiwan",
+            "Permisero al Kuomintang di contrattaccare e riconquistare la capitale Pechino",
+            "Portarono alla firma di un accordo di spartizione del potere tra comunisti e nazionalisti",
+            "Sancirono la cacciata definitiva delle truppe d'invasione giapponesi dal territorio cinese"
+          ],
+          "answer": 0,
+          "explanation": "Chengdu era l'ultima città della Cina continentale ancora in mano ai nazionalisti; la sua caduta costrinse Chiang Kai-shek a riparare a Taiwan."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-10-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Dito di Caprivi",
+      "title": "Perché la Namibia ha una bizzarra striscia di terra lunga 450 chilometri",
+      "summary": "Nel nordest della Namibia si allunga il Dito di Caprivi, una bizzarra striscia di terra lunga quattrocentocinquanta chilometri e larga in alcuni punti appena trentacinque. Questa forma insolita nacque nel 1890 con il trattato coloniale di Helgoland-Zanzibar tra Germania e Regno Unito. Il cancelliere tedesco Leo von Caprivi volle quel corridoio per collegare la colonia dell'Africa Sud-Occidentale al fiume Zambesi, sperando di aprire una via d'acqua commerciale verso l'Africa centrale e il lago Tanganica.",
+      "context": "Il caso riflette la spartizione dell'Africa decisa a tavolino dalle potenze europee, che tracciarono frontiere geometriche senza considerare geografie o popolazioni locali. Nonostante il passaggio sotto il controllo britannico, sudafricano e infine namibiano, quei confini artificiali sono rimasti intatti fino a oggi.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Dito_di_Caprivi"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dito_di_Caprivi_-_mappa.svg/1280px-Dito_di_Caprivi_-_mappa.svg.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Dito_di_Caprivi_-_mappa.svg"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo l'Impero tedesco pretese l'acquisizione del Dito di Caprivi nel 1890?",
+          "options": [
+            "Per appropriarsi dei giacimenti minerari scoperti nei pressi del lago Tanganica",
+            "Per creare una zona cuscinetto e proteggere la popolazione locale",
+            "Per raggiungere il fiume Zambesi e aprire una via navigabile verso l'Africa centrale",
+            "Per costruire una linea ferroviaria diretta verso l'Oceano Atlantico"
+          ],
+          "answer": 2,
+          "explanation": "I tedeschi negoziarono quel corridoio territoriale per raggiungere le rive dello Zambesi e tentare di aprire una rotta navigabile verso l'interno del continente."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-10-9"
+    }
+  ]
+}
