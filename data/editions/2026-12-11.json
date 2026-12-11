@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:35:04.146Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Gadi Eisenkot forma nuovo governo in Israele",
+      "summary": "Il 11 dicembre 2026 Gadi Eisenkot è stato insediato primo ministro dopo che la Knesset ha concesso la fiducia al suo esecutivo con 58 voti a favore e 50 contrari. La coalizione, composta da partiti di destra, ultraortodossi, centristi e di sinistra, oltre a sostenitori arabi, è considerata fragile. Eisenkot ha promesso di ridurre la violenza dei coloni, riformare l'esenzione dal servizio militare per gli ultraortodossi e ricostruire le relazioni internazionali, soprattutto con gli Stati Uniti.",
+      "context": "Il nuovo governo segna la fine dell'era Netanyahu e una possibile svolta nella politica interna e nei rapporti con i palestinesi. La sua stabilità dipenderà dalla capacità di mantenere unita una coalizione eterogenea.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quanti voti ha ricevuto la fiducia al nuovo governo di Eisenkot?",
+          "options": [
+            "58",
+            "60",
+            "55",
+            "50"
+          ],
+          "answer": 0,
+          "explanation": "La fiducia è stata concessa con 58 voti a favore, come riportato dalle fonti."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-11-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Scontro Meloni-M5S al Senato sul bilancio UE",
+      "summary": "Al Senato, Giorgia Meloni ha definito irricevibile la proposta di bilancio europeo, anticipando un rinvio delle decisioni a gennaio. Il dibattito è degenerato in una bagarre dopo le accuse della senatrice M5S Dolores Bevilacqua alla presidente dell'Antimafia Chiara Colosimo. Meloni ha risposto attaccando duramente il partito di Conte e l'ex magistrato Roberto Scarpinato, accusandoli di aver tentato di depistare le indagini sulle stragi degli anni '90. Il presidente della Camera Ignazio La Russa ha dovuto espellere un senatore per mantenere l'ordine.",
+      "context": "L'episodio evidenzia la forte polarizzazione politica italiana e le tensioni interne alla commissione Antimafia. Il rinvio del bilancio UE riflette le difficoltà negoziali in Europa, mentre lo scontro verbale segnala un clima politico surriscaldato in vista di possibili elezioni anticipate.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWGVZWXU0UXkta01Mb21NaWhPN0g3bl84bHFyYWdQNkJ5VnJUUFVqTzVFZmQxSXRIVUFNeGprcXNNb0xmT2pmU2Z1NjBpSmN5MkNaT25FSzc5ZkdSa012N2JMUjFjclBvVDJGRWZCd3pGVkNOUkxieC16ai1UOS1ydk41dTFESEVZeFpQYzRBZEpDT3k2NTloTEs3TDc3dE5lVFZ5Z3B3SXZmT2dFdDhtUjA1N3NPbk1pMkVBaElCand5NjlLdndSX0xpUDBOU0plXzMyQkVjWU9UR1pjMVhWcWFQQkp0TGZaTDB5T1J0cnRLd3RPcFgwZVRwZnBBczTSAYQCQVVfeXFMUFo1M1FPb0xKNlpuQnduWU5wa3kyYTBzdTk5eHUxTmFjeVh4MC1PUEx4VzJ0bVY1emV5Qkx6NUhDdWItS0VXX0FJQWZVRTFIXy1YSE05Tnd5LWlEMHJ0dTlWMzJMWGhFQlBzYnRUcWNrQmoxTGNnYkI5Szh5VVNoaWxqT2JIaHgtblVMY19iN0FZNDhsbEl1UnJkVTdnSWM5c3ViT09fX3ZldmZuelVweGFzdXY2RjZ0alJLWUJEN3Z5b2RkYzd2QlRsb2VxV2tuUWZwVVZVRTVJNUtQRFdwaWtOLVZPalA3NjdkdmpGTEpZLWtmc2pudndMMHI2NThxOGZXR3A?oc=5"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OSWlfczNrcHRzQmdmS1VTbHJpRjhOZ2tLTDZzMEJOOXMwVmRQcUVZOTFPZjk0M1B2MkJZWHFLei1meHllZDRYTW5nRWhaRGg2WkxjQ0FGM05ybUNjZkZnR0w3b0NOTjVuUHMtN01XOE9ldGpE?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/269b4b7005f76f6c19ff5fb3d20b5c48.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html"
+      },
+      "quiz": [
+        {
+          "question": "Perché il dibattito sul bilancio UE al Senato si è trasformato in uno scontro politico?",
+          "options": [
+            "A causa di un voto contrario unanime dell'opposizione",
+            "Per la mancata presenza del presidente della Commissione UE",
+            "Per le accuse incrociate tra Meloni e il M5S su Scarpinato e le stragi",
+            "A causa di un errore di calcolo nella proposta di spesa"
+          ],
+          "answer": 2,
+          "explanation": "Lo scontro è scaturito dalle accuse della senatrice M5S Bevilacqua alla presidente dell'Antimafia e dalla replica aggressiva di Meloni, che ha coinvolto l'ex magistrato Roberto Scarpinato."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-11-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Pressioni USA sui modelli AI open-weight",
+      "summary": "Franz Bruckhoff riferisce di una chiamata in cui governo USA e grandi laboratori di intelligenza artificiale pianificano di limitare rapidamente i modelli open-weight. Le motivazioni citate sono la necessità di proteggere i ricavi per ripagare i debiti infrastrutturali, la paura che tali modelli compromettano la sicurezza nazionale e il rischio che altri paesi sviluppino sistemi AI indipendenti. La strategia prevista include l'imposizione di verifiche d'identità e minacce di multe, colpendo prima le piattaforme di distribuzione come Hugging Face e GitHub.",
+      "context": "La mossa segnerebbe una svolta verso il controllo statale dell'accesso all'IA, limitando la libertà di ricerca e sviluppo indipendente. È cruciale monitorare se queste restrizioni verranno formalizzate in leggi o rimarranno minacce informali, poiché impattano direttamente l'ecosistema open source globale.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+        }
+      ],
+      "image": {
+        "url": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
+        "credit": "Hacker News",
+        "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la prima azione prevista dal piano per limitare i modelli open-weight?",
+          "options": [
+            "Divieto totale di download",
+            "Tassa sui modelli open source",
+            "Imposizione di verifiche d'identità (KYC)",
+            "Cancellazione dei server Hugging Face"
+          ],
+          "answer": 2,
+          "explanation": "Il testo indica che il piano prevede di rendere difficile l'uso dei modelli imponendo la verifica dell'identità (KYC) prima di procedere ad altre restrizioni."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-11-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Don Toliver pubblica l'album NITROUS",
+      "summary": "Il rapper statunitense Don Toliver ha pubblicato il suo sesto album in studio, intitolato \"NITROUS\". Il disco vanta collaborazioni di primo piano con artisti come Ye, SZA, Usher e NBA YoungBoy. Il brano \"VOGUE\", realizzato insieme a Tame Impala ed FKA twigs, ha subito raggiunto il primo posto nella classifica statunitense di Apple Music, superando persino i classici brani natalizi che dominano abitualmente gli ascolti a dicembre.",
+      "context": "L'uscita arriva in un'annata in cui l'hip-hop ha faticato a conquistare le prime posizioni delle classifiche americane, cedendo terreno a rock e country. Il successo immediato di Toliver segna un'inversione di tendenza per il genere a fine anno.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/hip-hop-music-don-toliver-232435694.html"
+        },
+        {
+          "name": "note",
+          "url": "https://note.com/rororiot/n/nc32a36eaf74a?hl=en"
+        }
+      ],
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/e03873aac626638c9f0c606622a1535d8f8273dd956dd0715422295c2b56fb52/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fc249476a0b194d67a2f9867eca9b25ef.jpg",
+        "credit": "Yahoo",
+        "link": "https://www.yahoo.com/entertainment/music/new-albums/articles/hip-hop-music-don-toliver-232435694.html"
+      },
+      "quiz": [
+        {
+          "question": "Quali artisti hanno collaborato con Don Toliver nel brano \"VOGUE\", arrivato in vetta ad Apple Music negli Stati Uniti?",
+          "options": [
+            "Tame Impala ed FKA twigs",
+            "Usher e NBA YoungBoy",
+            "Lil Baby e 2 Chainz",
+            "Ye e SZA"
+          ],
+          "answer": 0,
+          "explanation": "Il brano \"VOGUE\" è stato realizzato da Don Toliver insieme a Tame Impala e ad FKA twigs."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-11-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "BepiColombo: le due sonde si separano con successo nell'orbita di Mercurio",
+      "summary": "Nella notte tra il 9 e il 10 dicembre 2026, le due sonde della missione BepiColombo – il Mercury Planetary Orbiter europeo e il Mio giapponese – si sono separate con successo nell’orbita di Mercurio. L’operazione, eseguita dal centro di controllo dell’ESA in Germania a circa 200 milioni di chilometri dalla Terra, ha confermato la stabilità e la comunicazione di entrambi i veicoli dopo otto anni di viaggio e più di dieci miliardi di chilometri percorsi.",
+      "context": "La separazione permette a BepiColombo di iniziare la fase di osservazione con due orbiter simultanei, una prima nella storia delle missioni su Mercurio, e fornirà dati su superficie, composizione e interno del pianeta.",
+      "sources": [
+        {
+          "name": "RSI Radiotelevisione svizzera",
+          "url": "https://www.rsi.ch/info/scienza-e-tecnologia/BepiColombo-la-ricerca-dei-segreti-di-Mercurio-entra-nel-vivo--4306879.html"
+        }
+      ],
+      "image": {
+        "url": "https://cleaver.cue.rsi.ch/public/info/scienza-e-tecnologia/4306909-oh844v-Separation_of_Mercury_Magnetospheric_Orbiter.jpg/alternates/r16x9_1000/4306909-oh844v-Separation_of_Mercury_Magnetospheric_Orbiter.jpg",
+        "credit": "RSI Radiotelevisione svizzera",
+        "link": "https://www.rsi.ch/info/scienza-e-tecnologia/BepiColombo-la-ricerca-dei-segreti-di-Mercurio-entra-nel-vivo--4306879.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'evento principale riportato nella notizia?",
+          "options": [
+            "La missione è stata annullata",
+            "Le sonde hanno atterrato su Mercurio",
+            "Le due sonde si sono separate con successo nell'orbita di Mercurio",
+            "Le sonde hanno subito un guasto"
+          ],
+          "answer": 2,
+          "explanation": "La notizia descrive la separazione delle due sonde BepiColombo nell'orbita di Mercurio."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-11-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Wall Street chiude in forte calo dopo l'ultimo rialzo dei tassi Fed",
+      "summary": "Oggi Wall Street ha chiuso in rosso: il Dow Jones ha perso 1.610 punti (circa -3,1%), l'S&P 500 è sceso del 2,9% e il Nasdaq del 3,0%. Il calo è stato alimentato da timori di nuovi rialzi dei tassi della Federal Reserve, da preoccupazioni per la spesa eccessiva nell'intelligenza artificiale e da dati sull'inflazione ancora elevati, con il CPI annuale al 3,7%.",
+      "context": "Il forte ribasso mostra quanto i mercati siano sensibili alle decisioni della Federal Reserve e alle notizie sull'inflazione. Sarà importante monitorare i prossimi incontri della Fed e gli indicatori economici per valutare la direzione dei prezzi azionari.",
+      "sources": [
+        {
+          "name": "Money.it",
+          "url": "https://www.money.it/wall-street-chiusura-10-dicembre-2026-dow-jones-sp500-nasdaq-fed-ai"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/af5ba4661bee33d67a68bb3dda34f5bfe9c0f84a/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b0479e03882ed311cabb1e4a6e145ce3",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale ragione del forte calo di Wall Street oggi?",
+          "options": [
+            "Rilascio di un nuovo prodotto tecnologico",
+            "Aumento dei dividendi delle aziende",
+            "Miglioramento dei dati occupazionali",
+            "Timori di nuovi rialzi dei tassi della Fed"
+          ],
+          "answer": 3,
+          "explanation": "Gli investitori hanno reagito ai timori di ulteriori aumenti dei tassi dopo l'ultimo rialzo della Fed, insieme a preoccupazioni sull'AI e sull'inflazione."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-11-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Robert Pattinson commenta per la prima volta il ruolo di James Bond",
+      "summary": "Robert Pattinson ha parlato pubblicamente per la prima volta della sua scelta come nuovo James Bond. Durante la premiere di Dune: Parte Tre, ha dichiarato di non aver ancora elaborato la notizia, essendo ancora impegnato nelle riprese del sequel di Batman. Ha espresso entusiasmo per la direzione di Denis Villeneuve e ha definito l'esperienza 'oltre la mia immaginazione'.",
+      "context": "È la prima apparizione pubblica dell'attore nel ruolo di 007 dopo l'annuncio di novembre. Il film sarà il primo prodotto sotto la nuova gestione di Amazon MGM Studios, che ha acquistato i diritti della saga. La sceneggiatura è affidata a Steven Knight.",
+      "sources": [
+        {
+          "name": "The Guardian Film",
+          "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/677dbb910c550b758bbd3adfcf08b9e61e00f5d2/299_66_1130_904/master/1130.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=714ac1cae485ba8233bf27e628d96a35",
+        "credit": "The Guardian Film",
+        "link": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three"
+      },
+      "quiz": [
+        {
+          "question": "Perché Robert Pattinson dice di non aver ancora elaborato la notizia del ruolo di Bond?",
+          "options": [
+            "Perché vuole mantenere il segreto fino all'uscita del film",
+            "Perché è ancora impegnato nelle riprese del sequel di Batman",
+            "Perché non ha ancora firmato il contratto finale",
+            "Perché sta aspettando l'approvazione di Denis Villeneuve"
+          ],
+          "answer": 1,
+          "explanation": "Pattinson ha spiegato di essere ancora 'profondamente immerso' nel progetto Batman e di dover finire quelle riprese prima di poter pensare a Bond."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-11-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Javokhir Sindarov diventa campione del mondo di scacchi",
+      "summary": "L'uzbeko Javokhir Sindarov ha battuto l'indiano Gukesh Dommaraju per 7,5 a 5,5 nella partita per il titolo mondiale di scacchi. La sfida si è conclusa giovedì con un pareggio nella tredicesima partita. Sindarov, 21 anni, ha strappato il titolo al campione uscente, diventando il secondo più giovane campione indiscusso della storia dopo Gukesh.",
+      "context": "La vittoria segna il ritorno dell'Uzbekistan ai vertici dello scacchi mondiale. Sindarov ha dimostrato una crescita rapida, salendo dalla 25esima posizione mondiale di un anno fa. Il match ha evidenziato il cambio di guardia tra generazioni di giocatori.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/6590b9da91b1de1091ec13eaf9deef0f8b448d5a/836_0_4164_3333/master/4164.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e873313933cab733e625365284168e9",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw"
+      },
+      "quiz": [
+        {
+          "question": "Come si è conclusa la partita decisiva per il titolo mondiale?",
+          "options": [
+            "Con la resa immediata di Sindarov",
+            "Con un pareggio nella tredicesima partita",
+            "Con una vittoria di Gukesh per abbandono",
+            "Con una vittoria di Sindarov in 30 mosse"
+          ],
+          "answer": 1,
+          "explanation": "Il titolo è stato deciso da un pareggio nella tredicesima partita, che ha chiuso il conto a 7,5 a 5,5 a favore di Sindarov."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-11-7"
+    },
+    {
+      "category": "storia",
+      "tag": "11 dicembre 1997",
+      "title": "La nascita del Protocollo di Kyoto",
+      "summary": "L'11 dicembre 1997, durante la conferenza sul clima delle Nazioni Unite a Kyoto, in Giappone, viene redatto il Protocollo di Kyoto. L'accordo internazionale impegna i Paesi industrializzati a ridurre le emissioni complessive di sei gas serra del 5,2% rispetto ai livelli del 1990, entro il periodo tra il 2008 e il 2012. Per entrare in vigore, il trattato richiede la ratifica di almeno cinquantacinque Stati responsabili di almeno il 55% delle emissioni dei Paesi sviluppati.",
+      "context": "È stato il primo trattato globale vincolante per limitare i gas serra, introducendo il mercato delle quote di emissione. Nonostante le criticità, come l'esclusione delle economie emergenti, ha aperto la strada ai moderni accordi climatici, culminati nel trattato di Parigi.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Protocollo_di_Kyoto"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/KyotoProtocol2005.gif",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:KyotoProtocol2005.gif"
+      },
+      "quiz": [
+        {
+          "question": "Quale requisito era previsto per l'effettiva entrata in vigore del Protocollo di Kyoto?",
+          "options": [
+            "L'approvazione all'unanimità di tutti i membri dell'ONU",
+            "La ratifica di almeno 55 Stati che coprissero il 55% delle emissioni dei Paesi sviluppati",
+            "L'azzeramento totale delle emissioni industriali da parte di cinquanta governi",
+            "Il via libera formale da parte del Consiglio di sicurezza delle Nazioni Unite"
+          ],
+          "answer": 1,
+          "explanation": "Il trattato richiedeva la ratifica di almeno cinquantacinque Paesi che rappresentassero almeno il 55% delle emissioni delle nazioni sviluppate."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-11-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Contrada della Tartuca",
+      "title": "I confini della Tartuca decisi da un bando del 1730",
+      "summary": "La Contrada della Tartuca, una delle diciassette contrade di Siena, ha i suoi confini stabiliti dal Bando di Violante di Baviera del 1730. Il documento non si basa sulle vie attuali, ma sui palazzi e sui loro proprietari dell’epoca, e questa suddivisione è ancora considerata la base per i confini odierni, nonostante i nomi delle strade siano cambiati.",
+      "context": "Il fatto dimostra come la struttura urbana medievale di Siena sia rimasta stabile per quasi tre secoli, influenzando ancora oggi l’organizzazione delle contrade e il Palio.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Contrada_della_Tartuca"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/it/9/97/Contrada_della_Tartuca-Stemma.PNG",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Contrada_della_Tartuca-Stemma.PNG"
+      },
+      "quiz": [
+        {
+          "question": "Su quale criterio il Bando del 1730 ha definito i confini della Contrada della Tartuca?",
+          "options": [
+            "Le lunghezze delle strade",
+            "Il numero di abitanti",
+            "I corsi d’acqua vicini",
+            "I proprietari dei palazzi dell’epoca"
+          ],
+          "answer": 3,
+          "explanation": "Il Bando si basava sui palazzi e sui loro proprietari, non sulle strade o altri criteri."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-11-9"
+    }
+  ]
+}
