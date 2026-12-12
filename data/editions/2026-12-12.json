@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:35:29.783Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Trattative per cessate il fuoco in Ucraina con mediazione Trump",
+      "summary": "Il presidente degli Stati Uniti Donald Trump ha mediato una proposta di cessate il fuoco tra Ucraina e Russia per le festività di Natale e Capodanno. Dopo telefonate con Vladimir Putin e Volodymyr Zelensky, sono state suggerite tre finestre: dal 24 al 26 dicembre, dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio. È stato anche concordato uno scambio di 3.404 prigionieri.",
+      "context": "La proposta, se accettata, potrebbe ridurre le ostilità durante le feste e aprire la strada a ulteriori negoziati, ma dipende dal consenso di Kiev e Mosca.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/putin-sente-trump-quattro-giorni-di-tregua-per-le-feste.-ok-di-zelensky_0678f67b-52cb-4db5-8a82-a2377561b23e.html"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quali periodi di cessate il fuoco sono stati proposti da Donald Trump per le festività?",
+          "options": [
+            "25‑27 dicembre, 1‑3 gennaio e 7‑9 gennaio",
+            "24‑26 dicembre, 31 dicembre‑2 gennaio e 6‑8 gennaio",
+            "23‑25 dicembre, 30 dicembre‑1 gennaio e 5‑7 gennaio",
+            "26‑28 dicembre, 2‑4 gennaio e 8‑10 gennaio"
+          ],
+          "answer": 1,
+          "explanation": "Le tre finestre proposte sono quelle indicate nell'opzione 0."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-12-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Superbollo SUV: sconto fino a 300 euro nella legge di bilancio",
+      "summary": "La legge di bilancio 2026 introduce un'agevolazione sul superbollo per le auto potenti. Per l'anno fiscale 2027, la soglia di potenza oltre la quale scatta la tassa speciale sale da 185 a 200 kilowatt. Questa modifica, voluta dalla Lega e approvata dopo un vertice di maggioranza a Palazzo Chigi, permetterà ai proprietari di veicoli in questa fascia di potenza di risparmiare fino a 300 euro. Il costo complessivo della misura è stimato in 69,4 milioni di euro su tre anni.",
+      "context": "La decisione risolve un nodo politico che rischiava di bloccare l'iter della manovra economica. L'innalzamento della soglia risponde a richieste del settore automobilistico e di una parte dell'elettorato, ma attira critiche dalle opposizioni che la definiscono un regalo alle auto di lusso. Resta da definire il testo definitivo sul condono fiscale.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUhFZFR3b3lEbm15eTVIaHJ3bngxdUZSdDRwSVhGZmdYbnQxbVE0NmxULWFxSHpuMEFJaU04QWZia1dPYS05T3hvZEw1MEZjVDVKS2ROU0xXNm0xYTZ5R1NZSVMyNEZ3a2xXVkhjT1VtTkwxSmwycEhkVHd2dzZpWUpsTzZpWWNreDZtVll2SmZRNmNBOWxGM3BOeUk1RFFVMm5Sdmx3?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2021/2/22/97122e53c4fd155579783fe3db73bc38.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la modifica principale introdotta dalla legge di bilancio per il 2027?",
+          "options": [
+            "L'abolizione totale della tassa sulle auto potenti",
+            "L'innalzamento della soglia di potenza da 185 a 200 kilowatt",
+            "La riduzione della tassa solo per i veicoli commerciali",
+            "L'introduzione di una nuova tassa per i veicoli elettrici"
+          ],
+          "answer": 1,
+          "explanation": "La norma prevede che per il 2027 la soglia da cui scatta il superbollo passi da 185 a 200 kilowatt, generando uno sconto massimo di 300 euro."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-12-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Intelligenza artificiale rileva frode nei pagamenti di Austin",
+      "summary": "Un utente ha utilizzato l'intelligenza artificiale Claude per analizzare circa 250.000 righe di dati sulle carte di credito del comune di Austin, Texas. L'analisi ha evidenziato 83 pagamenti per circa 212.000 dollari effettuati a un unico studio di design, ATX Design Studio, tra gennaio 2025 e novembre 2026. Le transazioni, di importo inferiore alla soglia di gara d'appalto, sono state approvate dallo stesso titolare della carta. L'indagine giornalistica successiva ha collegato lo studio a Robert Kingham, amministratore del tribunale cittadino, che ha rassegnato le dimissioni il 9 dicembre.",
+      "context": "L'episodio segnala un cambiamento nel controllo della spesa pubblica, dove l'analisi automatizzata dei dati può identificare anomalie invisibili ai controlli manuali. La vicenda evidenzia le lacune nei sistemi di approvazione interna e l'importanza della trasparenza nei registri aziendali per tracciare i beneficiari effettivi dei contratti pubblici.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/claude-ai-may-just-uncovered-172859767.html"
+        }
+      ],
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/4b0696489339dce8a45dc612d5c7b12d6e8eec24655b49092b4cc161d2dc9314/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F78e4c39cbcc97c1a9639d317ec3ddc02.jpg",
+        "credit": "Yahoo",
+        "link": "https://www.yahoo.com/news/politics/articles/claude-ai-may-just-uncovered-172859767.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stata la funzione principale dell'intelligenza artificiale nella scoperta della frode?",
+          "options": [
+            "Identificare il proprietario del studio di design",
+            "Approvare le transazioni sospette",
+            "Analizzare i dati di spesa per evidenziare pattern anomali",
+            "Redigere il rapporto di dimissioni dell'amministratore"
+          ],
+          "answer": 2,
+          "explanation": "Claude ha analizzato i dati delle carte di credito per individuare schemi di spesa ripetitivi e sospetti, mentre il collegamento con la persona specifica è stato fatto dai giornalisti."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-12-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Gotye fa causa a Doechii per il campionamento di Anxiety",
+      "summary": "Il cantante Gotye ha fatto causa alla rapper Doechii e alle sue etichette discografiche per violazione del diritto d'autore, chiedendo almeno dieci milioni di dollari di risarcimento. Secondo l'accusa, la musicista ha campionato la celebre canzone del 2011 \"Somebody That I Used to Know\" nel suo brano di successo \"Anxiety\" senza autorizzazione. Le trattative per raggiungere un accordo sulla licenza economica sono fallite prima e dopo la pubblicazione del pezzo.",
+      "context": "L'uso di campionamenti non autorizzati è una causa frequente di dispute legali nel settore discografico. Il singolo \"Anxiety\" ha ottenuto un grande successo globale e diversi premi Grammy, rendendo particolarmente elevata la posta in gioco sui profitti accumulati.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-doechii-gotye-lawsuit.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/doechii-gotye-10-million-anxiety-sample-lawsuit/"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo Gotye ha citato in giudizio la rapper Doechii?",
+          "options": [
+            "Per non aver pagato i diritti per una tournée congiunta",
+            "Per aver rescisso unilateralmente un contratto di collaborazione",
+            "Per aver copiato la scenografia del suo video musicale",
+            "Per aver utilizzato un campione di un suo brano senza licenza"
+          ],
+          "answer": 3,
+          "explanation": "Gotye sostiene che Doechii abbia inserito parti della sua celebre canzone in \"Anxiety\" senza un accordo di licenza né compensi."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-12-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Possibile scoperta delle prime tre esolune con il telescopio James Webb",
+      "summary": "Un gruppo di astronomi potrebbe aver individuato le prime tre esolune mai scoperte, grazie ai dati del telescopio spaziale James Webb. I tre satelliti naturali orbitano attorno a Storm 58, un pianeta gigante situato nella Nebulosa di Orione con una massa otto volte superiore a quella di Giove. I ricercatori hanno rilevato i cali di luminosità causati dal passaggio delle lune davanti al pianeta, ipotizzando corpi giovani con massa simile a quella terrestre.",
+      "context": "Finché non saranno confermate con ulteriori osservazioni, le esolune rimangono tra gli oggetti più sfuggenti dell'astrofisica: nonostante siano noti migliaia di pianeti extrasolari, finora nessun satellite naturale al di fuori del nostro Sistema solare era mai stato identificato con certezza.",
+      "sources": [
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/telescopio-james-webb-scoperto-tre-esolune/"
+        }
+      ],
+      "image": {
+        "url": "https://www.galileonet.it/wp-content/uploads/2026/12/Low-Res_cfa-056-exoplanet_exomoons3F.jpg",
+        "credit": "Galileo",
+        "link": "https://www.galileonet.it/telescopio-james-webb-scoperto-tre-esolune/"
+      },
+      "quiz": [
+        {
+          "question": "Come sono state individuate le tre potenziali esolune attorno a Storm 58?",
+          "options": [
+            "Misurando le alterazioni dell'orbita della stella madre",
+            "Fotografando direttamente la loro superficie grazie alla luce visibile",
+            "Intercettando onde radio emesse dalla loro densa atmosfera",
+            "Rilevando i cali di luminosità causati dal loro passaggio davanti al pianeta"
+          ],
+          "answer": 3,
+          "explanation": "Gli astronomi hanno sfruttato il metodo del transito, osservando le minuscole diminuzioni di luce emessa dal pianeta mentre le lune gli passavano davanti."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-12-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Euro digitale: la Bce prepara la fase pilota con 19 banche",
+      "summary": "Piero Cipollone, membro del Comitato esecutivo della Banca centrale europea, ha annunciato che serviranno tra quattro e sei mesi per avviare la fase pilota dell'euro digitale. Il test coinvolgerà 19 banche della zona euro. Secondo Cipollone, la sfida decisiva sarà politica: bisognerà scrivere con cura le norme e spiegare chiaramente ai cittadini come e perché usare questo nuovo strumento di pagamento.",
+      "context": "L'euro digitale punta a offrire un'alternativa pubblica e sicura ai contanti e ai circuiti di pagamento privati esteri. Il successo del progetto dipenderà dal quadro normativo europeo e dall'effettiva adozione da parte dei consumatori.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/12/news/euro_digitale_da_settembre_parte_la_fase_pilota_che_portera_al_test_della_bce-425789248/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/11/200836442-3da84c11-d29d-42d0-b7b6-b08a4066a9c3.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/2026/12/12/news/euro_digitale_da_settembre_parte_la_fase_pilota_che_portera_al_test_della_bce-425789248/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Quale sarà la sfida principale legata all'euro digitale secondo la Banca centrale europea?",
+          "options": [
+            "Sostituire del tutto e rendere illegale il denaro contante",
+            "Trovare un numero maggiore di istituti bancari per il test",
+            "Definire le norme legali e spiegarne l'uso ai cittadini",
+            "Risolvere i limiti tecnici dell'infrastruttura informatica"
+          ],
+          "answer": 2,
+          "explanation": "Oltre alla sperimentazione tecnica con le banche, la sfida chiave sarà approvare regole chiare e far comprendere ai cittadini l'utilità del nuovo metodo di pagamento."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-12-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "James Cameron firma accordo con Skydance per due film ad alto budget",
+      "summary": "Il regista James Cameron, tramite la sua casa Lightstorm, ha firmato un accordo esclusivo con Skydance. Cameron svilupperà, scriverà e produrrà contenuti originali per cinema e televisione e dirigerà due film evento ad alto budget, e prevede la produzione di storie anche per altri registi.",
+      "context": "Il patto porta un regista di grande successo fuori dal tradizionale circuito Disney, potenziando Skydance come concorrente nel mercato dei film ad alto budget e aprendo nuove opportunità per contenuti originali su più piattaforme.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/james-cameron-firma-accordo-con-skydance-fara-due-film-ad-alto_862ec05d-9264-457a-8f80-1f9adb30db78.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/4/28/aad5b05742b7f0854400f57eca9eb8da.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/james-cameron-firma-accordo-con-skydance-fara-due-film-ad-alto_862ec05d-9264-457a-8f80-1f9adb30db78.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale attività che James Cameron svolgerà per Skydance secondo l'accordo?",
+          "options": [
+            "Realizzare Avatar 4",
+            "Dirigere due film ad alto budget",
+            "Solo produrre serie televisive",
+            "Acquisire Warner Bros."
+          ],
+          "answer": 1,
+          "explanation": "L'accordo prevede che Cameron diriga due grandi film evento per il cinema."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-12-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Boston Celtics vincono la Nba Cup a Indianapolis",
+      "summary": "I Boston Celtics hanno conquistato la Nba Cup battendo i San Antonio Spurs 94-84 nella finale disputata a Indianapolis. Nonostante una rimonta degli Spurs nell'ultimo quarto, Boston ha chiuso la partita con uno strappo decisivo. Paul George ha segnato 22 punti, seguito da Derrick White con 19. Per gli Spurs, Victor Wembanyama ha realizzato 30 punti, ma non è stato sufficiente per evitare la sconfitta.",
+      "context": "La Nba Cup è un torneo invernale che offre un trofeo intermedio nella stagione regolare. La vittoria dei Celtics consolida la loro competitività, mentre la sconfitta degli Spurs arriva nonostante la prestazione individuale di Wembanyama, stella emergente della lega.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/12/nba-cup-a-indianapolis-e-trionfo-per-i-boston-celtics_9a35ecd7-9f52-4ec2-aae6-d4adc87f58b8.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2025/4/30/4d6eec60c67d92bca14e851dcb42574a.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/12/nba-cup-a-indianapolis-e-trionfo-per-i-boston-celtics_9a35ecd7-9f52-4ec2-aae6-d4adc87f58b8.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale squadra ha vinto la finale della Nba Cup a Indianapolis?",
+          "options": [
+            "Golden State Warriors",
+            "Boston Celtics",
+            "San Antonio Spurs",
+            "Los Angeles Lakers"
+          ],
+          "answer": 1,
+          "explanation": "I Boston Celtics hanno sconfitto i San Antonio Spurs 94-84 nella finale disputata a Indianapolis."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-12-7"
+    },
+    {
+      "category": "storia",
+      "tag": "12 dicembre 2000",
+      "title": "La Corte suprema USA decide le elezioni del 2000 a favore di Bush",
+      "summary": "Il 12 dicembre 2000, la Corte suprema degli Stati Uniti ha bloccato il riconteggio manuale dei voti in Florida, stabilendo che non esisteva un metodo uniforme per completare la verifica entro i termini di legge. La decisione, presa con cinque voti a favore e quattro contrari, ha confermato la vittoria di George W. Bush nello Stato. Questo esito gli ha garantito i 25 grandi elettori della Florida, portandolo a 271 voti totali e assicurandogli la presidenza contro Al Gore, che si è fermato a 266.",
+      "context": "La sentenza ha introdotto il principio che la Corte suprema può intervenire direttamente nelle elezioni presidenziali in caso di disuguaglianze di trattamento tra elettori. Ha lasciato un'eredità di profonda polarizzazione politica e sollevato dubbi sulla legittimità dell'intervento giudiziario in materia elettorale, influenzando le future discussioni sulle riforme del Collegio Elettorale.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Bush_contro_Gore"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/1280px-George-W-Bush.jpeg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:George-W-Bush.jpeg"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stata la motivazione principale della Corte suprema per bloccare il riconteggio in Florida?",
+          "options": [
+            "Al Gore non aveva presentato la richiesta di riconteggio entro i termini legali",
+            "Il riconteggio avrebbe violato la clausola di eguale protezione per l'uso di metodi diversi nelle contee",
+            "La Corte suprema della Florida non aveva la giurisdizione per ordinare il riconteggio",
+            "Il tempo necessario per il riconteggio superava il mandato presidenziale in scadenza"
+          ],
+          "answer": 1,
+          "explanation": "La Corte ha stabilito che l'uso di criteri diversi per il conteggio delle schede nelle diverse contee violava il diritto all'uguale protezione garantito dalla Costituzione."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-12-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Galla Placidia",
+      "title": "La donna che fu figlia, moglie, madre e nipote di imperatori romani",
+      "summary": "Galla Placidia visse tra il quarto e il quinto secolo ed ebbe un legame di parentela diretto con ben dieci imperatori romani. Fu figlia di Teodosio I, sorella di Arcadio e Onorio, moglie di un re visigoto e di un imperatore romano, madre di Valentiniano III e zia di Teodosio II. Fu anche ostaggio e regina dei Visigoti prima di governare l'Impero romano d'Occidente come reggente.",
+      "context": "La figura di Galla Placidia si inserisce nel turbolento periodo della caduta dell'Impero romano d'Occidente, segnato dalle invasioni barbariche e dal fragile equilibrio tra generali romani e popolazioni germaniche. La sua vita dimostra come i matrimoni dinastici fossero usati come strumenti politici.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Galla_Placidia"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Aelia_Galla_Placidia.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Aelia_Galla_Placidia.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale fu il ruolo politico principale di Galla Placidia durante la sua vita?",
+          "options": [
+            "Governò come regina indiscussa dei Visigoti per quarant'anni",
+            "Fu esclusivamente una figura religiosa senza incarichi politici",
+            "Regnò da sola come imperatrice d'Oriente a Costantinopoli",
+            "Fu reggente per il figlio Valentiniano III in Occidente"
+          ],
+          "answer": 3,
+          "explanation": "Galla Placidia tornò in Occidente e fu reggente per dodici anni per il giovanissimo figlio Valentiniano III."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-12-9"
+    }
+  ]
+}
