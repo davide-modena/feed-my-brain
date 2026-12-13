@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:37:53.558Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Esplosione in fabbrica di ordigni a Barič, 11 morti e quasi 1.800 feriti",
+      "summary": "Sabato notte una serie di violente esplosioni ha colpito la fabbrica di esplosivi di Barič, a circa trenta chilometri da Belgrado. Il bilancio è di almeno undici morti e quasi milleottocento feriti, tra cui circa novanta bambini. L'onda d'urto è stata avvertita nella capitale, provocando un sisma di magnitudo 2,8. È stata dichiarata emergenza, evacuata la popolazione e avviate indagini, con il sabotaggio ancora ipotizzato.",
+      "context": "L'incidente ha devastato una zona densamente abitata, evidenziando i rischi delle strutture militari vicino a centri civili e sollevando dubbi su possibili sabotaggi legati a forniture di armi.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUNyUlcxYVJ5elhiVWZmYVZ1V3RlSWNGM1pPNTBMQnBFSW01c2N4ZVo4dUJjaUhuMDVBSk1KZVY1ZFVvNnRuN2xQck9iTTBfZUt0VlRkOG00V3BDZkctSVdZc3dOZnJqLWZ0d1NFQ2FDcXJ5eWNqYUlVYlJNa3RLVWsyblNNOExXU1pubDA0MHZxdmV3UXBxQWJGUmRUQUJOZUV3czFuRjl0S0U?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/12/13a13ba25f9258edcb91424439c4bd59.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html"
+      },
+      "quiz": [
+        {
+          "question": "Quante persone sono morte nell'esplosione della fabbrica di ordigni a Barič?",
+          "options": [
+            "Venti",
+            "Quindici",
+            "Otto",
+            "Undici"
+          ],
+          "answer": 3,
+          "explanation": "Le fonti riportano almeno undici morti."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-13-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Stallo sul condono: parere negativo del ministro Giuli",
+      "summary": "La maggioranza di governo è in stallo sul decreto condono a causa del parere negativo del ministro della Cultura Alessandro Giuli. Le modifiche proposte non soddisfano i requisiti: mancano il riconoscimento dei 12 mesi per le soprintendenze e l'allineamento ai vincoli del condono del 2003. Nonostante gli sforzi, la trattativa si è incagliata, con la speranza di uno sblocco nei prossimi giorni.",
+      "context": "Il blocco sul condono rallenta l'approvazione della manovra economica, che include anche misure su sanità e pensioni. La scadenza dei tempi parlamentari rende urgente trovare un'intesa per evitare l'impasse legislativa.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/fumata-nera-sul-condono-e-stallo-nella-maggioranza_f646bcd3-f136-41fe-ba9b-d7fb6037d4de.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/12/fumata-nera-sul-condono-e-stallo-nella-maggioranza_f646bcd3-f136-41fe-ba9b-d7fb6037d4de.html"
+      },
+      "quiz": [
+        {
+          "question": "Perché il ministro Giuli ha mantenuto un parere negativo sul condono?",
+          "options": [
+            "Perché non erano riconosciuti i 12 mesi per le soprintendenze",
+            "Perché mancava l'obbligo di polizza antisismica",
+            "Perché i tempi per i Comuni erano troppo lunghi",
+            "Perché mancava l'autocertificazione per le compravendite"
+          ],
+          "answer": 0,
+          "explanation": "Il testo specifica che mancano ancora il riconoscimento dei 12 mesi effettivi per le soprintendenze e la volontà di conformarsi ai vincoli del 2003."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-13-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "OpenAI dimostra la Congettura di Riemann Estesa con verifiche Lean",
+      "summary": "OpenAI ha pubblicato una dimostrazione formale della Congettura di Riemann Estesa per funzioni zeta di Dedekind e funzioni L di Hecke e Artin. Il codice, scritto nel linguaggio Lean, comprende 1.081 moduli e quasi 200.000 righe. Le verifiche indipendenti hanno confermato che la dimostrazione compila senza errori e che i teoremi dipendono solo da assiomi standard, validando la correttezza logica del software.",
+      "context": "La verifica formale con strumenti come Lean è cruciale in matematica per eliminare errori umani. Questo evento segna un passo significativo nell'uso dell'intelligenza artificiale per risolvere problemi matematici di alto livello, offrendo una prova verificabile da macchine.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/PrimeDuality.svg/1280px-PrimeDuality.svg.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:PrimeDuality.svg"
+      },
+      "quiz": [
+        {
+          "question": "Cosa hanno confermato le verifiche indipendenti sulla dimostrazione di OpenAI?",
+          "options": [
+            "Che la congettura era falsa",
+            "Che il codice compila senza errori e usa solo assiomi standard",
+            "Che la dimostrazione contiene errori logici",
+            "Che il codice richiede accesso a internet per funzionare"
+          ],
+          "answer": 1,
+          "explanation": "Le verifiche hanno mostrato che la compilazione è riuscita senza errori e che i teoremi dipendono solo da assiomi accettati, validando la correttezza formale."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-13-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Travis Scott ottiene la sua prima candidatura ai Golden Globe per The Odyssey",
+      "summary": "Il rapper statunitense Travis Scott ha ricevuto la sua prima candidatura ai Golden Globe grazie al brano \"When I'm Home\", realizzato per il film The Odyssey diretto da Christopher Nolan. La canzone, che accompagna i titoli di coda della pellicola, è stata composta insieme a Ludwig Göransson e al cantautore James Blake. Il film, in cui Scott fa anche un breve cameo, ha ottenuto nove candidature complessive.",
+      "context": "The Odyssey è risultato il film più cercato al mondo su Google nel 2026. La cerimonia dell'ottantaquattresima edizione dei Golden Globe si terrà il 10 gennaio 2027 a Beverly Hills e sarà presentata per il terzo anno consecutivo da Nikki Glaser.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/travis-scott-first-golden-globe-nomination-the-odyssey/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-travis-scott-odyssey.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/travis-scott-first-golden-globe-nomination-the-odyssey/"
+      },
+      "quiz": [
+        {
+          "question": "Per quale contributo Travis Scott ha ottenuto la sua prima candidatura ai Golden Globe?",
+          "options": [
+            "Per l'intera colonna sonora strumentale del film",
+            "Per la sua interpretazione come miglior attore non protagonista",
+            "Per la regia della sequenza dei titoli di coda",
+            "Per la migliore canzone originale con il brano \"When I'm Home\""
+          ],
+          "answer": 3,
+          "explanation": "Travis Scott è stato candidato per la migliore canzone originale con il brano \"When I'm Home\", scritto insieme a Ludwig Göransson e James Blake per The Odyssey."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-13-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "I Velociraptor erano quattro specie diverse",
+      "summary": "Secondo uno studio pubblicato su Pnas da ricercatori dell'American Museum of Natural History e della Stony Brook University, i fossili finora attribuiti al Velociraptor mongoliensis appartengono in realtà a quattro specie distinte. Per distinguerle, gli scienziati hanno sviluppato un algoritmo statistico basato su tratti anatomici stabili fin dallo sviluppo embrionale, come la posizione dei nervi cranici e dei vasi sanguigni, che non mutano con l'età o la crescita dell'animale.",
+      "context": "Stabilire i confini tra specie fossili è una sfida storica della paleontologia, spesso legata a valutazioni soggettive. Questo nuovo metodo quantitativo offre uno strumento oggettivo per riesaminare collezioni di reperti ed evitare errori di classificazione.",
+      "sources": [
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/velociraptor-non-una-specie-ma-quattro/"
+        }
+      ],
+      "image": {
+        "url": "https://www.galileonet.it/wp-content/uploads/2026/12/d118dd76-16b7-42f9-ab14-2065574fdda8.webp",
+        "credit": "Galileo",
+        "link": "https://www.galileonet.it/velociraptor-non-una-specie-ma-quattro/"
+      },
+      "quiz": [
+        {
+          "question": "Come hanno fatto i ricercatori a identificare le quattro specie distinte?",
+          "options": [
+            "Analizzando tratti scheletrici stabili che non cambiano con la crescita",
+            "Confrontando campioni di DNA fossile estratti dagli artigli",
+            "Esaminando le impronte di piumaggio conservate nella roccia",
+            "Misurando unicamente la lunghezza totale degli scheletri adulti"
+          ],
+          "answer": 0,
+          "explanation": "Lo studio si è basato su caratteri cranici stabili fin dallo sviluppo embrionale e indipendenti dall'età o dalla crescita dell'animale."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-13-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Il petrolio scende ai minimi da agosto sulle speranze di tregua con l'Iran",
+      "summary": "Il prezzo del greggio Brent è sceso di quasi il 5%, toccando gli 85,62 dollari al barile, il livello più basso dal 27 agosto. Il calo riflette i segnali di distensione nel conflitto con l'Iran: la Camera dei rappresentanti statunitense ha approvato una risoluzione per limitare l'azione militare senza il Congresso, mentre in Israele il nuovo primo ministro Gadi Eisenkot ha preso il posto di Benjamin Netanyahu.",
+      "context": "Gli analisti avvertono che i mercati stanno scommettendo su un'ipotesi di pace non ancora certa. Resta da verificare se il cambio di governo a Israele e le pressioni parlamentari americane consentiranno davvero di normalizzare il traffico petrolifero nello stretto di Hormuz.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/cbd2239021c7a720e039aaa674a556ead408e066/797_0_3867_3094/master/3867.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=58b43e8c74e82a42fa1738745a57abd3",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha favorito il recente calo del prezzo del petrolio?",
+          "options": [
+            "Le speranze di una tregua nel conflitto tra Stati Uniti, Israele e Iran",
+            "L'annuncio di un aumento record della produzione di greggio statunitense",
+            "La fine delle tensioni commerciali tra Stati Uniti e Cina",
+            "Una drastica riduzione globale della domanda di carburante per trasporti"
+          ],
+          "answer": 0,
+          "explanation": "Il calo del prezzo è stato innescato dai segnali di distensione politica e militare emersi negli Stati Uniti e in Israele riguardo alla guerra con l'Iran."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-13-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Robert De Niro torna a condurre il Saturday Night Live dopo sedici anni",
+      "summary": "Ieri sera Robert De Niro è tornato a condurre il programma comico Saturday Night Live per la quarta volta, a sedici anni dalla sua ultima apparizione come presentatore. L'attore ha aperto la puntata con uno sketch ispirato al suo celebre personaggio di Taxi Driver. Durante la trasmissione ha anche interrotto la finzione comica di una finta intervista per attaccare duramente Donald Trump, accusandolo di stare distruggendo il Paese.",
+      "context": "De Niro esprime da anni una ferma e aperta opposizione pubblica a Donald Trump. La sua partecipazione al celebre varietà satirico statunitense conferma come il programma resti un palcoscenico centrale per il commento politico e l'attualità americana.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/snl-robert-de-niro-taxi-driver-violent-opening-monologue-1236973300/"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-12.21.36-AM.png?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/"
+      },
+      "quiz": [
+        {
+          "question": "Quale figura politica ha attaccato De Niro durante uno sketch del Saturday Night Live?",
+          "options": [
+            "Barack Obama",
+            "Robert Mueller",
+            "Joe Biden",
+            "Donald Trump"
+          ],
+          "answer": 3,
+          "explanation": "Durante lo sketch 'You Talkin' to Me?', De Niro ha interrotto la scena per criticare apertamente Donald Trump, affermando che sta distruggendo il Paese."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-13-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Anthony Joshua batte Tyson Fury ai punti nel match dei pesi massimi",
+      "summary": "A Cardiff, Anthony Joshua ha battuto Tyson Fury ai punti al termine di un atteso incontro di pugilato per i pesi massimi durato dodici riprese. Nonostante le previsioni della vigilia che annunciavano un finale per atterramento, la sfida si è conclusa con una decisione a maggioranza dei giudici a favore di Joshua. Il match si è rivelato poco spettacolare e ricco di interruzioni, ma Joshua è apparso più disciplinato ed efficace rispetto a un Fury stanco.",
+      "context": "La sfida tra i due campioni britannici era attesa da oltre dieci anni e rappresentava un momento cruciale per la categoria dei pesi massimi. La vittoria rilancia la carriera di Joshua, mentre per Fury la prestazione opaca solleva dubbi sul suo futuro.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/c3a5e8ed3d296fcde150c19eaab772e77bd72161/264_0_3984_3187/master/3984.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88b44840f4a3f13180bf971729499c9c",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat"
+      },
+      "quiz": [
+        {
+          "question": "Come si è concluso l'incontro tra Anthony Joshua e Tyson Fury a Cardiff?",
+          "options": [
+            "Con la squalifica di Tyson Fury decisa dall'arbitro sul ring",
+            "Con un pareggio unanime decretato da tutti i giudici di gara",
+            "Con un atterramento al tappeto messo a segno da Tyson Fury",
+            "Con la vittoria ai punti di Anthony Joshua dopo dodici riprese"
+          ],
+          "answer": 3,
+          "explanation": "Joshua ha vinto per decisione a maggioranza dei giudici dopo aver disputato tutte le dodici riprese previste."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-13-7"
+    },
+    {
+      "category": "storia",
+      "tag": "13 dicembre 1545",
+      "title": "Si apre il Concilio di Trento per arginare la Riforma protestante",
+      "summary": "Il 13 dicembre 1545 si apre nella cattedrale di San Vigilio a Trento il diciannovesimo concilio ecumenico della Chiesa cattolica. Convocata da papa Paolo III e ospitata dal principe-vescovo Cristoforo Madruzzo, l'assemblea nasce per arginare la diffusione delle dottrine di Martin Lutero e Giovanni Calvino. La scelta di Trento risponde a un compromesso politico e geografico: la città è infatti di cultura italiana, ma inserita nei confini del Sacro Romano Impero.",
+      "context": "I lavori hanno ridefinito la dottrina cattolica e la disciplina ecclesiastica, dando vita alla Controriforma. Il concilio ha lasciato in eredità il modello del cattolicesimo tridentino, che ha segnato l'organizzazione e la teologia della Chiesa per secoli, fino al Novecento.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Concilio_di_Trento"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sebastiano_Ricci_034.jpg/1280px-Sebastiano_Ricci_034.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Sebastiano_Ricci_034.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale fu la motivazione fondamentale che portò alla convocazione del Concilio di Trento?",
+          "options": [
+            "Eleggere un nuovo pontefice dopo una lunga crisi istituzionale a Roma",
+            "Rafforzare la Chiesa cattolica e rispondere alla diffusione della Riforma protestante",
+            "Sostenere le rivendicazioni teologiche avanzate da Martin Lutero",
+            "Trasferire la sede pontificia entro i confini del Sacro Romano Impero"
+          ],
+          "answer": 1,
+          "explanation": "Il concilio venne convocato per contrastare le dottrine luterane e calviniste, riaffermando i dogmi cattolici e avviando la Controriforma."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-13-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Casa dei Vettii",
+      "title": "La lussuosa casa di Pompei appartenuta a due ex schiavi",
+      "summary": "A Pompei, tra le dimore più sontuose ed elegantemente affrescate spicca la Casa dei Vettii, appartenuta ad Aulo Vettio Conviva e Aulo Vettio Restituto. Gli anelli-sigillo ritrovati accanto alla cassaforte, incisi con un caduceo e un'anfora, indicano che i due erano commercianti di vino arricchiti. Il dettaglio più sorprendente riguarda la loro condizione sociale: erano con ogni probabilità liberti, ovvero schiavi affrancati capaci di accumulare una straordinaria fortuna economica.",
+      "context": "Nel primo secolo dopo Cristo la società romana consentiva una notevole ascesa economica ai liberti. Pur esclusi dalle cariche politiche maggiori, molti ex schiavi dominavano il commercio e ostentavano il nuovo status nobiliare decorando sontuosamente le proprie abitazioni.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Casa_dei_Vettii"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Casa_dei_Vettii_WLM24_%2823%29.jpg/1280px-Casa_dei_Vettii_WLM24_%2823%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Casa_dei_Vettii_WLM24_(23).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Qual era la singolare condizione sociale dei ricchi proprietari della Casa dei Vettii?",
+          "options": [
+            "Erano senatori inviati da Roma per amministrare la città",
+            "Erano mercanti di vino arricchiti, in origine schiavi affrancati",
+            "Erano patrizi decaduti che affittavano stanze ai viaggiatori",
+            "Erano noti pittori e architetti responsabili degli affreschi"
+          ],
+          "answer": 1,
+          "explanation": "I proprietari della casa, Aulo Vettio Conviva e Aulo Vettio Restituto, erano liberti, ovvero ex schiavi che avevano fatto fortuna con il commercio del vino."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-13-9"
+    }
+  ]
+}
