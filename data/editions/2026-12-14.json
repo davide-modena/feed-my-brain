@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:33:46.369Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "G20 a Miami: von der Leyen, Costa e Burnham restano in sala durante il video di Putin",
+      "summary": "Oggi, al vertice del G20 a Miami, i leader europei Ursula von der Leyen, presidente del Consiglio Antonio Costa, e il premier britannico Andy Burnham hanno deciso di rimanere nella sala durante il collegamento video del presidente russo Vladimir Putin. La scelta è stata presentata come una condanna inequivocabile dell’invasione russa dell’Ucraina e una richiesta di cessate il fuoco immediato.",
+      "context": "La decisione dei leader di restare nella sala segna una risposta simbolica del G20 all’aggressione russa, mostrando unità tra Europa e Regno Unito e sottolineando la pressione diplomatica per un cessate il fuoco.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/9/02/1788306815275_.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha deciso di rimanere nella sala durante il collegamento video di Putin al G20 di Miami?",
+          "options": [
+            "Solo Antonio Costa",
+            "Nessuno dei tre",
+            "Solo Ursula von der Leyen",
+            "Ursula von der Leyen, Antonio Costa e Andy Burnham"
+          ],
+          "answer": 3,
+          "explanation": "Tutti e tre i leader hanno scelto di restare in sala per condannare l’invasione russa."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-14-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Indagine sugli Elkann per presunta esportazione illegale di opere d'arte",
+      "summary": "La Procura di Roma ha iscritto John, Lapo e Ginevra Elkann nel registro degli indagati per la presunta esportazione illegale di tre opere d'arte dal patrimonio di Gianni Agnelli. I quadri, tra cui lavori di De Chirico, Balla e Monet, si trovano nella villa di Saint Moritz. I legali degli Elkann denunciano una violazione del segreto istruttorio, mentre lo staff di Margherita Agnelli accoglie positivamente l'inchiesta.",
+      "context": "L'episodio si inserisce nella lunga controversia sull'eredità di Gianni Agnelli. L'inchiesta riguarda il rispetto delle norme sul patrimonio culturale italiano e potrebbe chiarire la destinazione finale di opere di valore storico e artistico.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/i-fratelli-elkann-indagati-per-i-quadri-delleredita_53a42b8c-8673-4d1c-bd25-c410cba5a5c0.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/14c8fa27b84bfe999ae7920ffb091f9e.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/i-fratelli-elkann-indagati-per-i-quadri-delleredita_53a42b8c-8673-4d1c-bd25-c410cba5a5c0.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'accusa principale mossa ai fratelli Elkann nell'inchiesta della Procura di Roma?",
+          "options": [
+            "Aver nascosto i quadri per non pagarne le tasse di successione",
+            "Aver venduto illegalmente i quadri a collezionisti privati",
+            "Aver esportato opere d'arte dall'Italia senza autorizzazione ministeriale",
+            "Aver danneggiato fisicamente le opere durante il trasferimento"
+          ],
+          "answer": 2,
+          "explanation": "L'indagine riguarda la presunta espatrio di tre opere senza l'autorizzazione del Ministero della Cultura, come richiesto dal Codice dei Beni Culturali."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-14-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Intelligenza artificiale per prevedere le epidemie legate a El Niño",
+      "summary": "I ricercatori stanno sviluppando un modello di allerta precoce che utilizza l'intelligenza artificiale per raccogliere e organizzare dati sanitari da fonti web frammentate. L'obiettivo è anticipare i focolai di malattie infettive scatenati dai cambiamenti climatici legati a El Niño, come piogge eccessive o siccità. Il sistema mira a superare la mancanza di sorveglianza continua dopo le crisi, permettendo risposte amministrative più rapide e mirate per ridurre l'impatto sulle comunità locali.",
+      "context": "El Niño altera i modelli meteorologici globali, creando condizioni favorevoli alla diffusione di malattie trasmesse da vettori come le zanzare. Senza dati georeferenziati costanti, è difficile correlare i cambiamenti climatici ai focolai epidemici. Questo approccio tecnologico è cruciale per integrare la previsione meteorologica con la salute pubblica, riducendo la mortalità e i danni economici in regioni vulnerabili.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il principale vantaggio dell'uso dell'intelligenza artificiale in questo modello di allerta?",
+          "options": [
+            "Prevede con certezza assoluta l'esatta data di ogni epidemia",
+            "Raccoglie e organizza automaticamente dati sanitari da siti web dispersi",
+            "Sostituisce completamente la necessità di vaccini nelle comunità locali",
+            "Elimina la necessità di monitoraggio delle zanzare da parte delle autorità"
+          ],
+          "answer": 1,
+          "explanation": "L'IA viene utilizzata per estrarre e strutturare dati sanitari da fonti web frammentate, rendendo l'analisi più efficiente e scalabile rispetto alla ricerca manuale."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-14-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Il MIT invierà nello spazio “Rapper’s Delight” inciso su dischi d’oro",
+      "summary": "I ricercatori del Massachusetts Institute of Technology hanno inciso i testi e i crediti della versione lunga di “Rapper’s Delight” su due dischi di silicio rivestiti d’oro. I dischi fanno parte del progetto “Hip‑Hop Deep Space Monument”, che prevede di lanciare tra 50 e 100 dischi contenenti brani rap classici entro il 2029, in occasione del 50° anniversario della canzone. Il processo è stato osservato da Master Gee dei Sugarhill Gang.",
+      "context": "Il progetto vuole conservare la cultura hip‑hop come capsule temporale nello spazio, analogamente ai dischi d’oro dei Voyager, e segnare il cinquantesimo anniversario di “Rapper’s Delight”.",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://hoodline.com/2026/12/mit-etches-rapper-s-delight-onto-gold-discs-bound-for-deep-space-by-2029/"
+        }
+      ],
+      "image": {
+        "url": "https://img.hoodline.com/2026/12/mit-etches-rapper-s-delight-onto-gold-discs-bound-for-deep-space-by-2029.webp",
+        "credit": "Hoodline",
+        "link": "https://hoodline.com/2026/12/mit-etches-rapper-s-delight-onto-gold-discs-bound-for-deep-space-by-2029/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa prevede di inviare il MIT nello spazio entro il 2029?",
+          "options": [
+            "Satelliti scientifici",
+            "Hard disk con film",
+            "Vinili di musica pop",
+            "Dischi di silicio rivestiti d’oro con i testi di Rapper’s Delight"
+          ],
+          "answer": 3,
+          "explanation": "Il progetto prevede di lanciare dischi di silicio rivestiti d’oro con i testi di Rapper’s Delight."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-14-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Vomi fossilizzati svelano la caccia dei plesiosauri",
+      "summary": "Uno studio pubblicato su Geological Magazine identifica resti fossilizzati di vomito di plesiosauri trovati a 50 km dalla costa della Norvegia. I fossili contengono gusci di molluschi che vivevano in acque salate stabili, non nei delta fluviali dove sono stati scoperti. Il paleontologo Dirk Knaust conclude che i rettili raccoglievano prede sul fondale marino profondo e poi si spostavano in acque poco profonde per espellere i residui indigeribili, simile al comportamento di gufi e foche.",
+      "context": "La scoperta chiarisce un aspetto specifico dell'ecologia dei plesiosauri, mostrando come la loro anatomia influenzasse la strategia di alimentazione. Collega la biologia dei rettili marini giurassici a comportamenti osservabili in specie moderne, offrendo un modello per comprendere l'interazione tra predatori e habitat costieri nell'era mesozoica.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/plesiosaurs-feeding-on-sea-floor.webp",
+        "credit": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+      },
+      "quiz": [
+        {
+          "question": "Perché i gusci di molluschi trovati nel vomito fossile erano in un ambiente non adatto alla loro sopravvivenza?",
+          "options": [
+            "I gusci erano stati gettati lì da tempeste marine moderne",
+            "Erano stati trasportati lì dai plesiosauri dopo averli catturati in mare aperto",
+            "I molluschi potevano sopravvivere in qualsiasi tipo di acqua salata o dolce",
+            "I plesiosauri vivevano esclusivamente nei delta fluviali"
+          ],
+          "answer": 1,
+          "explanation": "I molluschi richiedevano salinità stabile del mare aperto, ma sono stati trovati in un delta fluviale; i plesiosauri li portarono lì per espellerli."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-14-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "La Bce si prepara a un nuovo rialzo dei tassi",
+      "summary": "La Banca centrale europea si prepara ad alzare nuovamente i tassi di interesse nella riunione di questa settimana, con un probabile aumento di venticinque punti base. L'intervento mira a contrastare un'inflazione ancora al 3,7%, alimentata dai rincari energetici, mentre l'economia dell'area euro registra una modesta crescita dello 0,2%. La decisione precede il cambio al vertice dell'istituto, dove a febbraio il nuovo presidente Pablo Hernandez de Cos prenderà il posto di Christine Lagarde.",
+      "context": "La mossa si inserisce in una stretta globale guidata anche da Stati Uniti e Regno Unito. Per Francoforte l'incognita principale riguarda il 2027, tra nuove stime di inflazione al rialzo, tensioni geopolitiche ed elezioni cruciali in Francia e Italia.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/ansa-la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del_6a1213cf-c5d8-4747-9c1b-84002175feff.html"
+        },
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/13/ansa-la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del_6a1213cf-c5d8-4747-9c1b-84002175feff.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la motivazione principale del nuovo rialzo dei tassi da parte della Bce?",
+          "options": [
+            "Frenare un'inflazione ancora al 3,7% legata ai costi energetici",
+            "Sostenere un crollo improvviso dell'economia dell'area euro",
+            "Compensare un taglio aggressivo dei tassi negli Stati Uniti",
+            "Finanziare l'introduzione delle nuove banconote in euro"
+          ],
+          "answer": 0,
+          "explanation": "La Bce intende intervenire per contenere l'inflazione, che si attesta ancora al 3,7% per via delle pressioni energetiche."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-14-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "La Venere elettrica debutta a Cannes, in uscita il 29 dicembre",
+      "summary": "‘La Venere elettrica’, commedia romantica di Pierre Salvadori, ha aperto il Festival di Cannes 2026 tra polemiche. Il film, con Pio Marmaï, Anaïs Demoustier e Gilles Lellouche, è ambientato nella Parigi dei primi del Novecento e segue Suzanne, finta medium, che aiuta il pittore Antoine a riconnettersi con la moglie defunta. La pellicola arriverà nelle sale il 29 dicembre.",
+      "context": "L’apertura a Cannes segna il ritorno di Salvadori al festival e pone il film al centro dell’attenzione della critica francese, mentre la sua distribuzione a fine anno lo rende un appuntamento per il pubblico italiano.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/13/la-venere-elettrica-tra-commedia-romantica-e-feuilleton_e68a0d56-7d0f-4551-9b31-dd39c75adfd5.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/0144cb1749bb2e4acdba8eb3c7f4b523.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/13/la-venere-elettrica-tra-commedia-romantica-e-feuilleton_e68a0d56-7d0f-4551-9b31-dd39c75adfd5.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la data di uscita in sala di 'La Venere elettrica'?",
+          "options": [
+            "15 novembre",
+            "1 gennaio",
+            "14 dicembre",
+            "29 dicembre"
+          ],
+          "answer": 3,
+          "explanation": "Il comunicato indica la data di uscita il 29 dicembre."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-14-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Kane vince il premio BBC Sports Personality of the Year 2026",
+      "summary": "Harry Kane, capitano dell'Inghilterra e attaccante del Bayern Monaco, ha vinto il premio BBC Sports Personality of the Year 2026. Il 33enne, quinto inglese a vincere il Pallone d'Oro, ha guidato la sua nazionale al terzo posto ai Mondiali e ha contribuito al successo nel gruppo della Nations League. Ha ricevuto anche il premio come miglior calciatore maschile dell'anno, battendo in votazione Bellingham, Mbappé, Rodri e Yamal.",
+      "context": "Il riconoscimento consolida la stagione eccezionale di Kane, che ha unito il titolo individuale più prestigioso del calcio mondiale a risultati significativi in nazionale. La vittoria al premio BBC, basato sul voto del pubblico, riflette l'alto profilo del giocatore in Europa e la sua leadership in Inghilterra.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+        "credit": "BBC Sport",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quale traguardo individuale ha ottenuto Harry Kane nel mese di ottobre?",
+          "options": [
+            "Ha stabilito il record di presenze nella storia della Premier League",
+            "È diventato il quinto inglese a vincere il Pallone d'Oro",
+            "Ha vinto la Champions League con il Bayern Monaco",
+            "Ha vinto il premio come miglior portiere del mondo"
+          ],
+          "answer": 1,
+          "explanation": "Il materiale specifica che a ottobre Kane è stato incoronato miglior giocatore al mondo, diventando solo il quinto inglese nella storia a vincere il Pallone d'Oro."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-14-7"
+    },
+    {
+      "category": "storia",
+      "tag": "14 dicembre 1900",
+      "title": "Max Planck pubblica i fondamenti della teoria quantistica",
+      "summary": "Il 14 dicembre 1900, il fisico tedesco Max Planck presenta all'Accademia delle Scienze di Berlino i risultati delle sue ricerche sulla radiazione del corpo nero. Per spiegare i dati sperimentali, introduce l'ipotesi che l'energia non sia continua, ma emessa o assorbita in pacchetti discreti chiamati quanti. Questa scoperta risolve un paradosso della fisica classica e segna la nascita della meccanica quantistica, cambiando radicalmente la comprensione della materia e della luce.",
+      "context": "La teoria quantistica ha superato i limiti della fisica newtoniana, permettendo di spiegare fenomeni atomici e subatomici inaccessibili alle teorie precedenti. È la base della fisica moderna, della chimica quantistica e di tecnologie come i laser e i transistor. Senza questo passaggio, la comprensione attuale dell'universo microscopico non esisterebbe.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Meccanica_quantistica"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Max_Planck_by_Hugo_Erfurth_1938cr.jpg/1280px-Max_Planck_by_Hugo_Erfurth_1938cr.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Max_Planck_by_Hugo_Erfurth_1938cr.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la novità fondamentale introdotta da Max Planck nel 1900?",
+          "options": [
+            "Gli atomi sono indivisibili e non hanno struttura interna",
+            "La luce è composta esclusivamente da particelle",
+            "La velocità della luce varia a seconda del mezzo",
+            "L'energia si muove in pacchetti discreti chiamati quanti"
+          ],
+          "answer": 3,
+          "explanation": "Planck propose che l'energia non sia continua, ma scambiata in unità discrete (quanti), risolvendo il problema della radiazione del corpo nero."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-14-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Zenone (imperatore)",
+      "title": "Il piccolo villaggio isaurico che divenne Zenonopoli",
+      "summary": "Zenone, nato Tarasikodissa in una remota zona montuosa dell'Isauria, salì al trono imperiale grazie al sostegno di Leone I. Dopo aver consolidato il potere, fece rinominare il suo luogo di nascita, Rusumblada, in Zenonopoli, un gesto raro per un imperatore dell'Oriente che usò il nuovo nome per celebrare le proprie origini e rafforzare la legittimità dinastica.",
+      "context": "Nel tardo V secolo l'Impero d'Oriente cercava simboli di continuità. Rinominare una città d'origine provinciale mostrò come Zenone volesse legare la sua figura al territorio, integrando gli Isaurici nella struttura imperiale.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Zenone_(imperatore)"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tremissis-Zeno-RIC_0914-transparent.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Tremissis-Zeno-RIC_0914-transparent.png"
+      },
+      "quiz": [
+        {
+          "question": "Quale città fu rinominata in onore di Zenone?",
+          "options": [
+            "Ankara",
+            "Zenonopoli",
+            "Costantinopoli",
+            "Tarsus"
+          ],
+          "answer": 1,
+          "explanation": "Il villaggio di Rusumblada, luogo di nascita di Zenone, fu ribattezzato Zenonopoli per onorare l'imperatore."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-14-9"
+    }
+  ]
+}
