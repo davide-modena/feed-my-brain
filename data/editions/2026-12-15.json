@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T23:39:07.295Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Terremoto in Gansu, Cina, 61 morti",
+      "summary": "Un sisma di magnitudo 5,8 ha colpito la contea di Huining, nella provincia di Gansu, nella mattina di lunedì. Sono morte 61 persone, 59 nella provincia e 2 nella vicina Ningxia, e sono rimasti feriti 121. Oltre 6.300 abitazioni sono state danneggiate o distrutte; circa 44 persone sono ancora intrappolate sotto le macerie. Le operazioni di soccorso sono ostacolate da neve e strade ghiacciate.",
+      "context": "Il terremoto evidenzia la vulnerabilità delle zone montuose cinesi a eventi sismici, soprattutto in condizioni invernali che rallentano i soccorsi. Si monitorerà l'evoluzione delle operazioni di ricerca e il numero di dispersi.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quante persone sono morte nel terremoto che ha colpito la contea di Huining?",
+          "options": [
+            "61",
+            "44",
+            "59",
+            "121"
+          ],
+          "answer": 0,
+          "explanation": "Le fonti riportano un bilancio di 61 morti."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-15-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Telemedicina in Italia: solo il 13,6% degli utenti privati la utilizza",
+      "summary": "Una ricerca della Fondazione RiES ETS presentata alla Luiss rivela che solo il 13,6% degli italiani ha usato la telemedicina in ambito privato nell'ultimo anno. Il dato sale al 50,8% se il medico di base propone il servizio. L'80,5% degli adulti non ha mai ricevuto indicazioni in merito dal proprio medico. La fiducia è alta per i controlli periodici, ma scende per i sintomi nuovi.",
+      "context": "La bassa adozione evidenzia la necessità di un ruolo attivo dei medici di medicina generale per guidare i pazienti verso le tecnologie digitali. Il dato segnala un divario tra l'offerta crescente nelle strutture e l'effettiva fruizione da parte dei cittadini privati.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/10/8/12972c81acb2f7ac4ef25aa245220c41.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html"
+      },
+      "quiz": [
+        {
+          "question": "Come cambia l'utilizzo della telemedicina in base al ruolo del medico di base?",
+          "options": [
+            "Aumenta solo se il paziente è un assistente di persone non autosufficienti",
+            "Dipende esclusivamente dall'età del paziente, non dal medico",
+            "Sale al 50,8% se il medico propone il servizio, scende all'8,5% senza indicazioni",
+            "Rimane stabile intorno al 13% indipendentemente dalle indicazioni"
+          ],
+          "answer": 2,
+          "explanation": "Il testo specifica che l'utilizzo raggiunge il 50,8% quando il medico propone il servizio, contro l'8,5% di chi non riceve indicazioni."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-15-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Kodiak avvia il trasporto merci senza conducente in Texas",
+      "summary": "Kodiak AI ha rimosso il conducente di sicurezza dai suoi camion per avviare operazioni di trasporto merci autonome giornaliere tra Dallas e Houston per Ikea. Il primo viaggio è avvenuto il 5 dicembre, dopo quattro anni di test supervisionati. La flotta iniziale comprende cinque camion che operano di notte, affiancati da altri 30 veicoli con conducente per altri partner. L'azienda punta a scalare la flotta autonoma nel tempo.",
+      "context": "Questa mossa posiziona Kodiak in competizione diretta con Aurora e Gatik nel settore del trasporto merci autonomo. L'obiettivo è dimostrare la fattibilità commerciale a lungo termine, non solo una dimostrazione tecnica, cercando di colmare il divario con rivali meglio capitalizzati.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+      },
+      "quiz": [
+        {
+          "question": "Quale caratteristica distingue l'attuale operazione autonoma di Kodiak tra Dallas e Houston?",
+          "options": [
+            "Utilizza camion elettrici a zero emissioni",
+            "È limitata a strade private e non pubbliche",
+            "Si svolge esclusivamente durante le ore notturne",
+            "Coinvolge solo il trasporto di materiali edili"
+          ],
+          "answer": 2,
+          "explanation": "Kodiak ha scelto di iniziare con viaggi notturni per gestire un profilo operativo specifico prima di passare al funzionamento 24 ore su 24 nel 2027."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-15-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "J. Cole chiude il tour con un concerto storico da 75.000 spettatori",
+      "summary": "Il rapper statunitense J. Cole ha concluso il suo tour mondiale a Johannesburg, in Sudafrica, con un concerto da oltre 75.000 spettatori al FNB Stadium. L'evento di sabato 12 dicembre è stato il più grande della sua carriera e ha segnato il suo ritorno nel paese dopo dieci anni di assenza. Lo spettacolo ha chiuso una tournée di oltre settanta date internazionali legate all'album \"The Fall-Off\".",
+      "context": "A lungo si era ipotizzato che l'album \"The Fall-Off\" avrebbe segnato il ritiro di J. Cole, ipotesi poi smentita dal rapper. Il tutto esaurito nello stadio sudafricano dimostra l'impatto globale e la forte tenuta commerciale della sua carriera.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/j-cole-the-fall-off-tour-finale-johannesburg/"
+        },
+        {
+          "name": "HipHopWired",
+          "url": "https://hiphopwired.com/3070774/j-cole-south-africa-stadium-concert/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-j-cole-fall-off-tour-finale.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/j-cole-the-fall-off-tour-finale-johannesburg/"
+      },
+      "quiz": [
+        {
+          "question": "Quale traguardo ha raggiunto J. Cole con il concerto a Johannesburg?",
+          "options": [
+            "Ha annunciato ufficialmente il proprio ritiro definitivo dalla musica",
+            "Ha cantato l'intero catalogo musicale senza la presenza di ospiti",
+            "Si è esibito per la prima volta in assoluto al di fuori del Nord America",
+            "Ha tenuto il più grande concerto della sua carriera davanti a 75.000 fan"
+          ],
+          "answer": 3,
+          "explanation": "Con 75.000 spettatori al FNB Stadium, l'evento in Sudafrica ha rappresentato il concerto da solista più grande dell'intera carriera di J. Cole."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-15-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Sintetizzato l'albero di Natale molecolare più piccolo del mondo",
+      "summary": "Un gruppo internazionale di ricercatori ha sintetizzato l'albero di Natale più piccolo del mondo, creando una singola molecola a forma di abete alta appena 1,3 nanometri. Battezzata \"Christmascene\", la struttura è composta da 39 atomi di carbonio e 17 di idrogeno, circa un cinquantamillesimo dello spessore di un capello umano. Il progetto, nato nei laboratori dell'Istituto Iberico di Nanotecnologia in Portogallo, ha coinvolto anche team in Germania e Svizzera per l'auto-assemblaggio molecolare.",
+      "context": "La nanotecnologia studia e manipola la materia su scala atomica per sviluppare materiali innovativi ed elettronica avanzata. Questo esperimento dimostra la capacità di progettare e osservare geometrie molecolari complesse, rendendo la fisica quantistica più comprensibile al pubblico attraverso simulazioni visive.",
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/3c8c1cbb7ef453b6a20fa6c4b28e565de65383d2/787_0_3600_2880/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7a538d296bc8287b9e370c71bcbfea8b",
+        "credit": "The Guardian Science",
+        "link": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created"
+      },
+      "quiz": [
+        {
+          "question": "Cos'è esattamente \"Christmascene\"?",
+          "options": [
+            "Una scultura in silicio intagliata sopra la punta di un capello umano",
+            "Un microchip decorativo grande circa mezzo millimetro",
+            "Una singola molecola a forma di abete alta poco più di un nanometro",
+            "Un cristallo sintetico che emette luce visibile a occhio nudo"
+          ],
+          "answer": 2,
+          "explanation": "Christmascene è una singola molecola alta 1,3 nanometri, composta da 39 atomi di carbonio e 17 di idrogeno."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-15-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Nuovo tentativo della Casa Bianca per estromettere Lisa Cook dalla Federal Reserve",
+      "summary": "Secondo quanto riferito dal Guardian, l'amministrazione della Casa Bianca ha svolto un'udienza a porte chiuse per decidere se revocare l'incarico a Lisa Cook, componente del consiglio direttivo della Federal Reserve. Cook, accusata da alleati del presidente Donald Trump di irregolarità legate a mutui immobiliari, ha scelto di non partecipare contestando la correttezza della procedura. Nel 2025 la Corte Suprema aveva già annullato una sua precedente rimozione, ritenendola priva delle necessarie garanzie procedurali.",
+      "context": "La vicenda si inserisce nelle forti tensioni tra la presidenza Trump e la banca centrale statunitense, concepita per operare in piena indipendenza dalla politica. La legge limita severamente la possibilità di rimuovere un governatore prima della scadenza del mandato.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/5d13158b9f63ef0edb2e6a14ae7ba733b68fb7d4/1080_0_6078_4864/master/6078.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69d02d3666df510b9724e9f5d0fad2c2",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo la Corte Suprema aveva respinto la precedente rimozione di Lisa Cook?",
+          "options": [
+            "Perché non erano state garantite le tutele procedurali previste",
+            "Perché la Casa Bianca non aveva prove formali di reati finanziari",
+            "Perché i membri della Federal Reserve godono di immunità totale",
+            "Perché il Dipartimento di Giustizia non aveva aperto indagini penali"
+          ],
+          "answer": 0,
+          "explanation": "Nel 2025 la Corte Suprema ha stabilito che la revoca dell'incarico era illegale poiché non erano state offerte a Cook adeguate protezioni procedurali."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-15-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Joe Russo risponde alle critiche di Martin Scorsese sui cinecomic Marvel",
+      "summary": "In un'intervista a Vanity Fair, il regista di \"Avengers\" Joe Russo è tornato sulle sue frecciate a Martin Scorsese, definendole una «cattiva battuta». Russo ha però ribadito la propria contrarietà agli attacchi del celebre autore contro i film Marvel, definiti da Scorsese simili ad attrazioni di parchi a tema. Russo ha dichiarato che il tentativo di appropriarsi della definizione di arte e cinema è «curioso e tragico», sottolineando che il cinema ha spazio per tutti.",
+      "context": "La polemica riflette lo scontro in corso a Hollywood tra il cinema d'autore tradizionale e i blockbuster commerciali, che dominano il botteghino globale riducendo lo spazio nelle sale per le produzioni a medio budget rivolte a un pubblico adulto.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/joe-russo-martin-scorses_4fb190.jpg?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha contestato principalmente Joe Russo alle dichiarazioni di Martin Scorsese sui film Marvel?",
+          "options": [
+            "Il rifiuto di recitare all'interno delle grandi saghe di supereroi",
+            "La pretesa di stabilire in modo esclusivo cosa sia arte e vero cinema",
+            "Lo scarso successo commerciale ottenuto dai suoi film recenti",
+            "La scelta di non voler mai dirigere pellicole ad alto budget"
+          ],
+          "answer": 1,
+          "explanation": "Russo ha definito «curioso e tragico» il tentativo di Scorsese di arrogarsi la definizione di arte ed escludere i cinecomic dal cinema."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-15-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Pau Cubarsí vince il Golden Boy 2026",
+      "summary": "Il difensore spagnolo Pau Cubarsí ha vinto il premio Golden Boy 2026, assegnato al miglior calciatore under 21 dell'anno. Commentando il riconoscimento, il giocatore ha espresso grande orgoglio e ha dichiarato di essersi ispirato al suo idolo Lionel Messi e ai compagni di squadra Lamine Yamal, Gavi e Pedri, già premiati in passato. Cubarsí ha inoltre invitato i giovani a divertirsi in campo e ha richiamato l'attenzione sull'importanza della salute mentale.",
+      "context": "Il premio conferma la straordinaria continuità del vivaio del Barcellona nel produrre talenti internazionali di primo piano. Il riconoscimento a Cubarsí ribadisce il ruolo centrale dei giovani calciatori del club catalano ai vertici del panorama calcistico europeo contemporaneo.",
+      "sources": [
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/liga/video/2026/12/14/golden-boy-cubarsi-intervista-video-1147553"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/liga/2026/12/14/cubarsi-golden-boy-intervista-video"
+        }
+      ],
+      "image": {
+        "url": "https://sport.sky.it/assets/images/e85d9f8ff50cfe01353302ce63a3d00dfb17d6b2/skysport/it/calcio/liga/video/2026/12/14/1147553_1797281992412_thumb_494.0000001_1797288104121.jpg?im=Resize,width=1218",
+        "credit": "Sky Sport",
+        "link": "https://sport.sky.it/calcio/liga/video/2026/12/14/golden-boy-cubarsi-intervista-video-1147553"
+      },
+      "quiz": [
+        {
+          "question": "A chi ha dichiarato di essersi ispirato Pau Cubarsí in occasione della vittoria?",
+          "options": [
+            "A Cristiano Ronaldo e agli attaccanti della nazionale",
+            "A Lionel Messi e ai compagni Yamal, Gavi e Pedri",
+            "A Gerard Piqué e Sergio Ramos",
+            "Esclusivamente al proprio allenatore di club"
+          ],
+          "answer": 1,
+          "explanation": "Cubarsí ha indicato come fonti di ispirazione il suo idolo Lionel Messi e i compagni Lamine Yamal, Gavi e Pedri, già vincitori del premio in passato."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-15-7"
+    },
+    {
+      "category": "storia",
+      "tag": "15 dicembre 1961",
+      "title": "La condanna a morte di Adolf Eichmann",
+      "summary": "Il 15 dicembre 1961 il tribunale distrettuale di Gerusalemme ha condannato a morte per impiccagione Adolf Eichmann, ex funzionario delle SS naziste. Riconosciuto responsabile dell'omicidio di milioni di ebrei, Eichmann era stato una figura chiave nell'organizzazione logistica della soluzione finale e nelle deportazioni verso i campi di sterminio. Catturato in Argentina da agenti israeliani nel 1960, fu processato in Israele in base a una legge speciale del 1950 per i crimini nazisti.",
+      "context": "Il procedimento ha portato le testimonianze dirette della Shoah al centro dell'attenzione mondiale, rompendo il silenzio dei sopravvissuti. Da questo dibattimento è nata inoltre la celebre riflessione di Hannah Arendt sulla banalità del male, ridefinendo l'analisi dei crimini di matrice burocratica.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Processo_Eichmann"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Adolf_Eichmann%2C_1942.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Adolf_Eichmann%2C_1942.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale compito principale svolse Adolf Eichmann nell'attuazione della cosiddetta soluzione finale?",
+          "options": [
+            "L'organizzazione logistica dei trasporti verso i campi di sterminio",
+            "Il comando militare delle truppe d'invasione in Polonia",
+            "La direzione scientifica per la progettazione delle camere a gas",
+            "La stesura del programma politico originario del partito nazista"
+          ],
+          "answer": 0,
+          "explanation": "Eichmann coordinò la pianificazione burocratica e la complessa rete dei trasporti ferroviari utilizzati per deportare milioni di persone nei campi di sterminio."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-15-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Alexander Spotswood",
+      "title": "La palla di cannone tenuta come trofeo",
+      "summary": "Nel 1704, durante la battaglia di Blenheim nella guerra di successione spagnola, l'ufficiale britannico Alexander Spotswood fu ferito gravemente al petto da un colpo di artiglieria. Sopravvissuto all'impatto e medicato sul campo, Spotswood decise di tenere con sé la palla di cannone che lo aveva quasi ucciso. Negli anni successivi, anche dopo essere diventato vice governatore della colonia della Virginia, continuò a conservarla e a mostrarla regolarmente a ospiti e amici come trofeo.",
+      "context": "Spotswood governò la Virginia dal 1710 al 1722, in una fase cruciale per le colonie britanniche segnata dalla spinta esplorativa verso ovest e dalla dura repressione della pirateria atlantica, culminata nel 1718 con la caccia e l'uccisione del celebre pirata Barbanera.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Alexander_Spotswood"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Alexander_Spotswood_by_Charles_Bridges_%28Colonial_Williamsburg_copy%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Alexander_Spotswood_by_Charles_Bridges_(Colonial_Williamsburg_copy).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale singolare oggetto conservava ed esibiva agli ospiti Alexander Spotswood?",
+          "options": [
+            "Un ferro di cavallo del destriero ucciso a Oudenaarde",
+            "La palla di cannone che lo aveva ferito in battaglia",
+            "La sciabola sottratta al pirata Barbanera",
+            "La bandiera francese catturata a Blenheim"
+          ],
+          "answer": 1,
+          "explanation": "Ferito al petto a Blenheim nel 1704, Spotswood conservò per tutta la vita il proiettile di artiglieria mostrandolo come trofeo."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-15-9"
+    }
+  ]
+}
