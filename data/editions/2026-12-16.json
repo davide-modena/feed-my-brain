@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:39:08.240Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Scambio di prigionieri Russia-Ucraina: il più grande della guerra",
+      "summary": "Il 16 dicembre 2026 è iniziato lo scambio più grande della guerra tra Russia e Ucraina. Nella prima fase, 500 prigionieri di guerra ucraini e 500 russi sono stati consegnati in Bielorussia, con l’obiettivo di superare i 3.000 scambi complessivi. I rilasciati includono feriti gravemente e detenuti dal 2022; le famiglie potranno riabbracciarli nei giorni successivi.",
+      "context": "Lo scambio dimostra che, nonostante il conflitto, Russia e Ucraina continuano a cooperare su questioni umanitarie. Segna un punto di svolta nella gestione dei prigionieri e potrebbe influenzare future negoziazioni di cessate il fuoco.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quanti prigionieri di guerra sono stati scambiati nella prima fase di questo scambio?",
+          "options": [
+            "1.000 in totale",
+            "500 per parte",
+            "1.500 per parte",
+            "3.000 in totale"
+          ],
+          "answer": 1,
+          "explanation": "La prima fase ha previsto lo scambio di 500 prigionieri ucraini e 500 russi."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-16-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Genova: preservativi gratuiti per i giovani under 25 nei consultori",
+      "summary": "Nei consultori di Genova arrivano i preservativi gratuiti per i giovani under 25. È la prima volta che questa misura viene adottata in Liguria. La decisione è stata presa dal responsabile dell'Area 3, Ivan Mazzoleni, dopo le richieste del capogruppo regionale Gianni Pastorino. La distribuzione è partita nelle sedi della Fiumara e di via Rivoli, con l'obiettivo di estendere l'iniziativa ad altre strutture nei prossimi mesi.",
+      "context": "Questa misura amplia l'accesso alla contraccezione per i giovani e previene le infezioni sessualmente trasmissibili. La gratuità nei consultori pubblici rappresenta uno strumento di prevenzione sanitaria già adottato in altre regioni italiane.",
+      "sources": [
+        {
+          "name": "Repubblica",
+          "url": "https://genova.repubblica.it/cronaca/2026/12/15/news/via_libera_anche_in_liguria_preservativi_gratis_nei_consultori_di_genova_under_25-425797011/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/localirep/img/rep-genova/2026/12/15/135549885-49a4620f-d09f-4644-a067-9e0375431564.jpg",
+        "credit": "Repubblica",
+        "link": "https://genova.repubblica.it/cronaca/2026/12/15/news/via_libera_anche_in_liguria_preservativi_gratis_nei_consultori_di_genova_under_25-425797011/?rss"
+      },
+      "quiz": [
+        {
+          "question": "A chi sono destinati i preservativi gratuiti distribuiti nei consultori di Genova?",
+          "options": [
+            "Solo agli studenti universitari",
+            "A tutti i cittadini residenti",
+            "Agli abbonati premium",
+            "Ai giovani under 25"
+          ],
+          "answer": 3,
+          "explanation": "L'iniziativa avviata nei consultori genovesi è riservata specificamente ai giovani sotto i venticinque anni."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-16-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Google raggiunge un accordo di licenza sui contenuti intelligenza artificiale con il New York Times",
+      "summary": "Il quotidiano americano New York Times ha firmato un accordo pluriennale di licenza per i contenuti con Google. L'intesa consente a Google di utilizzare gli articoli del giornale per addestrare i propri modelli di intelligenza artificiale e di inserire riassunti ed estratti all'interno dei propri prodotti tecnologici. Si tratta del secondo accordo di questo tipo per l'editore, che mantiene invece cause legali aperte per violazione di copyright contro altre aziende del settore.",
+      "context": "Questi accordi segnano una svolta nei rapporti tra editori e aziende tecnologiche, che cercano intese legali per l'addestramento dei sistemi di intelligenza artificiale. Resta da monitorare come evolveranno le cause legali in corso tra lo stesso editore e altre società di intelligenza artificiale.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      },
+      "quiz": [
+        {
+          "question": "Cosa prevede l'accordo raggiunto tra il New York Times e Google?",
+          "options": [
+            "Google può usare gli articoli per addestrare l'intelligenza artificiale e inserire estratti nei prodotti",
+            "Google interrompe ogni causa legale per copyright",
+            "Google acquista la proprietà del giornale",
+            "Il New York Times gestirà i motori di ricerca di Google"
+          ],
+          "answer": 0,
+          "explanation": "L'intesa pluriennale consente a Google di addestrare i propri modelli di intelligenza artificiale sugli articoli del giornale e di mostrare riassunti ed estratti."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-16-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Chance the Rapper annuncia il suo primo tour europeo da dieci anni",
+      "summary": "Il musicista statunitense Chance the Rapper ha annunciato un tour in Europa e nel Regno Unito previsto per la primavera del 2027. Il tour celebra il decimo anniversario del suo album Coloring Book e segna la sua prima serie di concerti da headlined in Europa dopo dieci anni. La tournée partirà il 29 aprile da Parigi e si concluderà il 17 maggio ad Amsterdam.",
+      "context": "I tour celebrativi degli album di successo permettono agli artisti di riscoprire il materiale del passato e di consolidare il legame con il pubblico internazionale, unendo fan di vecchia data e nuove generazioni.",
+      "sources": [
+        {
+          "name": "TicketNews",
+          "url": "https://www.ticketnews.com/2026/12/chance-the-rapper-coloring-book-european-tour/"
+        },
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/chance-the-rapper-coloring-book-european-headlining-tour/"
+        }
+      ],
+      "image": {
+        "url": "https://www.ticketnews.com/wp-content/uploads/2026/05/Chance-the-Rapper-Anniversary-Tour-.webp",
+        "credit": "TicketNews",
+        "link": "https://www.ticketnews.com/2026/12/chance-the-rapper-coloring-book-european-tour/"
+      },
+      "quiz": [
+        {
+          "question": "Quale evento celebra il nuovo tour europeo di Chance the Rapper?",
+          "options": [
+            "Il ritorno dopo una pausa di vent'anni",
+            "Il decimo anniversario dell'album Coloring Book",
+            "L'uscita del suo primo album in studio",
+            "Il ventesimo anniversario della sua carriera"
+          ],
+          "answer": 1,
+          "explanation": "Il tour europeo del 2027 celebra i dieci anni dall'uscita del progetto Coloring Book."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-16-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Uno scorpione preistorico grande quanto un tavolino",
+      "summary": "Ricercatori dell'Universita di Manchester e del Natural History Museum di Londra hanno identificato il piu grande scorpione mai vissuto nella storia della Terra. La creatura, lunga circa un metro e battezzata Praearcturus gigas, viveva circa 415 milioni di anni fa nelle aree alluvionali di Inghilterra e Galles, ben prima della comparsa degli alberi. I resti fossili erano conservati nel museo da oltre un secolo e mezzo.",
+      "context": "Questa scoperta retrodata l'evoluzione di taglie enormi tra gli artropodi terrestri a un'epoca in cui la vita sulla terraferma era generalmente di piccole dimensioni. Fornisce nuove informazioni su come questi animali si siano sviluppati in ambienti antichi.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
+        "credit": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+      },
+      "quiz": [
+        {
+          "question": "Quanto misura circa lo scorpione preistorico scoperto di recente?",
+          "options": [
+            "Tre metri",
+            "Dieci centimetri",
+            "Cinque metri",
+            "Un metro"
+          ],
+          "answer": 3,
+          "explanation": "Lo studio indica che la creatura raggiungeva circa un metro di lunghezza."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-16-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Borsa di Tokyo in calo per i timori sui tassi e sui rendimenti dell'intelligenza artificiale",
+      "summary": "La Borsa di Tokyo ha aperto gli scambi in forte calo, con il listino di riferimento Nikkei che ha ceduto l'1,35% a quota 57.415,35 punti, perdendo 782 punti. A pesare sul mercato sono i timori per possibili aumenti prolungati dei tassi di interesse negli Stati Uniti, legati ai recenti dati sull'inflazione, e le incertezze sui rendimenti effettivi degli investimenti nel settore dell'intelligenza artificiale.",
+      "context": "L'andamento della Borsa di Tokyo riflette la stretta correlazione tra i mercati asiatici e le decisioni di politica monetaria della banca centrale statunitense. I dubbi sulla sostenibilità economica dei massicci investimenti nell'intelligenza artificiale influenzano la fiducia degli investitori globali nei titoli tecnologici.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/3f5f8022b887ca4cfdf2ba421d660a44.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html"
+      },
+      "quiz": [
+        {
+          "question": "Perché la Borsa di Tokyo ha registrato un'apertura in calo?",
+          "options": [
+            "Per i timori sui tassi di interesse Usa e sui rendimenti degli investimenti nell'intelligenza artificiale",
+            "Per un improvviso crollo del valore dello yen rispetto all'euro",
+            "Per la chiusura imminente del listino di riferimento Nikkei",
+            "Per il taglio improvviso dei tassi deciso dalla banca centrale giapponese"
+          ],
+          "answer": 0,
+          "explanation": "Il calo è dovuto alla preoccupazione degli investitori per tassi più alti a lungo negli Stati Uniti e ai dubbi sui rendimenti dell'intelligenza artificiale."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-16-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Shortlist degli Oscar: Nolan fa il pieno, in corsa anche Guadagnino e Mineo",
+      "summary": "L'Academy ha annunciato le shortlist per i prossimi premi Oscar. Il film Odissea di Christopher Nolan guida la selezione, superando il turno in tutte e sette le categorie tecniche e musicali previste; tra i candidati per gli effetti visivi c'è anche l'italiano Giacomo Mineo. In lizza figura pure Artificial di Luca Guadagnino, selezionato per la colonna sonora e per la canzone originale realizzate da Damon Albarn.",
+      "context": "Le shortlist rappresentano la scrematura preliminare prima delle nomination ufficiali dell'Academy. Una presenza così consistente nei comparti tecnici conferma le ambizioni di successo commerciale e di critica delle pellicole in gara per la cerimonia degli Oscar.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/15/odissea-domina-le-shortlist-oscar-anche-italiano-mineo-in-lizza-per-effetti_eab9c3d1-3dcf-464e-a630-191ca40c6079.html"
+        },
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/15/artificial-di-guadagnino-in-shortlist-oscar-per-colonna-sonora-e-canzone-originale_1a273af0-3403-466e-a47e-ffd3eab11d78.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/7/24/7d6108a86101caff0dd0e66d6d41f12b.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/15/odissea-domina-le-shortlist-oscar-anche-italiano-mineo-in-lizza-per-effetti_eab9c3d1-3dcf-464e-a630-191ca40c6079.html"
+      },
+      "quiz": [
+        {
+          "question": "Per quale categoria tecnica è entrato in lizza l'italiano Giacomo Mineo?",
+          "options": [
+            "Fotografia",
+            "Miglior colonna sonora",
+            "Effetti visivi",
+            "Trucco e acconciature"
+          ],
+          "answer": 2,
+          "explanation": "Giacomo Mineo è entrato nella shortlist degli Oscar per il suo lavoro agli effetti visivi del film Odissea di Christopher Nolan."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-16-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Messi vince per la terza volta consecutiva il MVP della MLS",
+      "summary": "Il 16 dicembre 2026 Lionel Messi è stato proclamato miglior giocatore della Major League Soccer per la terza stagione consecutiva, diventando il primo nella storia della lega a vincere tre volte il premio MVP. Ha ottenuto il 79,1 % dei voti, superando di gran lunga gli altri finalisti, mentre il suo club Inter Miami è stato eliminato al primo turno dei playoff.",
+      "context": "Il risultato segna un traguardo storico per la MLS, confermando Messi come figura dominante nonostante le difficoltà del suo club. Sarà importante osservare se altri giocatori potranno avvicinarsi a questo primato nelle prossime stagioni.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/15/lionel-messi-mls-mvp"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/dd198a9db252f6de928d318893da32874208f5e3/500_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9fea38351064dc5054357f32dae535ec",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/football/2026/dec/15/lionel-messi-mls-mvp"
+      },
+      "quiz": [
+        {
+          "question": "Quale risultato storico ha raggiunto Lionel Messi nella MLS?",
+          "options": [
+            "Primo giocatore a vincere il premio MVP tre volte consecutive",
+            "Miglior marcatore della stagione",
+            "Capitano della squadra vincente",
+            "Allenatore della squadra"
+          ],
+          "answer": 0,
+          "explanation": "Messi è stato premiato MVP per la terza stagione consecutiva, diventando il primo giocatore a farlo nella storia della MLS."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-16-7"
+    },
+    {
+      "category": "storia",
+      "tag": "16 dicembre 1893",
+      "title": "Prima esecuzione della Sinfonia \"Dal nuovo mondo\" di Dvořák alla Carnegie Hall",
+      "summary": "Il 16 dicembre 1893, alla Carnegie Hall di New York, la New York Philharmonic diretta da Anton Seidl eseguì per la prima volta al mondo la Sinfonia n. 9, op. 95, nota come \"Dal nuovo mondo\", composta da Antonín Dvořák. L'evento segnò il debutto assoluto dell'opera in una delle sale da concerto più prestigiose degli Stati Uniti, affermando il compositore ceco nel panorama musicale internazionale.",
+      "context": "Questa prima esecuzione consolidò la reputazione della Carnegie Hall come luogo di debutti storici per la musica classica. L'eredità dell'evento risiede nel successo immediato della sinfonia, che divenne un pilastro del repertorio orchestrale mondiale, celebrando l'identità culturale americana attraverso la lente della tradizione europea.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Carnegie_Hall"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Carnegie_Hall%2C_NYC.jpg/1280px-Carnegie_Hall%2C_NYC.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Carnegie_Hall%2C_NYC.jpg"
+      },
+      "quiz": [
+        {
+          "answer": 2,
+          "explanation": "Il materiale indica che la prima esecuzione mondiale della Sinfonia n. 9 di Dvořák avvenne alla Carnegie Hall il 16 dicembre 1893.",
+          "options": [
+            "Al Metropolitan Opera",
+            "Al Lincoln Center",
+            "Alla Carnegie Hall",
+            "Nella sala della New York Philharmonic"
+          ],
+          "question": "Dove ebbe luogo la prima esecuzione mondiale della Sinfonia n. 9 di Antonín Dvořák?"
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-16-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Švitrigaila",
+      "title": "L'eterno ribelle diventato patriota lituano",
+      "summary": "Nel quattordicesimo secolo il principe Švitrigaila visse all'ombra del fratello, divenuto re di Polonia, e dei cugini. Emarginato dall'eredità paterna, scatenò rivolte sanguinose e tentò persino di assassinare il cugino Vitoldo per ottenere il comando. Riuscì a regnare sul Granducato di Lituania solo per due anni, tra il 1430 e il 1432, ma la sua ostinata e violenta opposizione impedì che il territorio venisse del tutto assorbito dalla corona polacca.",
+      "context": "L'unione dinastica tra Polonia e Lituania nata nel 1386 portò a decenni di tensioni. La nobiltà lituana temeva di perdere la propria indipendenza: i conflitti interni alla dinastia regnante determinarono l'equilibrio geopolitico dell'intera Europa orientale.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/%C5%A0vitrigaila"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%C5%9Avidrygaj%C5%82a._%D0%A1%D1%8C%D0%B2%D1%96%D0%B4%D1%80%D1%8B%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_%28A._Guagnini%2C_1578%29.jpg/1280px-%C5%9Avidrygaj%C5%82a._%D0%A1%D1%8C%D0%B2%D1%96%D0%B4%D1%80%D1%8B%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_%28A._Guagnini%2C_1578%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:%C5%9Avidrygaj%C5%82a._%D0%A1%D1%8C%D0%B2%D1%96%D0%B4%D1%80%D1%8B%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_(A._Guagnini%2C_1578).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo alcuni storici considerano Švitrigaila un antesignano del patriottismo lituano?",
+          "options": [
+            "Riuscì a unificare stabilmente Lituania e Moscovia",
+            "Le sue ribellioni evitarono che il Granducato venisse assorbito dalla Polonia",
+            "Guidò la definitiva sconfitta dell'Ordine teutonico",
+            "Fu il primo duca a imporre il cristianesimo nel paese"
+          ],
+          "answer": 1,
+          "explanation": "La sua ostinata resistenza contro il re di Polonia contribuì a preservare l'autonomia politica del Granducato di Lituania."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-16-9"
+    }
+  ]
+}
