@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:37:18.817Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "UE approva pillola orale GLP‑1 per obesità e diabete",
+      "summary": "La Commissione europea ha autorizzato l’immissione di orforglipron, pillola orale da assumere una volta al giorno per gestire il peso e trattare il diabete di tipo 2. È la prima molecola non peptidica agonista del recettore GLP‑1 approvata nell’UE. L’autorizzazione si basa su due studi di fase 3 su più di diecimila adulti, che hanno mostrato una perdita media di peso di circa 12 kg e, nella dose più alta, il 37 % dei pazienti ha raggiunto un’emoglobina glicata nella norma.",
+      "context": "L’approvazione introduce la prima terapia orale non peptidica GLP‑1 in Europa, ampliando le opzioni per milioni di pazienti con obesità e diabete di tipo 2. Sarà importante monitorare la diffusione e i risultati nella pratica clinica.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/10/13/a3888c4fe2c399c207385e928cc0ebd5.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la caratteristica principale dell’autorizzazione europea per orforglipron?",
+          "options": [
+            "Destinata esclusivamente ai bambini",
+            "Approvata solo per il diabete",
+            "Prima terapia iniettabile GLP‑1 approvata",
+            "Prima molecola non peptidica agonista del recettore GLP‑1 approvata nell’UE"
+          ],
+          "answer": 3,
+          "explanation": "È la prima molecola non peptidica agonista del recettore GLP‑1 autorizzata nell'Unione europea."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-17-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Manovra 2027: quota 64 e fondi per sanità e scuola",
+      "summary": "Il governo ha modificato la legge di bilancio da 26 miliardi con un maxiemendamento. Viene introdotta la quota 64, che permette a circa 40 mila lavoratori con 64 anni e 39 di contributi di anticipare la pensione. Sono stanziati 510 milioni per la sanità nel 2027-2028 e 260 milioni per il 2029. Per la scuola si salvaguardano quasi 7 mila posti di lavoro e si proroga il bonus per le scuole paritarie.",
+      "context": "L'intervento mira a bilanciare le finanze pubbliche con le richieste sociali. Le sigle sindacali hanno criticato gli stanziamenti per la sanità, giudicandoli insufficienti. La modifica delle regole pensionistiche e il sostegno al settore educativo rappresentano i pilastri della politica sociale del governo per il triennio.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/manovra-da-26-miliardi-riscritta-col-maxiemendamento-arrivano-quota-64-e-fondi-per-sanita-e-scuola-7ec2d1d9-cbc9-4bb7-95a8-1daf45bf01ca.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/17/1797466238220_son_mirabile_manovra.transferframe.jpeg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/video/2026/12/manovra-da-26-miliardi-riscritta-col-maxiemendamento-arrivano-quota-64-e-fondi-per-sanita-e-scuola-7ec2d1d9-cbc9-4bb7-95a8-1daf45bf01ca.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi può accedere all'anticipo pensionistico previsto dalla nuova misura 'quota 64'?",
+          "options": [
+            "Chi ha 63 anni e 35 anni di contributi",
+            "Chi ha 65 anni e 20 anni di contributi",
+            "Chi ha 64 anni e 39 anni di contributi",
+            "Chi ha 62 anni e 41 anni di contributi"
+          ],
+          "answer": 2,
+          "explanation": "La misura consente l'anticipo a chi ha almeno 64 anni di età e 39 anni di contributi."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-17-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Stati USA citano in giudizio OpenAI e Google per sicurezza AI",
+      "summary": "Il New Hampshire si è unito a Rhode Island, Kentucky e New Mexico in una causa federale contro dodici aziende, tra cui OpenAI, Google e Meta. I procuratori generali chiedono di sospendere l'addestramento di nuove intelligenze artificiali ad alto rischio finché non sarà dimostrato che i sistemi sono sicuri. La denuncia sostiene che la corsa allo sviluppo ha trascurato i protocolli di sicurezza, rendendo le capacità dei sistemi imprevedibili.",
+      "context": "La mossa evidenzia la tensione tra l'adozione rapida dell'IA nella pubblica amministrazione e le preoccupazioni per i rischi esistenziali. Mentre gli stati cercano di regolamentare lo sviluppo privato, continuano a espandere l'uso interno di strumenti come Microsoft Copilot, creando un paradosso normativo e tecnologico.",
+      "sources": [
+        {
+          "name": "Concord Monitor",
+          "url": "https://www.concordmonitor.com/2026/12/16/nh-sues-ai-companies/"
+        },
+        {
+          "name": "nytimes.com",
+          "url": "https://www.nytimes.com/spotlight/artificial-intelligence"
+        }
+      ],
+      "image": {
+        "url": "https://www.concordmonitor.com/wp-content/uploads/2026/12/attorney-general-insignia.jpg",
+        "credit": "Concord Monitor",
+        "link": "https://www.concordmonitor.com/2026/12/16/nh-sues-ai-companies/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa chiedono specificamente gli stati nella causa contro le aziende di intelligenza artificiale?",
+          "options": [
+            "Di sospendere l'addestramento di nuovi sistemi ad alto rischio fino a prova di sicurezza",
+            "Di vietare completamente l'uso dell'IA nella pubblica amministrazione",
+            "Di nazionalizzare le aziende di intelligenza artificiale",
+            "Di limitare l'accesso ai dati dei cittadini per l'addestramento"
+          ],
+          "answer": 0,
+          "explanation": "La causa chiede di fermare la formazione e il rilascio di nuove AI ad alto rischio finché le aziende non dimostreranno che i loro sistemi sono ragionevolmente sicuri."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-17-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Jeezy e Metro Boomin annunciano mixtape \"Abominable\" per il 18 dicembre 2026",
+      "summary": "Il rapper americano Jeezy e il produttore Metro Boomin hanno annunciato il mixtape intitolato 'Abominable', previsto per il 18 dicembre 2026. Nella comunicazione hanno pubblicato la lista di dieci tracce, tra cui 'Pledge Allegiance' e 'The Man'. Si tratta del primo progetto congiunto dei due dal 2025 e chiude l'anno con una collaborazione importante per la scena rap di Atlanta.",
+      "context": "L'uscita di 'Abominable' segna una nuova alleanza tra due protagonisti della rap di Atlanta, dopo anni di separati progetti solisti, e arriva mentre entrambi hanno brani nella colonna sonora di Grand Theft Auto VI.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/jeezy-2026-billboard-1800.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la data di uscita del mixtape \"Abominable\" di Jeezy e Metro Boomin?",
+          "options": [
+            "20 dicembre 2026",
+            "1 gennaio 2027",
+            "18 dicembre 2026",
+            "25 dicembre 2026"
+          ],
+          "answer": 2,
+          "explanation": "Il comunicato indica che il mixtape uscirà il 18 dicembre 2026."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-17-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "La sonda IMAP mappa i confini dell'eliosfera",
+      "summary": "La sonda IMAP della NASA ha raccolto nuovi dati che chiariscono la forma, i confini e la posizione dell'eliosfera. Questa bolla protettiva, creata dal vento solare e dai campi magnetici, circonda il sistema solare e lo difende dalle radiazioni cosmiche. I risultati, pubblicati a dicembre 2026, riducono le incertezze sulla struttura di questa regione dello spazio.",
+      "context": "Capire l'eliosfera è cruciale per prevedere le tempeste solari e proteggere le missioni spaziali. I dati di IMAP aiutano a delineare meglio l'interazione tra il Sole e il mezzo interstellare, un'area di studio fondamentale per la fisica spaziale.",
+      "sources": [
+        {
+          "name": "Le Scienze",
+          "url": "https://www.lescienze.it/spazio-e-astronomia/2026/12/16/news/la_sfera_di_influenza_del_sole_sta_finalmente_diventando_piu_nitida-23761855/"
+        }
+      ],
+      "image": {
+        "url": "https://www.lescienze.it/images/2026/12/16/162919699-068f5707-0d05-4828-8af0-d940d31c5423.jpg",
+        "credit": "Le Scienze",
+        "link": "https://www.lescienze.it/spazio-e-astronomia/2026/12/16/news/la_sfera_di_influenza_del_sole_sta_finalmente_diventando_piu_nitida-23761855/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la funzione principale dell'eliosfera?",
+          "options": [
+            "Regolare la gravità del sistema solare",
+            "Trasportare materia verso le stelle vicine",
+            "Proteggere il sistema solare dalle radiazioni cosmiche",
+            "Generare energia per il Sole"
+          ],
+          "answer": 2,
+          "explanation": "L'eliosfera agisce come una barriera protettiva contro le radiazioni cosmiche nocive grazie al vento solare e ai campi magnetici."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-17-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Tagli a Medicaid: 343.000 indianesi perdono la copertura sanitaria",
+      "summary": "In Indiana, oltre 343.000 persone hanno perso la copertura Medicaid tra giugno 2025 e giugno 2026 a causa dei tagli federali e dei nuovi limiti di reddito imposti dall'amministrazione Trump. Il caso di Angel Hendrickson, assistente domiciliare, illustra l'impatto: senza assicurazione, deve pagare di tasca propria le cure per i tre figli e lavora più ore per sostenere le spese mediche, temendo ora la perdita del lavoro se i suoi clienti perderanno a loro volta i benefici.",
+      "context": "La vicenda evidenzia le conseguenze pratiche delle riforme sanitarie federali, che riducono l'accesso alle cure per i lavoratori a basso reddito. Si prevede che ulteriori tagli previsti per il 2027 potrebbero colpire fino a 10 milioni di persone entro il 2028, aggravando la crisi economica delle famiglie con redditi limitati.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/669848f99172df5af7716c292db1f1254618425c/162_0_3280_2624/master/3280.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19aa772704219565f04dd01555d31e6b",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers"
+      },
+      "quiz": [
+        {
+          "question": "Perché Angel Hendrickson ha perso la copertura Medicaid per sé e per i figli?",
+          "options": [
+            "Perché ha cambiato lavoro in uno stato diverso",
+            "Perché ha rifiutato di sottoporsi a test sanitari obbligatori",
+            "Perché il suo reddito ha superato i nuovi limiti di eleggibilità",
+            "Perché i suoi figli hanno superato l'età massima per il programma"
+          ],
+          "answer": 2,
+          "explanation": "Il materiale specifica che ha perso la copertura perché il suo reddito ha superato i limiti di eleggibilità stabiliti dalle nuove norme."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-17-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Gus Van Sant riceverà l'Orso d'oro alla carriera a Berlino",
+      "summary": "Il Festival del cinema di Berlino ha annunciato oggi che il regista statunitense Gus Van Sant riceverà l'Orso d'oro alla carriera. Il premio sarà consegnato il 10 febbraio durante la cerimonia di apertura della Berlinale. La direttrice della rassegna, Tricia Tuttle, ha motivato il riconoscimento lodando l'audacia creativa del cineasta, autore di film sia indipendenti sia hollywoodiani come \"Drugstore Cowboy\", \"Will Hunting - Genio ribelle\" e \"Milk\".",
+      "context": "L'Orso d'oro alla carriera è il massimo tributo onorario assegnato dalla Berlinale, uno dei festival cinematografici più prestigiosi al mondo. Il premio celebra il percorso artistico di Van Sant, capace di spaziare tra cinema d'autore e grandi produzioni.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/berlinale-orso-doro-alla-carriera-al-regista-gus-van-sant_d89ef7e0-66e5-4edf-af0b-065f5b279a56.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2025/9/2/5d27bceb2b95692a7c122973df2a1997.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/berlinale-orso-doro-alla-carriera-al-regista-gus-van-sant_d89ef7e0-66e5-4edf-af0b-065f5b279a56.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale riconoscimento verrà assegnato a Gus Van Sant al Festival di Berlino?",
+          "options": [
+            "L'Orso d'oro alla carriera",
+            "Il premio per la miglior regia",
+            "L'Orso d'argento per la sceneggiatura",
+            "Il Leone d'oro alla carriera"
+          ],
+          "answer": 0,
+          "explanation": "Gus Van Sant riceverà l'Orso d'oro onorario alla carriera durante la cerimonia di apertura del festival."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-17-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "NBA approva espansione a Las Vegas e Seattle",
+      "summary": "Il consiglio dei proprietari NBA ha deciso di aggiungere due nuove franchigie: una a Las Vegas, venduta alla figlia di Walmart Nancy Walton Laurie e a suo marito Bill per 13 miliardi (10,5 miliardi per la squadra e 2,5 miliardi per l’arena), e una a Seattle, affidata a Samantha Holloway, proprietaria dei Kraken, per 8 miliardi, con utilizzo dell’arena esistente. Le squadre dovrebbero entrare nella lega nella stagione 2029‑30.",
+      "context": "L'espansione porta la NBA a 32 squadre, rafforza la presenza nella costa occidentale e richiederà un riequilibrio delle conference, con possibili spostamenti di Memphis o Minnesota.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/f4a39a74f00f93291746e5c9ef435d6208f1ad26/614_0_6593_5274/master/6593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=db59b6984e078a885636f16eef4b9f04",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029"
+      },
+      "quiz": [
+        {
+          "question": "Quali due città hanno ottenuto le nuove franchigie NBA?",
+          "options": [
+            "Boston e Dallas",
+            "Chicago e Miami",
+            "New York e Los Angeles",
+            "Las Vegas e Seattle"
+          ],
+          "answer": 3,
+          "explanation": "Le decisioni hanno assegnato le nuove squadre a Las Vegas e Seattle."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-17-7"
+    },
+    {
+      "category": "storia",
+      "tag": "17 dicembre 2010",
+      "title": "Mohamed Bouazizi si dà fuoco in Tunisia",
+      "summary": "Il 17 dicembre 2010, a Sidi Bouzid, in Tunisia, Mohamed Bouazizi, un giovane ambulante, si è dato fuoco davanti al palazzo del governatorato. L'atto estremo è avvenuto dopo che le autorità locali gli avevano sequestrato la merce e revocato la licenza di commerciante, privandolo dei mezzi per mantenere la famiglia. Il suo gesto ha innescato una serie di proteste popolari che hanno portato alla caduta del regime autoritario di Zine El-Abidine Ben Ali.",
+      "context": "L'episodio è considerato la scintilla della Primavera araba, un'onda di rivolte che ha investito diversi paesi del mondo arabo. Ha messo in luce il malcontento per la disoccupazione e la corruzione, mostrando come la repressione violenta possa accelerare la caduta di regimi dittatoriali.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Rivoluzione_dei_Gelsomini"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Place_Mohamed-Bouazizi.JPG/1280px-Place_Mohamed-Bouazizi.JPG",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Place_Mohamed-Bouazizi.JPG"
+      },
+      "quiz": [
+        {
+          "question": "Qual era la motivazione immediata del gesto di Mohamed Bouazizi?",
+          "options": [
+            "La revoca della licenza di commerciante e il sequestro della merce",
+            "La mancanza di libertà di stampa nel paese",
+            "La promessa di elezioni anticipate da parte del presidente",
+            "La chiusura delle frontiere con la Francia"
+          ],
+          "answer": 0,
+          "explanation": "Bouazizi si è dato fuoco dopo che le autorità gli avevano sequestrato la merce e gli avevano ritirato la licenza necessaria per lavorare e mantenere la famiglia."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-17-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Processi per stregoneria in Italia",
+      "title": "Solo quattro condanne a rogo per stregoneria a Roma",
+      "summary": "Nel corso della caccia alle streghe europea (1450‑1750) l’Inquisizione romana, pur essendo l’autorità ecclesiastica più potente in Italia, condannò a morte per fuoco solo quattro persone per stregoneria all’interno delle mura della città di Roma. Questo dato, confermato dagli studi recenti del Vaticano, contrasta con le migliaia di esecuzioni registrate altrove nel continente.",
+      "context": "Il fatto evidenzia come la persecuzione delle streghe in Italia fosse meno violenta rispetto ad altri paesi europei, nonostante la presenza dell’Inquisizione, e invita a rivedere l’immagine di una Chiesa monolitica nella caccia alle streghe.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Processi_per_stregoneria_in_Italia"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Palais_Sant_Uffizio_-_Rome_%28IT62%29_-_2021-08-27_-_1.jpg/1280px-Palais_Sant_Uffizio_-_Rome_%28IT62%29_-_2021-08-27_-_1.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Palais_Sant_Uffizio_-_Rome_(IT62)_-_2021-08-27_-_1.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quante persone furono condannate al rogo per stregoneria dall'Inquisizione romana a Roma?",
+          "options": [
+            "Mille",
+            "Cento",
+            "Quarantadue",
+            "Quattro"
+          ],
+          "answer": 3,
+          "explanation": "Le fonti indicano che solo quattro condanne furono eseguite a Roma."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-17-9"
+    }
+  ]
+}
