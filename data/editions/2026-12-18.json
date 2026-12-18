@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:34:18.287Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Iran colpisce otto petroliere nello Stretto di Hormuz",
+      "summary": "Ieri, l'Iran ha colpito otto petroliere lungo il versante omanita dello Stretto di Hormuz, secondo l'agenzia statale IRNA. Gli attacchi, presentati come ritorsione al blocco navale imposto dagli Stati Uniti, hanno danneggiato le navi e provocato incendi. L'episodio segue l'esplosione di quattro petroliere contro mine nella parte orientale dello Stretto e l'attacco alla nave emiratina MSV Emirates 5 pochi giorni prima.",
+      "context": "L'attacco aumenta le tensioni nello Stretto di Hormuz, una via cruciale per il commercio petrolifero globale; gli Stati Uniti hanno risposto con un blocco navale ai porti iraniani, mentre Teheran vuole dimostrare la capacità di interrompere il traffico.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/maratona/2026/12/il-giallo-sui-contenuti-dei-colloqui-tra-eisenkot-e-meloni-iran-pizzaballa-netanyahu-proteste-houthi--30651910-cd39-43a4-a6b2-38beb592d97e.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/17/1797540270840_WhatsApp_Image__at_...jpeg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/maratona/2026/12/il-giallo-sui-contenuti-dei-colloqui-tra-eisenkot-e-meloni-iran-pizzaballa-netanyahu-proteste-houthi--30651910-cd39-43a4-a6b2-38beb592d97e.html"
+      },
+      "quiz": [
+        {
+          "question": "Quante petroliere sono state colpite dall'Iran nello Stretto di Hormuz secondo il rapporto?",
+          "options": [
+            "Dieci",
+            "Quattro",
+            "Sei",
+            "Otto"
+          ],
+          "answer": 3,
+          "explanation": "Il riassunto indica che otto petroliere sono state colpite."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-18-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Sicilia offre 500 euro al mese ai giovani per restare",
+      "summary": "La Sicilia ha approvato una misura che prevede un contributo mensile di 500 euro per i giovani tra 18 e 25 anni che restano sull'isola. Il beneficio, definito 'reddito di permanenza', è destinato a nuclei familiari con reddito annuo inferiore a 35.000 euro. Ogni beneficiario può ricevere fino a 6.000 euro l'anno per coprire affitto, tasse universitarie e formazione. Il fondo approvato ammonta a 1 milione di euro, sufficiente per sostenere al massimo 2.000 giovani.",
+      "context": "La misura risponde al forte spopolamento delle aree interne e al calo demografico giovanile nel Sud Italia. L'iniziativa, definita sperimentale, mira a contrastare l'emigrazione, sebbene alcuni critici la considerino insufficiente rispetto alla necessità di investimenti strutturali in istruzione e trasporti.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il limite massimo di reddito familiare annuo per accedere al contributo?",
+          "options": [
+            "50.000 euro",
+            "35.000 euro",
+            "25.000 euro",
+            "60.000 euro"
+          ],
+          "answer": 1,
+          "explanation": "La misura è riservata ai giovani provenienti da nuclei familiari con un reddito annuo non superiore a 35.000 euro."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-18-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "OpenAI ritarda il lancio del suo smart speaker per valutare usi aziendali",
+      "summary": "OpenAI ha posticipato il lancio del suo nuovo smart speaker per riconsiderare il progetto e includere applicazioni dedicate alle aziende. I vertici dell'azienda, tra cui l'amministratore delegato Sam Altman e il presidente Greg Brockman, avrebbero spinto per accelerare lo sviluppo e raccogliere feedback dai clienti, nonostante le tensioni interne e i contrasti tra le diverse divisioni sul lavoro svolto sui dispositivi.",
+      "context": "Il settore dei dispositivi smart è un terreno di sfortuna e concorrenza intensa per le grandi aziende tecnologiche. Integrare funzioni aziendali permette a OpenAI di cercare nuove fonti di ricavo per sostenere i costi elevati della sua tecnologia.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo OpenAI ha ritardato il lancio del suo smart speaker?",
+          "options": [
+            "A causa del fallimento della startup Io",
+            "Perché l'amministratore delegato si è dimesso",
+            "Per valutare possibili usi aziendali del dispositivo",
+            "Per un divieto imposto dalle autorità"
+          ],
+          "answer": 2,
+          "explanation": "Il lancio è stato posticipato per integrare funzioni dedicate alle aziende e valutare nuovi utilizzi commerciali."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-18-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Eminem entra nella storia della RIAA con il quarto album di diamante",
+      "summary": "L'associazione dell'industria discografica americana ha certificato il disco \"Recovery\" del 2010 come album di diamante per aver superato i dieci milioni di unità tra vendite, download e streaming. Si tratta del quarto riconoscimento di questo tipo per il rapper di Detroit, che raggiunge così oltre quattrocento milioni di unità complessive certificate nella sua carriera negli Stati Uniti.",
+      "context": "Il traguardo conferma la longevità commerciale del genere hip-hop attraverso i decenni e consolida il primato dell'artista, riconosciuto come il primo rapper ad avere album di platino in quattro decenni consecutivi.",
+      "sources": [
+        {
+          "name": "USA TODAY",
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/16/eminem-surpasses-400-million-units-sets-record-for-hip-hop-artist/93261100007/"
+        },
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/eminem-earns-fourth-diamond-album-as-recovery-hits-10-million-units/"
+        },
+        {
+          "name": "AOL",
+          "url": "https://www.aol.com/articles/50-cent-says-eminem-album-080000000.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/03/PDTN/93069747007-getty-images-1439397381.jpg?crop=5999,3376,x0,y311&width=3200&height=1801&format=pjpg&auto=webp",
+        "credit": "USA TODAY",
+        "link": "https://www.usatoday.com/story/entertainment/music/2026/12/16/eminem-surpasses-400-million-units-sets-record-for-hip-hop-artist/93261100007/"
+      },
+      "quiz": [
+        {
+          "question": "Quale album di Eminem ha ottenuto la certificazione di diamante?",
+          "options": [
+            "The Marshall Mathers LP",
+            "Recovery",
+            "Curtain Call: The Hits",
+            "The Eminem Show"
+          ],
+          "answer": 1,
+          "explanation": "L'associazione discografica ha assegnato lo status di diamante all'album Recovery del 2010."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-18-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Nuove immagini ad altissima definizione del telescopio spaziale Nancy Grace Roman",
+      "summary": "La NASA ha pubblicato nuove immagini panoramiche dello spazio ottenute tramite il telescopio spaziale Nancy Grace Roman. Le foto, composte da miliardi di pixel e assemblate dai supercomputer unendo più scatti, mostrano con grande dettaglio regioni di formazione stellare e galassie lontane, tra cui la nebulosa di Orione, la galassia Fornax A e il complesso della nebulosa Carina.",
+      "context": "Queste immagini dimostrano la capacità dei moderni telescopi di mappare vaste aree cosmiche con una risoluzione senza precedenti. Strumenti simili sono fondamentali per studiare la nascita delle stelle e l'evoluzione delle galassie.",
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/9239935932d358bef92c009942a3112c977d0c7e/1_0_4998_4000/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c85b871b6fdf0f4f2de70b69c2b9ef4c",
+        "credit": "The Guardian Science",
+        "link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos"
+      },
+      "quiz": [
+        {
+          "question": "Come sono state realizzate le nuove immagini diffuse dalla NASA?",
+          "options": [
+            "Scattando una singola foto panoramica analogica",
+            "Disegnandole al computer basandosi su dati radio",
+            "Unendo più scatti tramite supercomputer in panorami ad altissima risoluzione",
+            "Utilizzando un telescopio ottico tradizionale da terra"
+          ],
+          "answer": 2,
+          "explanation": "Le immagini sono il risultato di più scatti uniti dai supercomputer in panorami da miliardi di pixel."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-18-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Borsa di Tokyo in rialzo su chip e AI, in attesa della BoJ",
+      "summary": "Il Nikkei 225 ha chiuso l’apertura della giornata con un guadagno dello 0,93%, pari a 555 punti, a 60.321,73. L’aumento è stato trainato dal consolidamento dei titoli legati ai chip e all’intelligenza artificiale, sostenuto da segnali di minore pressione normativa statunitense sulle esportazioni di semiconduttori. Il mercato attende inoltre la decisione della Bank of Japan, già prezzata con un rialzo dei tassi di 0,25 punti percentuali.",
+      "context": "Il rialzo evidenzia l’interesse per il settore tecnologico giapponese e la sensibilità del mercato alle politiche monetarie della Bank of Japan, fattori chiave per gli investitori globali.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/2977ed712c73250f61897b9688b9cef0.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il principale motore del rialzo del Nikkei 225 in questa sessione?",
+          "options": [
+            "Dati sull'occupazione giapponese",
+            "Rialzo dei tassi della BoJ",
+            "Rafforzamento dello yen",
+            "Titoli legati a chip e intelligenza artificiale"
+          ],
+          "answer": 3,
+          "explanation": "L'articolo indica che i titoli chip e AI hanno trainato l'aumento del mercato."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-18-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "J.K. Rowling presenta l'anteprima della nuova serie TV di Harry Potter",
+      "summary": "Ieri a Londra J.K. Rowling ha tenuto la presentazione mondiale della nuova serie televisiva basata su Harry Potter. Nonostante abbia citato impegni familiari, ha introdotto il progetto davanti a stampa e fan. La serie sarà disponibile in streaming su HBO Max a partire dal 25 dicembre 2026, con l'obiettivo di attrarre la generazione Alfa.",
+      "context": "L'evento segna il lancio di un importante spin‑off della saga, collegandosi al continuo sfruttamento dei diritti di Harry Potter e anticipando la programmazione natalizia di HBO Max.",
+      "sources": [
+        {
+          "name": "Bluewin",
+          "url": "https://www.bluewin.ch/it/lifestyle/j-k-rowling-diserta-l-anteprima-della-serie-tv-di-harry-potter-li.3714709"
+        },
+        {
+          "name": "Quotidiano Nazionale on MSN",
+          "url": "https://www.msn.com/it-it/intrattenimento/notizie/harry-potter-e-la-serie-tv-filosofale-sognando-nuove-magie-una-generazione-dopo-l-altra/ar-AA2jJnX0"
+        },
+        {
+          "name": "TV Sorrisi e Canzoni",
+          "url": "https://www.sorrisi.com/"
+        }
+      ],
+      "image": {
+        "url": "https://bluewin-prod-sc-images.imgix.net/2026/12/17/d9a97eea-2caf-4f7c-9d06-5eac9d264079.jpg?w=1024&auto=format&s=167b25d63929b3e905d19b3c3b769db7",
+        "credit": "Bluewin",
+        "link": "https://www.bluewin.ch/it/lifestyle/j-k-rowling-diserta-l-anteprima-della-serie-tv-di-harry-potter-li.3714709"
+      },
+      "quiz": [
+        {
+          "question": "In quale data la nuova serie TV di Harry Potter sarà trasmessa su HBO Max?",
+          "options": [
+            "30 dicembre 2026",
+            "15 dicembre 2026",
+            "1 gennaio 2027",
+            "25 dicembre 2026"
+          ],
+          "answer": 3,
+          "explanation": "La notizia specifica che la serie partirà il 25 dicembre 2026 su HBO Max."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-18-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Atalanta-Mjällby 4-0: poker e ottavi diretti in Conference League",
+      "summary": "L'Atalanta ha battuto 4-0 il Mjällby nella sesta giornata della fase campionato di Conference League. Scamacca ha siglato una doppietta, mentre Samardzic e Ederson hanno completato il punteggio. Grazie a questo risultato, la squadra bergamasca si è qualificata direttamente agli ottavi di finale, chiudendo al terzo posto nella classifica finale del girone unico.",
+      "context": "La vittoria garantisce all'Atalanta l'accesso diretto alla fase a eliminazione diretta, evitando i playoff. Il terzo posto in classifica finale consolida la posizione della squadra nelle competizioni europee, confermando la sua solidità in Conference League.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-unatalanta-da-poker-si-qualifica-agli-ottavi-di-finale_7e527700-5e44-40a6-85db-b52972cc3b31.html"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-latalanta-batte-4-0-il-mjallby-e-passa-agli-ottavi_9db53f54-60b7-4b6f-9862-d94a6f21367d.html"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/conference-league/video/2026/12/18/conference-league-ultima-giornata-girone-unico-highlights-1148202"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/6df98a5636808a402c9203a15bd467b3.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-unatalanta-da-poker-si-qualifica-agli-ottavi-di-finale_7e527700-5e44-40a6-85db-b52972cc3b31.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale risultato ha ottenuto l'Atalanta contro il Mjällby per qualificarsi agli ottavi?",
+          "options": [
+            "2-0",
+            "1-0",
+            "4-0",
+            "3-1"
+          ],
+          "answer": 2,
+          "explanation": "L'Atalanta ha vinto 4-0, con reti di Scamacca (doppietta), Samardzic ed Ederson."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-18-7"
+    },
+    {
+      "category": "storia",
+      "tag": "18 dicembre 1912",
+      "title": "La grande beffa dell'Uomo di Piltdown",
+      "summary": "Il 18 dicembre 1912 la Società Geologica di Londra presentò al mondo i resti fossili dell'Uomo di Piltdown, rinvenuti in Inghilterra da Charles Dawson. Il reperto, composto da frammenti di cranio umanoide e una mandibola scimmiesca, fu acclamato come il tanto cercato anello mancante dell'evoluzione umana. Solo nel 1953 analisi scientifiche approfondite dimostrarono che si trattava di una clamorosa truffa, realizzata combinando un cranio umano moderno con la mandibola di un orango.",
+      "context": "L'inganno sviò per decenni la ricerca paleoantropologica, assecondando pregiudizi nazionalisti e l'idea errata che lo sviluppo cerebrale avesse preceduto le altre modifiche anatomiche. La sua smentita spinse la comunità scientifica ad adottare metodi di datazione e verifica molto più rigorosi.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Uomo_di_Piltdown"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Piltdown_gang_%28dark%29.jpg/1280px-Piltdown_gang_%28dark%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Piltdown_gang_(dark).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Che cosa rivelarono le analisi del 1953 sui resti dell'Uomo di Piltdown?",
+          "options": [
+            "Che erano un assemblaggio fraudolento di ossa umane e di orango",
+            "Che si trattava di calchi in gesso realizzati artificialmente",
+            "Che appartenevano a una specie sconosciuta di ominide europeo",
+            "Che erano i fossili autentici del più antico antenato umano"
+          ],
+          "answer": 0,
+          "explanation": "Nel 1953 i ricercatori dimostrarono che il reperto era una contraffazione ottenuta unendo un cranio umano moderno a una mandibola di orango."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-18-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Norandino",
+      "title": "Il gioco di cavalli che imparò il condottiero Norandino",
+      "summary": "Norandino, noto per le sue campagne contro i crociati, fu anche educato a praticare il chawgan, un gioco equestre turco simile al polo. Imparò questa disciplina fin da giovane, insieme a lingua persiana e greco-bizantino, dimostrando come i condottieri zengidi combinassero addestramento militare e attività di corte e rafforzavano i legami culturali tra le popolazioni turche e le élite locali.",
+      "context": "Nel Levante del XII secolo i governanti turchi integravano sport equestri come il chawgan nella formazione dei loro figli, per affinare le abilità di cavalleria e mostrare prestigio nelle corti.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Norandino"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Folio_from_The_book_of_knowledge_of_ingenious_mechanical_devices_%281354_Mamluk_copy%29._Part_of_a_water_clock_%28detail%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Folio_from_The_book_of_knowledge_of_ingenious_mechanical_devices_(1354_Mamluk_copy)._Part_of_a_water_clock_(detail).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale gioco equestre turco, simile al polo, praticava da giovane il condottiero Norandino?",
+          "options": [
+            "Scacchi",
+            "Caccia al falco",
+            "Chawgan",
+            "Poesia persiana"
+          ],
+          "answer": 2,
+          "explanation": "Il testo indica che Norandino studiò il chawgan, un gioco di cavalli simile al polo."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-18-9"
+    }
+  ]
+}
