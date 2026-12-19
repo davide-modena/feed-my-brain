@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T05:34:28.539Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Ucraina colpisce il ponte russo in Crimea",
+      "summary": "Ucraina ha lanciato un attacco con droni contro il ponte di Crimea, la principale via di collegamento terrestre tra la Russia e la penisola occupata. Il capo della regione, Sergei Aksyonov, ha segnalato la sospensione temporanea dei servizi ferroviari, mentre il ministero dei trasporti russo ha dichiarato la ripresa. Non sono state registrate vittime e le autorità russe affermano che i danni non sono critici.",
+      "context": "Il ponte è vitale per il rifornimento di truppe e materiale russo in Crimea; colpirlo indebolisce la logistica di Mosca e rafforza la pressione diplomatica di Kiev.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il metodo usato dall'Ucraina per attaccare il ponte di Crimea?",
+          "options": [
+            "Sabotaggi informatici",
+            "Forze di terra",
+            "Missili balistici",
+            "Droni"
+          ],
+          "answer": 3,
+          "explanation": "Il materiale indica che l'attacco è stato effettuato con droni ucraini."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-19-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Allerta Covid all'ospedale San Martino: visite ridotte e mascherine obbligatorie",
+      "summary": "All'ospedale San Martino di Genova sono state introdotte restrizioni per l'emergenza sanitaria: le visite ai pazienti sono state ridotte e l'uso della mascherina è obbligatorio. L'infettivologo Matteo Bassetti, che ha contribuito alle nuove disposizioni, ha denunciato un aumento dei casi non visto dal dicembre 2021. Ha inoltre criticato il governo per la mancata promozione dei vaccini, stimando un costo di 10.000 euro per ogni paziente ricoverato.",
+      "context": "La mossa segnala un peggioramento della situazione epidemiologica in Italia, richiedendo misure di contenimento immediate negli ospedali. Il dibattito politico si concentra sull'efficacia delle campagne vaccinali passate e sui costi sanitari derivanti dalla scarsa copertura immunologica della popolazione.",
+      "sources": [
+        {
+          "name": "Repubblica",
+          "url": "https://genova.repubblica.it/cronaca/2026/12/18/news/allerta_covid_genova_all_ospedale_san_martino_contingentate_le_visite_e_mascherina_obbligatoria_matteo_bassetti_spendiamo_10-425806926/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/localirep/img/rep-genova/2026/12/18/170835630-d707020c-34aa-46ba-893c-27d6d33152fd.jpg",
+        "credit": "Repubblica",
+        "link": "https://genova.repubblica.it/cronaca/2026/12/18/news/allerta_covid_genova_all_ospedale_san_martino_contingentate_le_visite_e_mascherina_obbligatoria_matteo_bassetti_spendiamo_10-425806926/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale critica mossa dall'infettivologo Matteo Bassetti al governo?",
+          "options": [
+            "L'obbligo di indossare la mascherina",
+            "La mancanza di personale medico negli ospedali",
+            "La mancata promozione dei vaccini",
+            "Il divieto di visita ai pazienti"
+          ],
+          "answer": 2,
+          "explanation": "Bassetti ha accusato il governo di non aver promosso adeguatamente i vaccini, colpevolizzandolo per i costi elevati e l'aumento dei casi."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-19-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Chimici trasformano l'anidride carbonica in plastica riciclabile",
+      "summary": "Un team di chimici ha sviluppato un metodo per catturare l'anidride carbonica dall'aria e trasformarla in plastica. Il processo combina ammine e guanidina, che reagiscono con il gas per formare catene polimeriche stabili. La plastica risultante può essere riscaldata per essere rimodellata. Successivamente, immergendola in una soluzione di idrossido di calcio, l'anidride carbonica viene estratta e convertita in carbonato di calcio, mentre i componenti chimici originali vengono recuperati per essere riutilizzati.",
+      "context": "Questa tecnologia offre un'alternativa alle plastiche tradizionali a base di petrolio, chiudendo il ciclo del carbonio. Il recupero dei materiali chimici riduce gli sprechi e potrebbe contribuire a ridurre le emissioni atmosferiche convertendo il gas serra in un solido stabile.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+      },
+      "quiz": [
+        {
+          "question": "Come viene recuperato l'anidride carbonica dalla plastica per il riciclo?",
+          "options": [
+            "Bruciando la plastica ad alta temperatura",
+            "Aggiungendo acido solforico alla miscela",
+            "Immergendola in una soluzione di idrossido di calcio",
+            "Esponendola a radiazioni ultraviolette"
+          ],
+          "answer": 2,
+          "explanation": "Il materiale indica che immergere la plastica in una soluzione di idrossido di calcio estrae l'anidride carbonica, trasformandola in carbonato di calcio."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-19-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Snoop Dogg pubblica l'EP natalizio 'Oh Christmas Trees!'",
+      "summary": "Il cantante Snoop Dogg ha pubblicato nei giorni scorsi un nuovo EP a tema natalizio intitolato 'Oh Christmas Trees!'. Il disco, composto da nove tracce che uniscono hip-hop, rhythm and blues e soul, arriva a trenta anni di distanza dalla compilation 'Christmas on Death Row'. Il progetto vede la partecipazione di artisti della sua etichetta discografica, tra cui Jane Handcock, Charlie Bereal e October London.",
+      "context": "La pubblicazione di dischi a tema festivo è una tradizione consolidata nella musica rap e pop statunitense. Questo lavoro rafforza il legame tra la storia della storica etichetta discografica e la nuova generazione di artisti coinvolti.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2296174259-e1797275424617.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/"
+      },
+      "quiz": [
+        {
+          "question": "Come si intitola il nuovo EP natalizio pubblicato da Snoop Dogg?",
+          "options": [
+            "Christmas on Death Row",
+            "The Hollow",
+            "Oh Christmas Trees!",
+            "10 Til' Midnight"
+          ],
+          "answer": 2,
+          "explanation": "Il nuovo EP a tema natalizio pubblicato dal cantante si intitola 'Oh Christmas Trees!'."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-19-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Intelligenza artificiale scopre dati sospetti in centinaia di studi scientifici, coinvolto anche un premio Nobel",
+      "summary": "Un'analisi condotta dalla startup Blacklight Science tramite intelligenza artificiale ha esaminato oltre un milione di articoli accademici, individuando cinquecento studi con dati sospetti. I valori presentati come misurazioni sperimentali corrispondono a sequenze generate da computer. Tra le pubblicazioni coinvolte figurano anche studi su riviste di prestigio e un lavoro firmato dal premio Nobel per la Chimica David Baker.",
+      "context": "Il controllo automatizzato della letteratura scientifica sta emergendo come strumento fondamentale per verificare l'integrità delle ricerche. Sebbene non provino necessariamente una frode intenzionale, queste anomalie evidenziano problemi di trasparenza e richiedono verifiche approfondite nella comunità accademica.",
+      "sources": [
+        {
+          "name": "Geopop",
+          "url": "https://www.geopop.it/lai-trova-dati-sospetti-in-500-studi-scientifici-inclusa-una-ricerca-di-un-premio-nobel-come-ha-fatto/"
+        },
+        {
+          "name": "La Verità",
+          "url": "https://www.laverita.info/inchieste/studi-dati-inventati-scienza"
+        },
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/il-nobel-david-baker-sotto-accusa-dati-sospetti-in-uno-studio-su-nature/"
+        }
+      ],
+      "image": {
+        "url": "https://staticgeopop.akamaized.net/wp-content/uploads/sites/32/2026/12/La-lente-sulle-anomalie-dei-dati.jpg",
+        "credit": "Geopop",
+        "link": "https://www.geopop.it/lai-trova-dati-sospetti-in-500-studi-scientifici-inclusa-una-ricerca-di-un-premio-nobel-come-ha-fatto/"
+      },
+      "quiz": [
+        {
+          "question": "Come sono stati individuati i dati sospetti negli studi scientifici?",
+          "options": [
+            "Attraverso una revisione manuale di tutti i ricercatori",
+            "Tramite un'analisi basata sull'intelligenza artificiale",
+            "Grazie a una confessione anonima",
+            "Con un controllo dei bilanci delle università"
+          ],
+          "answer": 1,
+          "explanation": "La startup Blacklight Science ha utilizzato strumenti di intelligenza artificiale per analizzare oltre un milione di articoli e individuare le anomalie nei dati."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-19-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Agenzia delle Entrate, la dichiarazione precompilata si semplifica per le famiglie con figli",
+      "summary": "L'Agenzia delle Entrate ha annunciato che, a partire dal prossimo anno, la dichiarazione dei redditi precompilata diventerà più semplice per le famiglie con figli che frequentano la scuola pubblica. Nel documento saranno inserite in automatico anche le spese relative alla mensa scolastica, ai trasporti come lo scuolabus e ai servizi integrativi come il pre-scuola e il post-scuola.",
+      "context": "Questa novità riduce gli adempimenti burocratici per i genitori, inserendo direttamente nei documenti fiscali spese scolastiche finora gestite autonomamente. Nel quadro generale, la misura punta a estendere l'automazione della dichiarazione dei redditi.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/19/news/precompilata_scuola_pubblica_mensa_scuolabus-425808703/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/18/201442676-a3aed03b-3448-40b8-a227-cd8885d7b531.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/19/news/precompilata_scuola_pubblica_mensa_scuolabus-425808703/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Quali nuove spese saranno inserite automaticamente nella dichiarazione precompilata per le famiglie?",
+          "options": [
+            "Spese mediche e visite specialistiche private",
+            "Utenze domestiche di luce e gas",
+            "Spese per mensa, trasporti e servizi integrativi scolastici",
+            "Canoni di locazione e spese condominiali"
+          ],
+          "answer": 2,
+          "explanation": "L'Agenzia delle Entrate inserirà in automatico le spese per cibo, trasporti e servizi integrativi come pre-scuola e post-scuola."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-19-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "I Vancouver Whitecaps vincono la MLS Cup battendo i Revolution",
+      "summary": "I Vancouver Whitecaps hanno vinto la loro prima MLS Cup battendo per uno a zero i New England Revolution. La partita si è giocata davanti a oltre cinquantamila tifosi a Vancouver. Il gol decisivo è arrivato al sessantacinquesimo minuto grazie al difensore uruguaiano Mathías Laborda, che ha riscattato la sconfitta subita nella finale dell'anno precedente.",
+      "context": "Questa vittoria arriva in un momento molto delicato per la società, al centro di voci sul possibile trasferimento della squadra a causa di questioni legate alla proprietà e allo stadio che mettono a rischio il futuro del club oltre il duemilasette.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=371fab03b4afb9c11ed571dd32ebc9a1",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha segnato il gol decisivo per la vittoria dei Vancouver Whitecaps?",
+          "options": [
+            "Thomas Müller",
+            "Ryan Gauld",
+            "Brian White",
+            "Mathías Laborda"
+          ],
+          "answer": 3,
+          "explanation": "Il difensore uruguaiano Mathías Laborda ha segnato al sessantacinquesimo minuto il gol che ha deciso la finale."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-19-6"
+    },
+    {
+      "category": "storia",
+      "tag": "19 dicembre 2013",
+      "title": "Il lancio del satellite Gaia",
+      "summary": "Il satellite Gaia è stato lanciato dall'Agenzia Spaziale Europea. Inserito in un'orbita attorno al secondo punto lagrangiano del sistema Sole-Terra, il veicolo ha avviato una missione astrometrica di precisione per osservare miliardi di oggetti celesti. Nel corso degli anni operativi, la sonda ha mappato la posizione, la distanza e il movimento delle stelle, oltre a identificare pianeti extrasolari e corpi minori.",
+      "context": "Gaia ha rivoluzionato l'astronomia moderna creando la mappa tridimensionale più precisa e ampia della nostra Galassia. Questa eredità scientifica permette agli astronomi di studiare con esattezza l'origine, la struttura e l'evoluzione della Via Lattea.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Gaia_(satellite)"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gaia_mission_insignia.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Gaia_mission_insignia.png"
+      },
+      "quiz": [
+        {
+          "question": "Quale obiettivo principale aveva la missione del satellite Gaia?",
+          "options": [
+            "Effettuare misure astrometriche di altissima precisione",
+            "Cercare forme di vita intelligente su altri pianeti",
+            "Esaminare la superficie di Marte da vicino",
+            "Monitorare costantemente il clima terrestre"
+          ],
+          "answer": 0,
+          "explanation": "La missione di Gaia era principalmente incentrata sull'effettuazione di misure astrometriche di altissima precisione per mappare la Galassia."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-19-7"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Jules Dumont d'Urville",
+      "title": "La scoperta fortuita della Venere di Milo",
+      "summary": "Nel 1820, durante una missione di mappatura in Grecia a bordo della nave Chevrette, il marinaio e naturalista francese Jules Dumont d'Urville riconobbe l'immenso valore di una statua di marmo appena dissotterrata da un contadino sull'isola di Milos. Grazie al suo intervento, la Francia riuscì ad acquistarla prima che finisse ad altri acquirenti, portando a Parigi la celebre Venere di Milo.",
+      "context": "L'episodio si inserisce nel contesto della prima metà dell'Ottocento, quando le potenze europee facevano a gara per accaparrarsi reperti archeologici nel Mediterraneo per arricchire i propri musei nazionali. Scoperte simili servivano a legittimare il prestigio culturale delle nazioni.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Jules_Dumont_d%27Urville"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Front_views_of_the_Venus_de_Milo.jpg/1280px-Front_views_of_the_Venus_de_Milo.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Front_views_of_the_Venus_de_Milo.jpg"
+      },
+      "quiz": [
+        {
+          "question": "In quale occasione Jules Dumont d'Urville si imbatté nella Venere di Milo?",
+          "options": [
+            "Durante una missione diplomatica a Costantinopoli",
+            "Mentre viaggiava in treno verso la reggia di Versailles",
+            "Durante una spedizione scientifica al polo sud",
+            "Durante una campagna di ricognizione idrografica nell'arcipelago greco"
+          ],
+          "answer": 3,
+          "explanation": "D'Urville scoprì la statua nel 1820 sull'isola di Milos, mentre era impegnato in una campagna di ricognizione idrografica a bordo della nave Chevrette."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-19-8"
+    }
+  ]
+}
