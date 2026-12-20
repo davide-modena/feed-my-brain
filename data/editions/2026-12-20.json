@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:34:54.435Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Proteste anti-governative a Tel Aviv degenerano in scontri violenti",
+      "summary": "Domani 20 dicembre 2026, migliaia di manifestanti di destra hanno invaso le strade di Tel Aviv per protestare contro il nuovo governo guidato da Gadi Eisenkot. Gli scontri con la polizia sono degenerati: sono stati lanciati sassi, incendi e fuochi d'artificio, con l'uso di cannoni ad acqua e gas lacrimogeni. Sono rimasti feriti decine di agenti e sono stati arrestati tra 20 e 45 persone.",
+      "context": "Le proteste mostrano la profonda divisione politica in Israele dopo l'insediamento di un governo sostenuto da partiti arabi, e indicano un rischio di escalation violenta tra destra e autorità.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/israele-notte-di-proteste-e-scontri-contro-il-governo-eisenkot-45-arresti-e-43-agenti-feriti-95a4544a-d42a-4a71-bc9d-0314979344f3.html"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Chi è il nuovo primo ministro di Israele al centro delle proteste?",
+          "options": [
+            "Gadi Eisenkot",
+            "Yair Lapid",
+            "Benjamin Netanyahu",
+            "Naftali Bennett"
+          ],
+          "answer": 0,
+          "explanation": "Le proteste sono state organizzate contro il governo di Gadi Eisenkot, il nuovo primo ministro."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-20-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Approvata in commissione la Manovra 2027",
+      "summary": "La commissione Bilancio della Camera ha approvato nella notte la legge di bilancio per il 2027 dopo 17 ore di discussione. Tra le misure incluse ci sono il taglio dell'Imposta sul Reddito delle Persone Fisiche per i giovani under 30 e l'innalzamento dell'età pensionabile a 64 anni. Il testo prevede inoltre un aumento della spesa per la difesa e interventi sanitari. Il provvedimento passerà ora all'esame dell'Aula.",
+      "context": "La manovra è lo strumento principale per definire le entrate e le uscite statali. Le scelte su pensioni e infrastrutture riflettono le tensioni interne alla maggioranza di governo, in particolare riguardo ai fondi destinati al Ponte sullo Stretto di Messina.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWhXNjFsQkIwT3RLZThkbmhMWDNvQUgyZWNzMUU5T2w4WjJWTVNYblY5cENYOExoR1FfTXNkSkdIT19aSjlwZGlLYjJVOTBubU1heHJ4RnJzc3VNXzBfemVjRmNCRDdUTDNPajVidWVsSnFsU3pqNFlIZk5weWpWQ1hKUy1yRmx4c0JwTXRCUGt0QlNxamt1YVFRR1NsSk9WTzdCMjBXWnNLamU0Y3kwWlc0bw?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/10/22/03f48e8ebb7da788616828acad9910e1.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale misura fiscale è stata approvata per i giovani under 30?",
+          "options": [
+            "Abolizione delle tasse",
+            "Aumento dell'IVA",
+            "Taglio dell'Imposta sul Reddito delle Persone Fisiche",
+            "Aumento dell'età pensionabile"
+          ],
+          "answer": 2,
+          "explanation": "Il materiale cita esplicitamente il taglio dell'Imposta sul Reddito delle Persone Fisiche per gli under 30 come una delle novità approvate."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-20-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "LinkedIn accusato di frode per vendere abbonamenti Premium",
+      "summary": "Un utente ha denunciato che LinkedIn nasconde la lista delle richieste di servizio ricevute dopo l'acquisto dell'abbonamento Premium. Nonostante le notifiche mostrassero i nomi dei richiedenti, l'elenco risultava vuoto al momento dell'accesso, rendendo impossibile il contatto diretto. L'utente ha scoperto che si tratta di una tattica di vendita nota, simile a quella dei siti di incontri, e ha avviato una procedura di chargeback con la propria banca.",
+      "context": "La vicenda evidenzia le pratiche aggressive di monetizzazione delle piattaforme professionali. L'uso di dati falsi o incompleti per spingere all'upgrade degli abbonamenti solleva questioni etiche e legali sulla trasparenza dei servizi digitali verso gli utenti.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968901"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/LinkedIn_Headquarters_Sunnyvale.jpg/1280px-LinkedIn_Headquarters_Sunnyvale.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:LinkedIn_Headquarters_Sunnyvale.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Perché l'utente ha definito la pratica di LinkedIn una frode?",
+          "options": [
+            "Perché l'abbonamento costava troppo",
+            "Perché la lista delle richieste promessa non appariva dopo il pagamento",
+            "Perché il supporto clienti non rispondeva mai",
+            "Perché non poteva cancellare l'abbonamento"
+          ],
+          "answer": 1,
+          "explanation": "L'utente ha pagato per vedere una lista di contatti che, una volta attivato l'abbonamento, risultava vuota, rendendo il servizio acquistato inaccessibile."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-20-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "SZA annuncia un album insieme a Don Toliver",
+      "summary": "La cantante statunitense SZA ha confermato che sta lavorando a un album congiunto con il rapper Don Toliver. Rispondendo nei giorni scorsi a un utente sulla piattaforma Threads che chiedeva un intero progetto a quattro mani, l'artista ha replicato semplicemente: «Lo stiamo facendo». Toliver non ha ancora commentato la notizia. I due artisti hanno già collaborato a tre singoli di successo negli ultimi anni, l'ultimo dei quali è il brano \"MSG\".",
+      "context": "La collaborazione unisce due delle figure più rilevanti della scena R&B e trap statunitense contemporanea. Dopo il successo dell'album \"SOS\" di SZA e i recenti primati in classifica ottenuti da Toliver nel 2026, un disco insieme consolida la loro intesa musicale.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/1239069504-e1797622573582.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/"
+      },
+      "quiz": [
+        {
+          "question": "In che modo SZA ha rivelato il progetto dell'album congiunto?",
+          "options": [
+            "Tramite un comunicato ufficiale della sua etichetta",
+            "Durante un concerto a sorpresa a New York",
+            "Nel testo del brano \"MSG\" appena pubblicato",
+            "Rispondendo al commento di un fan su Threads"
+          ],
+          "answer": 3,
+          "explanation": "SZA ha confermato la lavorazione del disco rispondendo direttamente a un fan sulla piattaforma Threads con la frase «Lo stiamo facendo»."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-20-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Science Corp progetta un impianto cerebrale vivente contro il Parkinson",
+      "summary": "L'azienda Science Corp sta sviluppando un impianto cerebrale bioibrido per trattare il morbo di Parkinson. Il dispositivo unisce neuroni ingegnerizzati a una stimolazione tramite luce LED nel corpo striato, l'area che controlla il movimento. Nei topi, le cellule hanno invertito i sintomi rilasciando dopamina a impulsi precisi, mimando il meccanismo naturale dell'apprendimento motorio. La sperimentazione clinica sull'uomo dovrebbe iniziare nel 2028.",
+      "context": "Le terapie attuali, come la levodopa o la stimolazione cerebrale profonda, perdono efficacia nel tempo o non rimpiazzano i neuroni perduti. Rilasciare dopamina con tempi precisi potrebbe aiutare il cervello a riapprendere il controllo motorio.",
+      "sources": [
+        {
+          "name": "Ars Technica Science",
+          "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-2560x1440.jpg",
+        "credit": "Ars Technica Science",
+        "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+      },
+      "quiz": [
+        {
+          "question": "In cosa si differenzia l'impianto di Science Corp rispetto ai trattamenti tradizionali per il Parkinson?",
+          "options": [
+            "Rilascia dopamina a impulsi controllati tramite neuroni ingegnerizzati",
+            "Elimina del tutto i neuroni nell'area cerebrale del movimento",
+            "Si basa esclusivamente su scosse elettriche senza l'uso di cellule",
+            "Sostituisce la dopamina con una stimolazione chimica permanente"
+          ],
+          "answer": 0,
+          "explanation": "L'impianto mira a rilasciare dopamina a impulsi mirati attraverso cellule attivate dalla luce, superando il rilascio costante dei farmaci tradizionali."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-20-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Giappone alza i tassi al 1,5%: il livello più alto da 31 anni",
+      "summary": "Il 18 dicembre 2026 la Bank of Japan, guidata da Kazuo Ueda, ha aumentato il tasso di riferimento di 0,25 punti, dal 1,25% all'1,5%, il valore più alto dal 1995. L'inflazione giapponese a novembre è salita al 2,5%, con il core al 2,6%, superando l'obiettivo del 2%. L'operazione entra in una serie di rialzi recenti delle principali banche centrali, segnando un passaggio dalla lotta alla deflazione a quella contro l'inflazione.",
+      "context": "Il rialzo giapponese segue le recenti decisioni della Federal Reserve e della BCE, indicando un cambiamento globale da politiche ultraespansive a misure anti‑inflazionistiche. Sarà importante osservare se la Banca del Giappone continuerà ad alzare i tassi.",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "url": "https://www.corriere.it/economia/finanza/26_dicembre_18/giappone-tassi-ai-massimi-da-31-anni-il-decennio-che-ha-cambiato-l-economia-mondiale-7f75dee2-7dce-4d88-a0c1-40f377519xlk.shtml"
+        }
+      ],
+      "image": {
+        "url": "https://dimages2.corriereobjects.it/files/og_thumbnail/files/fp/uploads/2026/12/18/6b24e88a70795.r_d.328-246-0.jpeg",
+        "credit": "Corriere della Sera",
+        "link": "https://www.corriere.it/economia/finanza/26_dicembre_18/giappone-tassi-ai-massimi-da-31-anni-il-decennio-che-ha-cambiato-l-economia-mondiale-7f75dee2-7dce-4d88-a0c1-40f377519xlk.shtml"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il nuovo tasso di riferimento della Bank of Japan dopo l'aumento del 18 dicembre 2026?",
+          "options": [
+            "2,75%",
+            "2,0%",
+            "1,5%",
+            "1,25%"
+          ],
+          "answer": 2,
+          "explanation": "Il tasso è stato portato da 1,25% a 1,5%."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-20-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Timothée Chalamet apre l'ultima SNL del 2026 con cameo di Michael B. Jordan e Jason Momoa",
+      "summary": "Timothée Chalamet ha aperto l'ultima puntata di Saturday Night Live del 2026 promuovendo il film Dune: Part Three. Nel suo monologo ha scherzato sulla sua mancata vittoria all'Oscar per Marty Supreme, interrotto da una videochiamata di Michael B. Jordan, vincitore della statuetta. Sono intervenuti anche Tina Fey e Jason Momoa, presenti in sala, mentre Chalamet ha citato la vittoria dei New York Knicks.",
+      "context": "L'evento segna il ritorno di Chalamet come ospite di SNL, un momento chiave per la promozione del terzo capitolo della saga di Dune. La presenza di colleghi di alto profilo evidenzia l'importanza della serata nell'industria cinematografica e televisiva americana di fine anno.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/SNL-Timothee-Chalamet.jpg?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha interrotto il monologo di Timothée Chalamet durante la puntata di SNL?",
+          "options": [
+            "Tom Hanks",
+            "Leonardo DiCaprio",
+            "Michael B. Jordan",
+            "Brad Pitt"
+          ],
+          "answer": 2,
+          "explanation": "Michael B. Jordan ha fatto una videochiamata a Chalamet per scherzare sulla sua perdita all'Oscar."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-20-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "NBA: multa da 15 milioni e sanzioni per i Milwaukee Bucks",
+      "summary": "I Milwaukee Bucks sono stati multati di 15 milioni di dollari e privati di due scelte al draft per aver violato le regole sul tetto salariale. La sanzione riguarda il contratto di Gary Trent Jr, firmato in modo da aggirare i limiti. Il direttore generale Jon Horst sarà sospeso fino ad agosto 2027. Il contratto di Trent sarà annullato a fine stagione, rendendolo un agente libero non ricollegabile ai Bucks.",
+      "context": "L'NBA sta inasprendo i controlli per garantire l'integrità del sistema salariale. Questa è la seconda sanzione severa in pochi mesi, dopo il caso dei Los Angeles Clippers. La mossa segnala una tolleranza zero verso le pratiche che distorcono la parità competitiva tra le squadre.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7973a0ef58d6a1c71e5529830f5215039c61b9bb/487_0_4846_3879/master/4846.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c26f5eb214079a16a3a74b78af5d28bb",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale conseguenza contrattuale per Gary Trent Jr derivante dalla sanzione?",
+          "options": [
+            "Sarà scambiato obbligatoriamente con un'altra squadra",
+            "Perderà tutti gli stipendi già incassati",
+            "Dovrà pagare una multa personale all'NBA",
+            "Il contratto sarà annullato a fine stagione e non potrà rifirmare con i Bucks"
+          ],
+          "answer": 3,
+          "explanation": "Il materiale specifica che il contratto di Trent sarà reso nullo a conclusione della stagione, rendendolo un agente libero ma inabile a rifirmare con i Milwaukee Bucks."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-20-7"
+    },
+    {
+      "category": "storia",
+      "tag": "20 dicembre 1845",
+      "title": "La scoperta di Astrea riapre la caccia agli asteroidi",
+      "summary": "Nel dicembre 1845, l'astronomo prussiano Karl Ludwig Hencke individuò un nuovo corpo celeste tra le orbite di Marte e Giove, poi battezzato Astrea. Hencke, un ex impiegato postale appassionato di astronomia, scoprì l'oggetto dal suo osservatorio privato a Driesen mentre confrontava le osservazioni del cielo con le mappe dell'osservatorio di Berlino. L'osservatorio confermò il ritrovamento pochi giorni dopo, annunciando la scoperta del quinto asteroide della fascia principale.",
+      "context": "La scoperta pose fine a quasi quarant'anni di silenzio dopo Vesta, riaccendendo la ricerca sistematica di asteroidi. Il conseguente aumento di nuovi corpi celesti spinse la comunità astronomica ad abbandonare i simboli grafici e a introdurre la catalogazione con numeri progressivi ancora usata oggi.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/5_Astraea"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/5Astraea_%28Lightcurve_Inversion%29.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:5Astraea_(Lightcurve_Inversion).png"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo la scoperta di Astrea fu un punto di svolta per l'astronomia?",
+          "options": [
+            "Portò alla cancellazione delle mappe celesti redatte dall'osservatorio di Berlino",
+            "Dimostrò che gli asteroidi orbitavano attorno a Giove invece che attorno al Sole",
+            "Permise di osservare per la prima volta un asteroide a occhio nudo senza l'aiuto di strumenti",
+            "Riaprì la ricerca sistematica di asteroidi dopo quasi quarant'anni di convinzione che non ce ne fossero altri"
+          ],
+          "answer": 3,
+          "explanation": "Dopo la scoperta di Vesta nel 1807 le ricerche si erano fermate; il ritrovamento di Astrea dimostrò l'esistenza di altri asteroidi e diede il via a una stagione di nuove scoperte."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-20-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Giovanni Dolfin (doge)",
+      "title": "La fuga notturna del doge eletto sotto assedio",
+      "summary": "Nel 1356 Giovanni Dolfin fu eletto cinquantasettesimo doge di Venezia in una circostanza insolita: si trovava bloccato a Treviso, assediata dall'esercito ungherese. Davanti al rifiuto nemico di concedere un salvacondotto, il nuovo doge non rinunciò alla carica. Nel cuore della notte forzò il blocco con una scorta di centinaia di soldati. Attraversando le linee nemiche fino alla laguna, Dolfin riuscì a raggiungere Venezia per insediarsi ufficialmente, acclamato dal Senato e dalla popolazione.",
+      "context": "In quegli anni la Repubblica di Venezia affrontava una grave crisi, minacciata dall'avanzata ungherese in terraferma e dalla rivalità con Genova. Il mandato di Dolfin fu segnato da pesanti sconfitte e dalla perdita definitiva del controllo sulla Dalmazia nel 1358.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Dolfin_(doge)"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Dolfin_Doge.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Dolfin_Doge.png"
+      },
+      "quiz": [
+        {
+          "question": "In quale situazione si trovava Giovanni Dolfin al momento della sua elezione a doge nel 1356?",
+          "options": [
+            "Era assediato dall'esercito ungherese nella città di Treviso",
+            "Stava negoziando una tregua direttamente a Roma con il papa",
+            "Si trovava prigioniero a Costantinopoli dopo una battaglia navale",
+            "Era in esilio volontario a Genova a causa di una congiura politica"
+          ],
+          "answer": 0,
+          "explanation": "Dolfin venne eletto mentre difendeva Treviso, stretta d'assedio dagli ungheresi, e dovette fuggire di nascosto per raggiungere Venezia."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-20-9"
+    }
+  ]
+}
