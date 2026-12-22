@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:37:17.416Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Il Congresso USA approva restrizioni all'esportazione di chip AI",
+      "summary": "Il Congresso degli Stati Uniti ha approvato all'unanimità una legge che impone controlli stringenti sull'esportazione di chip per l'intelligenza artificiale e richiede alle aziende di tracciare i semiconduttori per prevenire il contrabbando verso la Cina. La mossa segue lo scandalo che ha coinvolto Jensen Huang, amministratore delegato di Nvidia, accusato di aver avuto una relazione con una presunta spia cinese. Il testo, sostenuto da entrambi i partiti, include il 'Match Act', che chiede agli alleati di allineare le proprie restrizioni commerciali. La legge è ora in attesa della firma del presidente Donald Trump.",
+      "context": "La normativa inasprisce la competizione tecnologica con la Cina e rischia di aumentare le tensioni commerciali con l'Unione Europea, che critica le clausole extraterritoriali. L'approvazione unanime rende difficile per il presidente opporsi, segnando un cambio di rotta nella politica industriale americana.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/chip-stretta-totale-del-congresso-usa-lue-esprime-rammarico-per-le-norme-extraterritoriali-2ec36637-9406-41e9-9be0-23906b1ebcf8.html"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quale evento specifico ha accelerato l'approvazione di queste nuove restrizioni?",
+          "options": [
+            "Le nuove tariffe doganali imposte dalla Cina",
+            "Il fallimento di un'azienda concorrente di Nvidia",
+            "Lo scandalo personale di Jensen Huang legato a una presunta spia cinese",
+            "La scoperta di chip rubati in una fabbrica europea"
+          ],
+          "answer": 2,
+          "explanation": "Il testo indica che la legge è stata approvata a seguito delle preoccupazioni nate dopo la rivelazione della relazione di Jensen Huang con una donna sospettata di essere una spia cinese."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-22-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Corte costituzionale esamina la nuova legge elettorale",
+      "summary": "Il giudice del Tribunale di Torino, Guglielmo Rende, ha inviato alla Corte costituzionale gli atti di un ricorso presentato da diciotto cittadini piemontesi, tra cui don Luigi Ciotti. La Corte dovrà valutare quattro questioni di legittimità: il premio di maggioranza, l'assenza di misure di parità di genere per i capilista, le regole per la raccolta firme e l'obbligo di indicare il candidato premier.",
+      "context": "La decisione della Corte costituzionale potrà modificare la legge elettorale prima delle prossime elezioni, influenzando la composizione del Parlamento e la possibilità di voto diretto al premier. Si attende l'udienza a febbraio.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTU5Wm96YVFzZEsyS3Zrb1FEc3hFYlRETW5abl9FSGVkaWtydzI4TkdZYWg3akt6NTdwdlkwcnNtanUwQ1ZxZlZTMXYwVmFOby1PTDJNS0g3TU1wM0FKMFRTbWN3bmZPVVBtZlEybkxNYzJVbG9kRXUxa0JFRmNfWEVlUUdWRXJrNWdvWXIyNVhQaExTNk9kNzhSYjNZQzdldloycTlNQQ?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/9/12/c4592fcd2ac6f9d8543f8055c3aa8d73.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale delle seguenti questioni è stata sottoposta alla Corte costituzionale nel ricorso sulla legge elettorale?",
+          "options": [
+            "Entità del premio di maggioranza",
+            "Numero di seggi per i partiti minori",
+            "Procedura di voto elettronico",
+            "Durata del mandato del presidente del Consiglio"
+          ],
+          "answer": 0,
+          "explanation": "Il ricorso ha chiesto la verifica costituzionale dell'entità del premio di maggioranza, tra le altre tre questioni."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-22-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Just the Links di EFF rimuove i riassunti AI dai risultati di ricerca",
+      "summary": "Il 14 dicembre l’Electronic Frontier Foundation ha pubblicato un’estensione per browser chiamata Just the Links. L’estensione, gratuita e open source, filtra i riassunti generati dall’intelligenza artificiale che appaiono in cima ai risultati di ricerca su Google e Bing, mostrando solo i link alle pagine web. Funziona aggiungendo parametri specifici all’URL di ricerca e supporta Firefox, Chrome, Safari e Vivaldi.",
+      "context": "Rimuovere i riassunti AI risponde alle preoccupazioni per la manipolazione dei risultati di ricerca e per la perdita di trasparenza. L’estensione è già adottata da scuole e biblioteche, segnalando un interesse crescente per il controllo dell’informazione online.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la funzione principale dell’estensione Just the Links rilasciata dall’EFF?",
+          "options": [
+            "Aggiunge pubblicità ai risultati di ricerca",
+            "Sostituisce Google con Bing",
+            "Rimuove i riassunti generati dall’IA mostrando solo i link",
+            "Blocca tutti i risultati di ricerca"
+          ],
+          "answer": 2,
+          "explanation": "L’estensione filtra i riassunti AI e mostra solo i collegamenti alle pagine web."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-22-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "J. Cole chiude il tour mondiale con 140 milioni di incasso",
+      "summary": "J. Cole ha concluso il suo tour mondiale 'The Fall-Off' con un incasso record di 140 milioni di dollari, vendendo oltre un milione di biglietti in 72 date. Il rapper ha battuto i record precedenti per i tour hip-hop del 2026. La data finale si è tenuta a Johannesburg, in Sudafrica, il 12 dicembre, con 76.000 spettatori allo stadio FNB.",
+      "context": "Questo risultato consolida la posizione di J. Cole come uno degli artisti live più influenti al mondo. La forte domanda dimostra che, nonostante i precedenti annunci di ritiro, la sua carriera commerciale è in piena ascesa e non mostra segni di rallentamento.",
+      "sources": [
+        {
+          "name": "HipHopWired",
+          "url": "https://hiphopwired.com/3071230/j-coles-tour-grosses-140-million/"
+        }
+      ],
+      "image": {
+        "url": "https://hiphopwired.com/wp-content/uploads/sites/43/2020/04/15802489320394.jpg?quality=80&strip=all&w=1680&crop=0,0,100,960px",
+        "credit": "HipHopWired",
+        "link": "https://hiphopwired.com/3071230/j-coles-tour-grosses-140-million/"
+      },
+      "quiz": [
+        {
+          "question": "Quale traguardo ha raggiunto J. Cole con la data finale del tour a Johannesburg?",
+          "options": [
+            "Il più grande concerto da headliner internazionale nella storia del paese",
+            "Il primo concerto in uno stadio in Sudafrica",
+            "Il concerto più lungo della sua carriera",
+            "Il record mondiale per biglietti venduti in un solo giorno"
+          ],
+          "answer": 0,
+          "explanation": "La fonte specifica che la data al FNB Stadium ha attirato 76.000 fan, rendendolo il più grande concerto da headliner internazionale nella storia del Sudafrica."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-22-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Studio di Cambridge conferma l'onda diretta dai buchi neri",
+      "summary": "Un team dell'Università di Cambridge ha confermato la presenza dell'onda diretta nei dati delle fusioni di buchi neri osservate da Ligo. A differenza del segnale di risonanza, questa onda debole si propaga direttamente dalla materia che precipita nel buco nero. La sua frequenza, influenzata dal trascinamento dello spaziotempo vicino all'orizzonte degli eventi, permette di dedurre le proprietà geometriche di questo confine invisibile, offrendo un nuovo strumento per testare la relatività generale.",
+      "context": "La conferma valida un modello teorico che collega le onde gravitazionali alla struttura dell'orizzonte degli eventi. Questo risultato rafforza la capacità di misurare direttamente le proprietà dei buchi neri, andando oltre le semplici stime di massa e rotazione derivanti dal segnale principale di fusione.",
+      "sources": [
+        {
+          "name": "INAF Media",
+          "url": "https://www.media.inaf.it/2026/12/21/buchi-neri-ringdown-orizzonte/"
+        }
+      ],
+      "image": {
+        "url": "https://www.media.inaf.it/wp-content/uploads/2026/12/coppia-di-buchi-neri-scaled.jpg",
+        "credit": "INAF Media",
+        "link": "https://www.media.inaf.it/2026/12/21/buchi-neri-ringdown-orizzonte/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa permette di studiare l'onda diretta, a differenza del segnale di risonanza?",
+          "options": [
+            "La distanza esatta della fonte",
+            "La geometria dell'orizzonte degli eventi",
+            "La composizione chimica della materia",
+            "La massa totale del sistema iniziale"
+          ],
+          "answer": 1,
+          "explanation": "L'onda diretta è influenzata dal trascinamento dello spaziotempo vicino all'orizzonte, portando informazioni sulla sua geometria, mentre il segnale di risonanza dipende dalla sfera dei fotoni."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-22-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Governo ottiene la fiducia sulla manovra 2027",
+      "summary": "Il governo ha ottenuto la fiducia della Camera dei Deputati sulla manovra finanziaria per il 2027 con 216 voti favorevoli, 134 contrari e 4 astenuti. Il voto definitivo sarà trasmesso in diretta questa sera; successivamente il testo passerà al Senato, dove si prevede l’approvazione entro il 29 dicembre. La maggioranza difende la legge di bilancio, mentre le opposizioni esprimono critiche.",
+      "context": "La fiducia alla manovra è fondamentale per avviare la spesa pubblica del 2027 e per mantenere la stabilità fiscale. Il passaggio al Senato sarà decisivo per la sua entrata in vigore.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_3e63335c-3d79-48d3-913b-20148185861d.html"
+        },
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/giorgetti-manovre-di-oggi-come-larte-contemporanea-belle-per-i-critici_5725719b-8e80-41df-b7b4-aa5a6cc4a95c.html"
+        },
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/21/news/manovra_votata_fiducia_camera_senato_riapertura_condono-425816501/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/7/14/95d3622c631fce529d41bd1db74c0871.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_3e63335c-3d79-48d3-913b-20148185861d.html"
+      },
+      "quiz": [
+        {
+          "question": "Quanti voti favorevoli ha ricevuto la manovra nella Camera dei Deputati?",
+          "options": [
+            "216",
+            "134",
+            "150",
+            "200"
+          ],
+          "answer": 0,
+          "explanation": "La notizia indica che la manovra ha ottenuto 216 sì."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-22-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Liam Neeson: niente quarto film della saga Taken",
+      "summary": "L'attore Liam Neeson ha escluso la possibilità di un quarto capitolo della saga cinematografica Taken. In un'intervista, ha dichiarato che la trama centrale è esaurita e che non ci sono state conversazioni per un revival. Ha aggiunto che un nuovo film avrebbe senso solo se coinvolgesse il rapimento di un suo nipote, un riferimento ironico al fatto che l'attrice Maggie Grace, sua figlia nel film, ha ora due figli. La saga si è conclusa con Taken 3, uscito dodici anni fa.",
+      "context": "La saga di Taken, iniziata nel 2008, è diventata un fenomeno di botteghino grazie alle performance d'azione di Neeson. Questa dichiarazione chiude le speculazioni su un sequel, allineandosi con la volontà dell'attore di ridurre il suo impegno nei film d'azione a causa dell'età.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/MCDTAKE_FE010.jpg?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/"
+      },
+      "quiz": [
+        {
+          "question": "Secondo Liam Neeson, perché non ci sarà un quarto film di Taken?",
+          "options": [
+            "Perché i diritti del franchise sono scaduti",
+            "Perché il regista non vuole più lavorare con lui",
+            "Perché la trama centrale è stata esaurita",
+            "Perché Maggie Grace non è più disponibile"
+          ],
+          "answer": 2,
+          "explanation": "Neeson ha dichiarato esplicitamente di aver esaurito la storyline della saga."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-22-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Premier: Aston Villa vince 2-0 a Stamford Bridge in 10 uomini, Var protagonista",
+      "summary": "L'Aston Villa ha battuto il Chelsea 2-0 a Stamford Bridge nella 16ª giornata di Premier League, giocando in dieci per quasi tutta la ripresa. Il brasiliano Alysson, 20 anni, ha segnato una doppietta nel primo tempo. Al 55' João Gomes è stato espulso per doppia ammonizione. Poco dopo Alysson ha rischiato il rosso diretto, ma il Var ha declassato la sanzione ad ammonizione. Il Var ha anche annullato due gol al Chelsea (Welbeck e João Pedro) per fuorigioco millimetrici. La squadra di Emery, imbattuta da 12 partite, sale al settimo posto.",
+      "context": "Il successo vale il sorpasso sui Blues, ora decimi, e avvicina il Villa alla zona europea. Emery definisce la vittoria \"il mio Natale\". Il Boxing Day del 26 dicembre riprenderà subito il campionato. Da monitorare la tenuta difensiva in inferiorità numerica.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/premier-laston-villa-in-10-batte-2-0-il-chelsea-var-protagonista_a2bada2d-2bfc-4155-84d2-107c822bd0a1.html"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/b10e0bb5a77644588713efefccc0f41b.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/premier-laston-villa-in-10-batte-2-0-il-chelsea-var-protagonista_a2bada2d-2bfc-4155-84d2-107c822bd0a1.html"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha deciso il Var riguardo ad Alysson nel secondo tempo?",
+          "options": [
+            "Ha confermato il cartellino rosso diretto",
+            "Ha annullato un gol di Alysson per fuorigioco",
+            "Ha espulso Alysson per doppia ammonizione",
+            "Ha declassato il rosso diretto a semplice ammonizione"
+          ],
+          "answer": 3,
+          "explanation": "Il Var ha rivisto l'intervento di Alysson e ha trasformato il rosso diretto in ammonizione, permettendo al Villa di restare in dieci uomini."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-22-7"
+    },
+    {
+      "category": "storia",
+      "tag": "22 dicembre 1971",
+      "title": "Nasce Medici senza frontiere a Parigi",
+      "summary": "Il 22 dicembre 1971 a Parigi un gruppo di medici e giornalisti francesi fonda Medici senza frontiere. L'iniziativa nasce dallo shock per la carestia del Biafra e il silenzio internazionale: i fondatori, tra cui Bernard Kouchner, vogliono un'organizzazione libera di curare e testimoniare oltre i confini, senza vincoli politici, religiosi o militari.",
+      "context": "Ha introdotto il principio del \"témoignage\": denunciare pubblicamente le atrocità viste sul campo. Oggi opera in 75 paesi con 65mila operatori, finanziata quasi solo da donatori privati. Premio Nobel per la pace 1999.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Medici_senza_frontiere"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/M%C3%A9decins_Sans_Fronti%C3%A8res_MSF_Geneva_office_2024.jpg/1280px-M%C3%A9decins_Sans_Fronti%C3%A8res_MSF_Geneva_office_2024.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:M%C3%A9decins_Sans_Fronti%C3%A8res_MSF_Geneva_office_2024.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale principio innovativo ha introdotto Medici senza frontiere alla sua fondazione nel 1971?",
+          "options": [
+            "L'intervento solo su mandato ONU",
+            "Il finanziamento esclusivamente governativo",
+            "La testimonianza pubblica delle atrocità (témoignage) accanto alle cure",
+            "La neutralità armata nei conflitti"
+          ],
+          "answer": 2,
+          "explanation": "I fondatori, reduci dal Biafra, rifiutarono il silenzio imposto dalla Croce Rossa per denunciare i crimini visti sul campo."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-22-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Magnus del Wessex",
+      "title": "Il principe perduto che forse divenne conte in Polonia",
+      "summary": "Dopo la sconfitta del padre Aroldo II a Hastings nel 1066, Magnus del Wessex svanisce dalle cronache intorno al 1069. Due teorie opposte ne ipotizzano il destino: si sarebbe fatto eremita a Lewes, in Inghilterra, oppure avrebbe seguito la sorella Gytha a Kiev, diventando conte di Breslavia in Polonia, come suggerisce la Cronaca di Gallus Anonymus.",
+      "context": "Figlio dell'ultimo re anglosassone, Magnus rappresenta il tentativo fallito della dinastia Godwin di resistere ai Normanni. Il suo eventuale approdo in Polonia legherebbe la sorte degli eredi di Aroldo all'ascesa della Rus' di Kiev e alla nobiltà slava.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Magnus_del_Wessex"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quali sono le due principali teorie sul destino di Magnus del Wessex dopo la sua scomparsa dalle cronache nel 1069?",
+          "options": [
+            "Si unì alla Guardia Variaga a Costantinopoli o divenne re di Dublino.",
+            "Fu imprigionato da Guglielmo il Conquistatore o fuggì in Islanda.",
+            "Morì in battaglia a Hastings o annegò nel mare d'Irlanda.",
+            "Divenne monaco a Lewes o conte di Breslavia in Polonia."
+          ],
+          "answer": 3,
+          "explanation": "Le fonti storiche ipotizzano che si sia fatto eremita in Inghilterra o che abbia raggiunto la sorella a Kiev, diventando conte in Polonia."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-22-9"
+    }
+  ]
+}
