@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:34:03.526Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Ucraina intensifica operazioni in Africa",
+      "summary": "L'Ucraina ha intensificato le operazioni militari in Africa, colpendo la corvetta russa Merkury e la nave da carico MV Angara nel porto di Bengasi, in Libia. L'attacco, avvenuto il 22 novembre, è stato condotto con droni navali lanciati da una nave madre nel Mediterraneo. Kiev ha definito l'azione un'operazione esemplare, dimostrando la capacità di colpire obiettivi russi a migliaia di chilometri dai propri confini. La Russia ha contestato la versione ucraina, attribuendo l'attacco a droni partiti dall'Albania.",
+      "context": "L'incidente segna l'espansione del conflitto russo-ucraino in Africa, dove Mosca ha guadagnato influenza strategica. L'Ucraina cerca di contrastare l'avanzata russa nel continente, trasformando l'Africa in un prolungamento del fronte bellico. La situazione evidenzia la crescente competizione per il controllo delle rotte marittime e delle risorse nel Mediterraneo orientale.",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/notizie/frederic-bobin/2026/12/23/ucraina-russia-africa"
+        }
+      ],
+      "image": {
+        "url": "https://media.internazionale.it/images/2026/12/22/366986-hd.jpg",
+        "credit": "Internazionale",
+        "link": "https://www.internazionale.it/notizie/frederic-bobin/2026/12/23/ucraina-russia-africa"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato l'obiettivo principale dell'attacco ucraino a Bengasi?",
+          "options": [
+            "Colpire la corvetta russa Merkury e la nave da carico MV Angara",
+            "Attaccare la flotta francese nel Mediterraneo",
+            "Distruggere le basi aeree libiche",
+            "Sequestrare petrolio libico"
+          ],
+          "answer": 0,
+          "explanation": "L'attacco ha colpito specificamente la corvetta russa Merkury e la nave da carico MV Angara, che trasportava armi russe."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-23-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Approvato il decreto Milleproroghe: multe, carta d'identità e scudo medici fino al 2027",
+      "summary": "Il Consiglio dei Ministri ha approvato il decreto Milleproroghe, che proroga fino alla fine del 2027 diverse misure temporanee. Tra le principali modifiche, viene mantenuto il congelamento delle sanzioni amministrative, garantita la possibilità di richiedere la carta d'identità cartacea e prolungata la tutela penale per i medici che agiscono nell'interesse del paziente. L'approvazione consente di evitare l'abrogazione automatica di queste norme a scadenza.",
+      "context": "Il decreto è uno strumento tecnico per gestire le scadenze legislative. La proroga dello scudo penale e delle norme su multe e documenti d'identità evita incertezze giuridiche e amministrative per i cittadini e i professionisti sanitari, mantenendo lo status quo fino al prossimo anno.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE9sVjlDbk5qUzYxVkcxczg3SVJ3YXdjVGpSQ2tZRFZTZUhjQ2dtbXdwWElYc0l3MG1pVEd0cUx5ejdLVU41bGN5c2tabGN1SXVXbkxJZzF5QWpySVk3cGd3M2VKa2dLb3N3SVR3MXg3QV8zWHQxVE00ZFJkbW85djh5N29wazN3ZmFJMV9wb3l1bFFYdG1uQUhvX3kxdGdLZHBuUEN3emlXc0VBandyZEVhYjZKSURXazR1ZWlXaEEtUUZTYVR3?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/a7a2377b1e89ad7647add3a142a80092.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html"
+      },
+      "quiz": [
+        {
+          "question": "Fino a quando restano valide le misure prorogate dal decreto Milleproroghe?",
+          "options": [
+            "Fino alla fine del 2026",
+            "Solo per 6 mesi",
+            "Fino alla fine del 2027",
+            "Fino al 2028"
+          ],
+          "answer": 2,
+          "explanation": "Il decreto proroga le misure, tra cui lo scudo penale per i medici e il congelamento delle multe, fino alla fine del 2027."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-23-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "NASA pianifica passeggiate spaziali di emergenza sulla ISS per un problema al sistema di raffreddamento",
+      "summary": "Gli astronauti sulla Stazione Spaziale Internazionale condurranno due o tre passeggiate spaziali di emergenza nella prossima settimana per riparare il circuito di raffreddamento B, guasto lunedì. La stazione rimane operativa grazie al circuito A funzionante, ma senza il raffreddamento adeguato le apparecchiature elettriche potrebbero surriscaldarsi, causando interruzioni di corrente a catena. La NASA ha sottolineato che l'equipaggio è al sicuro, ma storicamente ha agito con urgenza su questi problemi.",
+      "context": "Il sistema di raffreddamento è critico per la sopravvivenza della stazione: se entrambi i circuiti fallissero, la ISS non potrebbe più sostenere l'equipaggio. Questa è la terza volta che si verifica un guasto simile ai moduli pompa, richiedendo interventi rapidi per evitare danni permanenti alle infrastrutture.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+      },
+      "quiz": [
+        {
+          "question": "Perché la NASA considera urgente riparare il circuito di raffreddamento B nonostante la stazione sia ancora operativa?",
+          "options": [
+            "Perché il surriscaldamento delle apparecchiature elettriche potrebbe causare guasti a catena",
+            "Perché la stazione deve essere abbandonata entro una settimana",
+            "Perché l'equipaggio non ha più ossigeno disponibile",
+            "Perché il circuito A sta per guastarsi a sua volta"
+          ],
+          "answer": 0,
+          "explanation": "Senza il raffreddamento adeguato, le apparecchiature di distribuzione elettrica possono surriscaldarsi, portando a interruzioni di corrente a catena che comprometterebbero la viabilità della stazione."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-23-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Shyne ottiene la grazia governativa dopo 25 anni",
+      "summary": "Il 22 dicembre 2026 il governatore di New York Kathy Hochul ha concesso a Shyne, nome d'arte di Moses Barrow, una grazia completa per le condanne legate alla sparatoria avvenuta nel 1999 al Club New York. L'artista, poi politico in Belize, era stato condannato a dieci anni di carcere per aggressione e possesso di arma. La decisione riconosce i suoi 26 anni di riforma e il lavoro con i giovani svantaggiati.",
+      "context": "La grazia dimostra la volontà di New York di riconoscere la riabilitazione dei condannati e può influenzare la reputazione politica di Shyne in Belize, dove è attivo nella comunità giovanile.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/shyne-pardoned-1999-nightclub-shooting/"
+        },
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/shyne-pardoned-new-york-governor-nightclub-shooting-1236412257/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-shyne-pardoned-club-shooting.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/shyne-pardoned-1999-nightclub-shooting/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stata la decisione del governatore Kathy Hochul nei confronti di Shyne il 22 dicembre 2026?",
+          "options": [
+            "Concedergli una grazia completa",
+            "Ridurre la sua condanna",
+            "Avviare una nuova indagine",
+            "Rilasciarlo in libertà vigilata"
+          ],
+          "answer": 0,
+          "explanation": "Il governatore ha concesso a Shyne una grazia completa, cancellando le condanne."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-23-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Prima luce di Micado al Max Planck Institute",
+      "summary": "Il 14 dicembre 2026 lo strumento di prima luce Micado, una fotocamera ad alta risoluzione per l'Extremely Large Telescope, ha ricevuto i primi fotoni nei laboratori del Max Planck Institute for Extraterrestrial Physics a Garching, in Germania. L'assemblaggio, completato negli ultimi sei mesi, ha inserito le ottiche e i nove detector nel criostato di sei metri, dimostrando la prontezza operativa del sistema.",
+      "context": "La prima luce di Micado conferma la fase finale di integrazione di uno dei principali strumenti dell'Extremely Large Telescope, preludio all'inizio delle osservazioni scientifiche. È un passo cruciale per la comunità astronomica globale.",
+      "sources": [
+        {
+          "name": "INAF Media",
+          "url": "https://www.media.inaf.it/2026/12/22/prima-luce-micado/"
+        }
+      ],
+      "image": {
+        "url": "https://www.media.inaf.it/wp-content/uploads/2026/12/20261217_103150-scaled.jpg",
+        "credit": "INAF Media",
+        "link": "https://www.media.inaf.it/2026/12/22/prima-luce-micado/"
+      },
+      "quiz": [
+        {
+          "question": "Dove è stata effettuata la prima luce di Micado?",
+          "options": [
+            "European Southern Observatory a Paranal",
+            "Max Planck Institute for Extraterrestrial Physics",
+            "CERN",
+            "NASA Jet Propulsion Laboratory"
+          ],
+          "answer": 1,
+          "explanation": "Il test di prima luce è avvenuto presso il Max Planck Institute for Extraterrestrial Physics a Garching, in Germania."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-23-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Camera approva la manovra 2027 con 210 sì, passa al Senato",
+      "summary": "La Camera dei Deputati ha approvato la legge di bilancio per il 2027 con 210 voti favorevoli e 139 contrari. Il testo, che include misure per famiglie, lavoratori e imprese come il condono fiscale e la pensione anticipata a 64 anni, viene ora trasmesso al Senato per l'esame finale.",
+      "context": "L'approvazione alla Camera è un passaggio cruciale per stabilizzare le finanze pubbliche italiane. Il testo ora affronta la fase decisiva al Senato, dove eventuali modifiche potrebbero richiedere un nuovo passaggio alla Camera, influenzando i tempi di entrata in vigore delle misure previste.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html"
+        },
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/22/news/manovra_misure_famiglie_lavoratori_pensionati-425819757/?rss"
+        },
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/22/news/milleproroghe_cosa_prevede_ebook_multe_stipendi_magistrati-425819864/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/7/14/2967cae1c1b9091676b490b9a7647406.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il prossimo passaggio parlamentare per la manovra 2027 dopo l'approvazione alla Camera?",
+          "options": [
+            "La pubblicazione immediata in Gazzetta Ufficiale",
+            "Un nuovo dibattito alla Camera",
+            "L'esame e il voto al Senato",
+            "L'approvazione definitiva da parte del Presidente della Repubblica"
+          ],
+          "answer": 2,
+          "explanation": "Il materiale specifica che dopo il voto alla Camera, il testo passa all'esame del Senato."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-23-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Morto Clint Eastwood a 96 anni",
+      "summary": "Clint Eastwood è morto martedì 22 dicembre 2026 all'età di 96 anni nella sua abitazione a Carmel, in California. La famiglia ha confermato la notizia, specificando che il decesso è avvenuto per cause naturali. Eastwood, nato a San Francisco nel 1930, ha avuto una carriera di oltre settant'anni come attore e regista, diventando un'icona mondiale grazie a film come Per un pugno di dollari e Ispettore Callaghan.",
+      "context": "La scomparsa di Eastwood segna la fine di un'era per il cinema americano, in quanto ha ridefinito generi come il western e il poliziesco. La sua capacità di eccellere sia come attore che come regista lo rende una figura unica nella storia di Hollywood, influenzando generazioni di filmmaker.",
+      "sources": [
+        {
+          "name": "BadTaste",
+          "url": "https://www.badtaste.it/articoli/clint-eastwood-e-morto-a-96-anni-da-sergio-leone-agli-oscar-addio-a-una-leggenda-del-cinema"
+        },
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/warner-bros.-celebra-eastwood-i-nostri-studi-non-saranno-piu-gli_4995b6e6-37f1-4c9f-bf71-a5870fcf8782.html"
+        }
+      ],
+      "image": {
+        "url": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDM4MzFcL0NsaW50LUVhc3R3b29kLmpwZyJ9?signature=f65de483fc8f5a3a7411f3bdb440cd71c205d1e30afdc8b7145fb030b430dca6",
+        "credit": "BadTaste",
+        "link": "https://www.badtaste.it/articoli/clint-eastwood-e-morto-a-96-anni-da-sergio-leone-agli-oscar-addio-a-una-leggenda-del-cinema"
+      },
+      "quiz": [
+        {
+          "question": "Dove è morto Clint Eastwood?",
+          "options": [
+            "A Roma",
+            "A Los Angeles",
+            "A San Francisco",
+            "A Carmel, in California"
+          ],
+          "answer": 3,
+          "explanation": "Il materiale riporta che Eastwood è morto nella sua proprietà a Carmel, in California."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-23-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "L'NBA si espande: Las Vegas avrà una nuova franchigia dal 2029",
+      "summary": "Il consiglio direttivo della lega professionistica di pallacanestro nordamericana ha votato all'unanimità per assegnare una nuova franchigia a Las Vegas, che debutterà nella stagione 2029-2030. La squadra è stata acquistata da un gruppo guidato da Nancy e Bill Laurie per un valore complessivo di tredici miliardi di dollari, che include la costruzione di un nuovo palazzetto dedicato. Si tratta della prima grande espansione della lega dal duemilaquattro.",
+      "context": "L'arrivo di una squadra stabile in città conferma la rapida trasformazione di Las Vegas in un importante polo per lo sport professionistico statunitense, affiancandosi alle squadre già presenti di football americano, hockey e pallacanestro femminile.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/nba-e-ufficiale-las-vegas-avra-una-nuova-franchigia-dal-2029_66b1812a-e898-49d8-bf14-28c342f9b3cb.html"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/92874edbbfb3a7da9b5220d921d3b48a8a5f7a0a/558_0_4096_3277/master/4096.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d1b5ccccaf76515f5253f73016d40e58",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+      },
+      "quiz": [
+        {
+          "question": "In quale stagione inizierà a giocare la nuova franchigia di Las Vegas?",
+          "options": [
+            "Nella stagione 2026-2027",
+            "Nella stagione 2031-2032",
+            "Nella stagione 2024-2025",
+            "Nella stagione 2029-2030"
+          ],
+          "answer": 3,
+          "explanation": "La nuova squadra di Las Vegas debutterà ufficialmente a partire dalla stagione 2029-2030."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-23-7"
+    },
+    {
+      "category": "storia",
+      "tag": "23 dicembre 1947",
+      "title": "Il primo prototipo del transistor",
+      "summary": "Nei giorni scorsi del dicembre 1947, i ricercatori Walter Brattain e John Bardeen hanno realizzato il primo prototipo funzionante del transistor presso i Bell Laboratories, sotto la guida del gruppo di William Shockley. Questo dispositivo a semiconduttore, capace di amplificare o interrompere segnali elettrici, ha aperto la strada all'elettronica moderna grazie alla sua capacità di sostituire le valvole termoioniche.",
+      "context": "Il transistor ha permesso la miniaturizzazione dei dispositivi elettronici e la nascita della microelettronica, gettando le basi per l'era digitale. Ha reso possibili computer, smartphone e apparecchi portatili. Oggi continua a essere fondamentale, spingendo la ricerca verso dimensioni sempre più nanometriche.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Transistor"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Transistors.agr.jpg/1280px-Transistors.agr.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Transistors.agr.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha realizzato il primo prototipo funzionante del transistor?",
+          "options": [
+            "Walter Brattain e John Bardeen",
+            "Julius Edgar Lilienfeld e Oskar Heil",
+            "Russell Ohl e William Shockley",
+            "Philips e Tektronix"
+          ],
+          "answer": 0,
+          "explanation": "Il primo prototipo funzionante fu realizzato nel dicembre 1947 dai ricercatori Walter Brattain e John Bardeen dei Bell Laboratories."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-23-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Basilisco (imperatore)",
+      "title": "La colossale flotta romana distrutta con i trucchi",
+      "summary": "Nel 468 l'impero romano d'Oriente organizzò una delle più grandi spedizioni navali della storia antica, con oltre mille navi e centomila soldati, per sconfiggere i Vandali in Africa. Guidata dal generale Basilisco, la flotta subì una disfatta totale dopo essere caduta in un tranello notturno con navi incendiarie, perdendo quasi tutti i vascelli e fallendo l'obiettivo.",
+      "context": "Questa enorme operazione militare dimostra le risorse ancora disponibili per l'impero d'Oriente nel V secolo, ma anche la fragilità strategica di fronte a nemici come i Vandali. Il fallimento aggravò la crisi finanziaria ed economica della parte orientale.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Basilisco_(imperatore)"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Solidus_Basiliscus-RIC_1003.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Solidus_Basiliscus-RIC_1003.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Come fu sconfitta la grande flotta romana guidata da Basilisco nel 468?",
+          "options": [
+            "Con un attacco notturno a sorpresa con navi incendiarie",
+            "A causa di una tempesta improvvisa in mare aperto",
+            "Per via di un blocco navale durato diversi mesi",
+            "Con un ammutinamento generale dei soldati mercenari"
+          ],
+          "answer": 0,
+          "explanation": "Il re vandalo Genserico finse di voler trattare la pace e, approfittando della tregua, attaccò di notte la flotta imperiale usando navi cariche di materiale incendiario."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-23-9"
+    }
+  ]
+}
