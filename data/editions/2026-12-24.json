@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:35:36.405Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Zaporizhzhia colpita da attacco russo un'ora prima della tregua di Natale",
+      "summary": "Il 23 dicembre, un'ora prima dell'inizio del cessate il fuoco natalizio concordato con la Russia, la città ucraina di Zaporizhzhia è stata colpita da un drone russo che ha colpito un edificio residenziale, uccidendo almeno sette civili, tra cui una madre e due figlie. L'attacco fa parte di una serie di raid aerei che hanno provocato almeno 14 morti in Ucraina.",
+      "context": "L'attacco dimostra la difficoltà di rispettare le tregue temporanee nel conflitto russo-ucraino e solleva preoccupazioni sulla protezione dei civili durante le festività, e indica che le violazioni potrebbero compromettere i negoziati per ulteriori cessate il fuoco.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/zaporizhzhia-sotto-attacco-unora-prima-del-cessate-il-fuoco-natalizio-con-la-russia-video-d274e8b5-ac36-48fe-aabd-92cc5dfcbd1a.html"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMFZIR1FQUFFvRFV6RUJMcWFqbU1SbW52Z2JBSXBHUk9DNFgzZFEteVVyUkREN0F4V2EtLUo1bVl6SkNncGZfcHVhb05yY0c2M2RTT1RsV2JIdklfZnBvUXRrTldZc1JXak9kd01wSVM3VGM1anR6NnZEMUNFX1RnaG1QWVdOTEF6?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/24/1798089389717_TZLOPRPRTRMADPBASEIMAGEXUKRAINECRISISATTACKZAPORIZHZHIAMORE.JPG",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/video/2026/12/zaporizhzhia-sotto-attacco-unora-prima-del-cessate-il-fuoco-natalizio-con-la-russia-video-d274e8b5-ac36-48fe-aabd-92cc5dfcbd1a.html"
+      },
+      "quiz": [
+        {
+          "question": "Quante persone sono state uccise nell'attacco a Zaporizhzhia avvenuto un'ora prima della tregua di Natale?",
+          "options": [
+            "Dodici",
+            "Dieci",
+            "Sette",
+            "Cinque"
+          ],
+          "answer": 2,
+          "explanation": "Le fonti riportano almeno sette civili morti nell'attacco."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-24-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Manovra 2027 al Senato: dibattito e modifiche",
+      "summary": "La legge di bilancio per il 2027 è in fase di discussione al Senato dopo il passaggio alla Camera. Il testo, definito difensivo e privo di grandi incentivi o 'mancette', subirà ora modifiche e votazioni nell'aula di Palazzo Madama. L'obiettivo è approvare il pacchetto finale che stabilirà le entrate e le uscite dello Stato per il prossimo anno.",
+      "context": "L'approvazione della manovra è cruciale per la stabilità economica italiana e per rispettare i vincoli europei. Le modifiche al Senato possono alterare le stime di crescita e debito. È importante monitorare se verranno inserite nuove misure fiscali o tagli alla spesa pubblica.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGFDc1hZWmdoNWhtTldQa1BrdHZQVXhSc1ZuTklMNnd0VUdRUVJLUERSdjg2bks2dHE0ZWxLZHpsMFhTTktiVDV2QTdKazdRMndlUks5dW04NlR4Nk8wOW01VEJSRlFmRDNlZDdiY1dmNExRRGREOE8yYU0yd0FBWnNkV1BDQUZPRTBFVnlB0gGTAUFVX3lxTE1XTGEtY1dwNXJYY3NMNEpXU3VGSHV5RHpOTFpPYktpeDBhSTZuMl8xbW5DNTdLdlEwdGx3dGtGNVRfN2RJM1RYVkZzSDF1OHhBOTNlRVJaX0tHNXBEaGFJMFFoZkR5cVVVam1rTUdVYUd0V19CZ2Z5N1dtazljQUw4eUhoa1pQc0MtV0JrTGplYlNUcw?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/native/ansacom/2026/12/23/cigni-neri-nella-storia-le-crisi-che-hanno-sconvolto-i-mercati-e-i-possibili_88a63053-3e9c-4c2d-b691-fe3603ca3538.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/d7853c3cede1191c1ea4d9d730ccc1c8.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/native/ansacom/2026/12/23/cigni-neri-nella-storia-le-crisi-che-hanno-sconvolto-i-mercati-e-i-possibili_88a63053-3e9c-4c2d-b691-fe3603ca3538.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la caratteristica principale della manovra 2027 descritta nel testo?",
+          "options": [
+            "È difensiva e priva di grandi aiuti diretti",
+            "È stata già approvata definitivamente",
+            "È ricca di nuovi incentivi per le imprese",
+            "Prevede una forte riduzione delle tasse"
+          ],
+          "answer": 0,
+          "explanation": "Il materiale descrive la manovra come 'difensiva, senza troppe mancette e senza svolta', indicando l'assenza di grandi incentivi o aiuti diretti."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-24-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "SpaceX limita Starlink in Ucraina per prevenire abusi",
+      "summary": "SpaceX ha rivelato di aver limitato la velocità dei terminali Starlink in Ucraina a 80 miglia orarie nell'ottobre 2026 per prevenire l'uso non autorizzato dei droni. La mossa è stata presa dopo aver scoperto che le linee governative erano utilizzate per operazioni aeree. Le restrizioni sono state poi revocate nelle zone controllate da Kiev, ma restano attive nei territori occupati dalla Russia.",
+      "context": "L'episodio evidenzia la complessità dell'uso di infrastrutture commerciali per scopi militari. SpaceX cerca di separare le sue operazioni commerciali da quelle governative, accelerando la rete satellitare dedicata agli Stati Uniti per ridurre le controversie legate all'impiego di Starlink in zone di conflitto.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
+        "credit": "Ars Technica",
+        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo SpaceX ha limitato la velocità dei terminali Starlink in Ucraina?",
+          "options": [
+            "Per prevenire l'uso non autorizzato dei droni",
+            "Per migliorare la qualità del segnale",
+            "Per risparmiare energia sui satelliti",
+            "Per rispettare le normative europee"
+          ],
+          "answer": 0,
+          "explanation": "SpaceX ha imposto il limite di velocità per impedire che i terminali venissero utilizzati per operazioni di droni non autorizzate."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-24-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "MIKE annuncia nuovo album con Max B",
+      "summary": "Il rapper newyorkese MIKE ha annunciato il suo ottavo album, \"hang in there, it gets worse\", il 18 dicembre. L'uscita è prevista per lunedì 21 dicembre, giorno del solstizio d'inverno, con 20 tracce. Il secondo singolo, \"A Little More\", vede la partecipazione di Max B, appena uscito dal carcere dopo 16 anni. L'album sarà distribuito dalla sua etichetta 10k Global.",
+      "context": "La notizia segna il ritorno di Max B nella scena rap e la scelta di MIKE di lanciare l'album in un giorno simbolico, mantenendo il controllo totale sulla produzione e la distribuzione.",
+      "sources": [
+        {
+          "name": "The Hype Magazine",
+          "url": "https://www.thehypemagazine.com/2026/12/23/mike-announced-his-new-album-on-friday-it-drops-monday-and-max-b-is-on-it/"
+        }
+      ],
+      "image": {
+        "url": "https://www.thehypemagazine.com/wp-content/uploads/2026/12/hype-makeup-dec14-replacement-mike-max-b-album.jpg",
+        "credit": "The Hype Magazine",
+        "link": "https://www.thehypemagazine.com/2026/12/23/mike-announced-his-new-album-on-friday-it-drops-monday-and-max-b-is-on-it/"
+      },
+      "quiz": [
+        {
+          "question": "In quale data uscirà l'album di MIKE?",
+          "options": [
+            "1 gennaio",
+            "25 dicembre",
+            "18 dicembre",
+            "21 dicembre"
+          ],
+          "answer": 3,
+          "explanation": "L'album è previsto per lunedì 21 dicembre, giorno del solstizio d'inverno."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-24-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Starship torna intera: presa al volo da SpaceX",
+      "summary": "Martedì, la torre di lancio di SpaceX ha afferrato al volo la navicella Starship, completando il recupero di un intero razzo orbitale. Il sedicesimo volo di prova, partito lunedì, ha incluso 14 orbite terrestri e il rilascio di 24 satelliti Starlink. Il vettore Super Heavy era già stato recuperato sei minuti dopo il decollo. L'impresa segue il primo tentativo riuscito a novembre, quando il secondo stadio era stato catturato ma il primo era stato distrutto per mancanza di carburante.",
+      "context": "Il recupero completo di entrambi gli stadi riduce drasticamente i costi di lancio e abilita missioni più frequenti verso l'orbita e oltre. Questo traguardo consolida la posizione di SpaceX nella corsa allo spazio riutilizzabile, rendendo i lanci orbitali economicamente più sostenibili per clienti commerciali e governativi.",
+      "sources": [
+        {
+          "name": "Focus",
+          "url": "https://www.focus.it/scienza/spazio/impresa-storica-di-spacex-starship-torna-intera-dall-orbita-e-le-bacchette-la-afferrano-al-volo"
+        }
+      ],
+      "image": {
+        "url": "https://www.focus.it/images/2026/12/23/super-heavy--razzo_1200x675.jpg",
+        "credit": "Focus",
+        "link": "https://www.focus.it/scienza/spazio/impresa-storica-di-spacex-starship-torna-intera-dall-orbita-e-le-bacchette-la-afferrano-al-volo"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato principale del sedicesimo volo di Starship?",
+          "options": [
+            "Entrambi gli stadi del razzo sono stati recuperati al volo",
+            "I satelliti Starlink sono rimasti in orbita senza essere rilasciati",
+            "La navicella è atterrata in mare",
+            "Solo il vettore Super Heavy è stato recuperato"
+          ],
+          "answer": 0,
+          "explanation": "Per la prima volta, SpaceX ha recuperato sia il vettore Super Heavy che la navicella Starship, portando a termine l'intero razzo."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-24-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "L'Europa punta su difesa, energia e IA per crescere nel 2027",
+      "summary": "Il Mastercard Economics Institute prevede una crescita economica dell'1,5% per l'Europa nel 2027, con l'area euro ferma all'1,1%. L'avvio dell'anno sarà frenato da costi energetici alti e finanza restrittiva. La ripresa arriverà nella seconda metà grazie a investimenti in difesa, infrastrutture energetiche e intelligenza artificiale, settori che compenseranno la cautela dei consumi familiari.",
+      "context": "La notizia segnala un cambio di motore economico: meno dipendenza dai soli consumi, più spinta dagli investimenti strategici. È cruciale osservare se gli aumenti di spesa in difesa e tecnologia riusciranno a tradursi in occupazione e benessere percepito dai cittadini europei.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://it.euronews.com/2026/12/23/economia-europea-2027-difesa-energia-e-ia-spingono-la-crescita-consumi-cauti"
+        }
+      ],
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/03/63/87/1200x675_cmsv2_f2668ccb-ef2b-50ce-843c-fc7e2eb52acd-10036387.jpg",
+        "credit": "Euronews",
+        "link": "https://it.euronews.com/2026/12/23/economia-europea-2027-difesa-energia-e-ia-spingono-la-crescita-consumi-cauti"
+      },
+      "quiz": [
+        {
+          "question": "Quali settori sono indicati come principali motori di crescita per l'Europa nel 2027?",
+          "options": [
+            "Automotive, edilizia residenziale e farmaceutico",
+            "Estrazione mineraria, logistica e editoria",
+            "Turismo, agricoltura e moda",
+            "Difesa, infrastrutture energetiche e intelligenza artificiale"
+          ],
+          "answer": 3,
+          "explanation": "Il rapporto evidenzia che gli investimenti in difesa, energia e IA sosterranno la ripresa, soprattutto dopo un 2026 debole negli investimenti aziendali."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-24-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Trailer di The Legend of Zelda, il primo film live action in arrivo",
+      "summary": "Nei giorni scorsi è stato diffuso il primo trailer del film live-action di The Legend of Zelda, adattamento cinematografico dell'omonima serie di videogiochi Nintendo. Diretto da Wes Ball e interpretato tra gli altri da Benjamin Evan Ainsworth e Bo Bragason, il film uscirà nelle sale cinematografiche italiane il 29 aprile 2027.",
+      "context": "L'adattamento cinematografico di una delle saghe videoludiche più importanti segna la strategia di espansione di Nintendo verso il cinema. I botteghini mondiali mostrano grande attenzione per i film tratti dai videogiochi, rendendo questo titolo uno dei più attesi della stagione.",
+      "sources": [
+        {
+          "name": "TV Sorrisi e Canzoni",
+          "url": "https://www.sorrisi.com/cinema/film-in-uscita/the-legend-of-zelda/"
+        }
+      ],
+      "image": {
+        "url": "https://www.sorrisi.com/wp-content/uploads/2026/12/legend-of-zelda.jpg",
+        "credit": "TV Sorrisi e Canzoni",
+        "link": "https://www.sorrisi.com/cinema/film-in-uscita/the-legend-of-zelda/"
+      },
+      "quiz": [
+        {
+          "question": "Quando è prevista l'uscita nelle sale cinematografiche italiane del film The Legend of Zelda?",
+          "options": [
+            "Non è stata annunciata",
+            "24 dicembre 2026",
+            "29 aprile 2027",
+            "1986"
+          ],
+          "answer": 2,
+          "explanation": "L'uscita del film nelle sale italiane è fissata per il 29 aprile 2027."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-24-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Tiger Woods usa l’esenzione per guadagni in carriera per il PGA Tour 2027",
+      "summary": "Tiger Woods ha attivato, entro la scadenza di mercoledì, l’esenzione per i primi 25 guadagni in carriera del PGA Tour, garantendosi la possibilità di giocare nel calendario 2027. L’ex numero uno, 15 volte campione dei major e secondo nella classifica dei guadagni con oltre 120 milioni di dollari, potrà partecipare a almeno 15 eventi per mantenere l’idoneità al nuovo Championship Series del 2028. L’esenzione è una deroga una tantum riservata ai migliori guadagnatori della storia del Tour.",
+      "context": "L’esenzione permette a Woods, ancora in fase di recupero da infortuni, di rientrare nel PGA Tour 2027 e di puntare a mantenere l’accesso al nuovo Championship Series 2028, segnalando un possibile ritorno più stabile.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
+        "credit": "BBC Sport",
+        "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quale esenzione ha attivato Tiger Woods per il PGA Tour 2027?",
+          "options": [
+            "Esenzione medica per 2028",
+            "Esenzione per i primi 50 guadagni in carriera",
+            "Nessuna esenzione",
+            "Esenzione per i primi 25 guadagni in carriera"
+          ],
+          "answer": 3,
+          "explanation": "Woods ha scelto l’esenzione riservata ai primi 25 guadagni in carriera, una deroga una tantum per i migliori guadagnatori della storia del Tour."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-24-7"
+    },
+    {
+      "category": "storia",
+      "tag": "24 dicembre 1968",
+      "title": "Apollo 8 entra in orbita lunare",
+      "summary": "Il 24 dicembre 1968 l'equipaggio dell'Apollo 8, composto da Frank Borman, James Lovell e William Anders, entrò in orbita attorno alla Luna dopo tre giorni di viaggio. La navicella, lanciata con il razzo Saturn V, compì dieci orbite in 20 ore, trasmettendo a Terra le prime immagini televisive della superficie lunare e della Terra vista dal cielo lunare.",
+      "context": "La missione dimostrò la fattibilità di operazioni lunari con equipaggio, aprì la strada all'allunaggio dell'Apollo 11 e lasciò un'eredità di immagini iconiche che cambiarono la percezione globale dello spazio.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Apollo_8"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Apollo-8-patch.png/1280px-Apollo-8-patch.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Apollo-8-patch.png"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato principale della missione Apollo 8 il 24 dicembre 1968?",
+          "options": [
+            "La prima trasmissione televisiva dallo spazio",
+            "La prima passeggiata nello spazio",
+            "Il primo volo con equipaggio in orbita lunare",
+            "Il primo atterraggio sulla Luna"
+          ],
+          "answer": 2,
+          "explanation": "Apollo 8 fu la prima missione a far orbitare esseri umani intorno alla Luna."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-24-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Eliogabalo",
+      "title": "Il nome mai usato dall'imperatore Eliogabalo",
+      "summary": "L'imperatore romano noto come Eliogabalo non ha mai usato questo nome in vita. Il suo vero nome era Sesto Vario Avito Bassiano. Il soprannome, che significa \"il dio della montagna\" in siriaco, gli fu attribuito solo secoli dopo, a partire da una fonte del IV secolo, per indicare il suo ruolo di gran sacerdote del dio solare siriano El-Gabal.",
+      "context": "Eliogabalo regnò dal 218 al 222 d.C. La sua fama di eccentricità deriva in gran parte da fonti tardive e poco affidabili. Il dettaglio sul nome rivela come la storiografia antica abbia spesso trasformato figure storiche in simboli, perdendo la complessità dei fatti reali.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Eliogabalo"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Perché l'imperatore è noto come Eliogabalo se non usò mai quel nome?",
+          "options": [
+            "Perché fu scelto dal Senato romano",
+            "Perché era il nome del suo dio personale",
+            "Perché fu un soprannome dato da fonti storiche tardive",
+            "Perché era il suo nome di nascita siriano"
+          ],
+          "answer": 2,
+          "explanation": "Il nome Eliogabalo non fu mai usato dall'imperatore stesso, ma è attestato solo a partire da una fonte del IV secolo."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-24-9"
+    }
+  ]
+}
