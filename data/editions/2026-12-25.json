@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:36:10.452Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "ASML al centro della disputa tecnologica USA-Cina",
+      "summary": "ASML, azienda olandese leader nella produzione di macchinari per la litografia, è al centro della tensione tra Stati Uniti e Cina. Il Congresso USA ha approvato all’unanimità il MATCH act, che intende bloccare a Pechino l’accesso a chip avanzati. La legge, in attesa della firma del presidente, minaccia le forniture di ASML, la cui tecnologia è indispensabile per la fabbricazione di chip AI da parte di Nvidia e della TSMC taiwanese.",
+      "context": "Il caso evidenzia come la dipendenza europea da ASML renda l’UE vulnerabile alle pressioni statunitensi nella corsa per il controllo dei semiconduttori, un settore chiave della sicurezza e dell’intelligenza artificiale.",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/opinione/pierre-haski/2026/12/24/asml-chip-europa"
+        }
+      ],
+      "image": {
+        "url": "https://media.internazionale.it/images/2026/12/24/367074-hd.jpg",
+        "credit": "Internazionale",
+        "link": "https://www.internazionale.it/opinione/pierre-haski/2026/12/24/asml-chip-europa"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il ruolo principale di ASML nella disputa tecnologica tra Stati Uniti e Cina?",
+          "options": [
+            "Fornisce macchinari per la litografia usati nella produzione di chip avanzati",
+            "Produce i chip finali per l'intelligenza artificiale",
+            "È un'azienda cinese che vende semiconduttori",
+            "Regola le politiche commerciali degli Stati Uniti"
+          ],
+          "answer": 0,
+          "explanation": "ASML produce le macchine di litografia necessarie per fabbricare chip avanzati, perciò è al centro della disputa."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-25-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Corruzione all'Anagrafe di Palermo: 15 indagati",
+      "summary": "La Guardia di finanza di Palermo ha indagato 15 persone per corruzione nell'Ufficio Anagrafe di viale Lazio. Sono stati accertati 44 episodi in cui dipendenti comunali, personale di società partecipate e gestori di centri di assistenza fiscale accettavano mazzette per far saltare le code e garantire accesso privilegiato ai servizi. Le indagini, coordinate dalla Procura, hanno evidenziato come questo sistema penalizzasse gli utenti più fragili, come anziani e disabili, che erano costretti ad attendere i propri turni.",
+      "context": "L'inchiesta evidenzia criticità nella gestione dei servizi pubblici locali e nella trasparenza delle procedure di prenotazione. Il caso mette in luce il rischio di discriminazione nell'accesso ai diritti fondamentali per i cittadini più vulnerabili, sollecitando un rafforzamento dei controlli interni negli uffici comunali.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/corruzione-allanagrafe-di-palermo-15-indagati-e-44-episodi-accertati-d840b9f2-5599-4f2d-bb6d-89ef4e0df82d.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2022/12/14/1671002875382_rainewsafdaeddafdae.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/articoli/2026/12/corruzione-allanagrafe-di-palermo-15-indagati-e-44-episodi-accertati-d840b9f2-5599-4f2d-bb6d-89ef4e0df82d.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual era il meccanismo principale della corruzione accertata all'Anagrafe di Palermo?",
+          "options": [
+            "Pagamenti per saltare le code di prenotazione",
+            "Ritardare deliberatamente le pratiche dei cittadini",
+            "Falsificazione delle generalità degli utenti",
+            "Vendita di documenti falsi"
+          ],
+          "answer": 0,
+          "explanation": "Gli indagati accettavano denaro per aggirare i sistemi di prenotazione e garantire un accesso privilegiato agli sportelli, penalizzando chi aspettava il proprio turno."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-25-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Meta: i dipendenti sapevano che le risposte AI riducono il traffico ai publisher",
+      "summary": "Un documento non redatto del contenzioso per copyright tra la rivista Entrepreneur e Meta riporta che dipendenti di Meta hanno riconosciuto che le risposte generate dai loro modelli di intelligenza artificiale riducono il traffico verso i siti dei publisher. Gli addetti hanno ammesso di trarre vantaggio dal contenuto senza condividerne i benefici, di “disintermediare” i siti e di progettare le risposte per limitare i link esterni, con solo lo 0,24 % delle risposte che cita fonti.",
+      "context": "La notizia evidenzia il conflitto tra le piattaforme AI e gli editori, mostrando come Meta possa danneggiare le entrate dei publisher usando i loro contenuti per addestrare modelli senza citarli. Il caso è rilevante per le discussioni su copyright, concorrenza e trasparenza nell’IA.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      },
+      "quiz": [
+        {
+          "question": "Quale percentuale di risposte dell'IA di Meta includeva citazioni esterne secondo il test interno?",
+          "options": [
+            "10 %",
+            "0,24 %",
+            "2 %",
+            "25 %"
+          ],
+          "answer": 1,
+          "explanation": "Il documento interno citava che solo lo 0,24 % delle risposte conteneva una citazione esterna."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-25-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Meek Mill lancia il diss track “AK47” contro DJ Akademiks",
+      "summary": "Il rapper di Philadelphia Meek Mill ha pubblicato oggi, 25 dicembre, il brano diss intitolato “AK47” diretto contro il conduttore e podcaster DJ Akademiks. Nel testo cita un video virale di Akademiks su un livestream di gennaio e riprende la rivalità riaccesa a settembre, quando Meek aveva criticato la copertura di Akademiks sul processo per l’omicidio di Lil Durk. Il pezzo contiene minacce e insulti, proseguendo lo scambio di frecciate tra i due.",
+      "context": "Il diss track segna un nuovo episodio della lunga faida tra Meek Mill e DJ Akademiks, una delle più seguite nel rap contemporaneo, e mostra come le rivalità online si traducano in produzioni musicali.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/meek-mill-dj-akademiks-diss-track-ak-47/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-meek-mill-ak-47.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/meek-mill-dj-akademiks-diss-track-ak-47/"
+      },
+      "quiz": [
+        {
+          "question": "Che cosa ha rilasciato Meek Mill il 25 dicembre contro DJ Akademiks?",
+          "options": [
+            "Un nuovo album",
+            "Un brano diss intitolato \"AK47\"",
+            "Una collaborazione con DJ Akademiks",
+            "Un video musicale"
+          ],
+          "answer": 1,
+          "explanation": "Meek Mill ha pubblicato il brano diss intitolato \"AK47\" rivolto a DJ Akademiks."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-25-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Il vischio detiene il record del genoma più grande assemblato",
+      "summary": "Il vischio europeo ha stabilito il record mondiale per il genoma più grande mai sequenziato e assemblato, superando il polmone sudamericano. Il suo codice genetico contiene 94 miliardi di lettere, contro i 91 miliardi del precedente record e i 3 miliardi dell'essere umano. La ricerca è stata condotta dal Wellcome Sanger Institute e dall'Università di Edimburgo nel quadro del programma Darwin Tree of Life.",
+      "context": "Questo risultato permette di studiare le basi genetiche della natura parassitaria della pianta, che attinge nutrienti dalle piante ospiti. Capire come funziona questo genoma enorme aiuta a comprendere l'evoluzione delle specie vegetali e le loro interazioni ecologiche.",
+      "sources": [
+        {
+          "name": "The Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/0f57fa9ee1778f8bfa87066f7074e7f674abc92c/743_647_2108_1687/master/2108.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f380350ea74fa89c2b77876725606490",
+        "credit": "The Guardian Science",
+        "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+      },
+      "quiz": [
+        {
+          "question": "Quante lettere contiene il genoma del vischio europeo?",
+          "options": [
+            "91 miliardi",
+            "3 miliardi",
+            "94 miliardi",
+            "100 miliardi"
+          ],
+          "answer": 2,
+          "explanation": "Il genoma del vischio è composto da 94 miliardi di lettere, superando il record precedente del polmone sudamericano."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-25-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Urso incontra Stellantis: impegno per i precari di Mirafiori",
+      "summary": "Il ministro delle Imprese Adolfo Urso ha incontrato Emanuele Cappellano, responsabile europeo di Stellantis. Il gruppo si è impegnato a ricollocare i lavoratori temporanei dello stabilimento di Mirafiori a Torino, collaborando con le istituzioni. È stato fissato un nuovo incontro prima del 22 gennaio, in vista del tavolo automotive, per aggiornare il piano industriale italiano.",
+      "context": "La situazione riguarda l'intero settore automotive europeo, in fase di transizione. La priorità è definire regole europee che garantiscano neutralità tecnologica e proteggano la produzione continentale, per assicurare stabilità occupazionale agli stabilimenti italiani.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/24/42cfa90a3f782ce43d2bf571c2c0b9ce.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'impegno specifico assunto da Stellantis durante l'incontro con il ministro Urso?",
+          "options": [
+            "Spostare la sede centrale in Italia",
+            "Aumentare la produzione di veicoli elettrici a Mirafiori",
+            "Ricollocare i lavoratori temporanei non rinnovati",
+            "Negare la chiusura dello stabilimento"
+          ],
+          "answer": 2,
+          "explanation": "Stellantis si è impegnata a favorire la ricollocazione dei lavoratori temporanei di Mirafiori ai quali non è stato rinnovato il contratto."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-25-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Warcraft diventa una serie TV live‑action con gli autori di Fallout",
+      "summary": "Paramount e Skydance hanno annunciato una serie TV live‑action basata sull’universo di Warcraft, affidata a Jonathan Nolan e Lisa Joy, gli autori della serie televisiva Fallout. Il progetto sostituisce il film di Duncan Jones, considerato un insuccesso, e prevede una narrazione episodica per approfondire personaggi e lore. Parallelamente, la saga Halo passerà al cinema.",
+      "context": "La scelta di una serie permette di sfruttare la complessità di Warcraft, mentre gli autori hanno già dimostrato capacità di adattare videogiochi a schermo. Il cambiamento segue il flop del film e fa parte di una tendenza di scambi di formato tra franchise videoludici.",
+      "sources": [
+        {
+          "name": "TecnoAndroid",
+          "url": "https://www.tecnoandroid.it/news/warcraft-diventa-una-serie-tv-firmata-dagli-autori-di-fallout-2037320/"
+        }
+      ],
+      "image": {
+        "url": "https://www.tecnoandroid.it/wp-content/uploads/2026/12/Rox-immagine-evidenza-2026-12-21T115542.345.jpg",
+        "credit": "TecnoAndroid",
+        "link": "https://www.tecnoandroid.it/news/warcraft-diventa-una-serie-tv-firmata-dagli-autori-di-fallout-2037320/"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha firmato la serie TV live‑action di Warcraft?",
+          "options": [
+            "Jonathan Nolan e Lisa Joy",
+            "Duncan Jones",
+            "Steven Spielberg",
+            "Peter Jackson"
+          ],
+          "answer": 0,
+          "explanation": "La serie è stata affidata a Jonathan Nolan e Lisa Joy, gli autori della serie Fallout."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-25-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Jake Paul KO da Cédric Doumbé a Dubai",
+      "summary": "Il 25 dicembre 2026, nella Coca‑Cola Arena di Dubai, Jake Paul è stato sconfitto per KO al sesto round da Cédric Doumbé, ex campione mondiale di kickboxing. Il combattimento, previsto per otto round nella categoria cruiserweight, è terminato quando Doumbé ha colpito Paul con un sinistro che l’ha mandato al tappeto. Paul, che aveva promesso di ritirarsi in caso di sconfitta, ha poi mostrato l’intenzione di continuare a lottare.",
+      "context": "La sconfitta mette in dubbio il futuro di Jake Paul nel pugilato professionale, dato il suo impegno a ritirarsi in caso di perdita e l’interesse del pubblico verso gli incontri tra influencer.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/caad6b4dced876417fc8f0d3f4fde9f7d333721d/333_0_4274_3417/master/4274.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9e8234d3899ae3765f839bea545d2a6d",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato l'esito del match tra Jake Paul e Cédric Doumbé a Dubai?",
+          "options": [
+            "Il match è stato annullato",
+            "Il match è finito in pareggio",
+            "Cédric Doumbé ha vinto per KO",
+            "Jake Paul ha vinto per KO"
+          ],
+          "answer": 2,
+          "explanation": "Doumbé ha messo KO Paul al sesto round, vincendo così per KO."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-25-7"
+    },
+    {
+      "category": "storia",
+      "tag": "25 dicembre 1914",
+      "title": "Soldati tedeschi e britannici fraternizzano nella terra di nessuno",
+      "summary": "Nella notte del 24 dicembre 1914, le truppe tedesche sul fronte occidentale cessano il fuoco e iniziano a cantare canzoni natalizie. I soldati britannici rispondono e, attraversando la terra di nessuno, si scambiano doni, cibo e souvenir. L'episodio, che coinvolge circa 100.000 uomini, dura diversi giorni in alcune zone e include partite di calcio e sepolture comuni dei caduti.",
+      "context": "La tregua fu un evento spontaneo e non ufficiale, severamente vietato dai comandi militari. Rappresenta un momento di umanità eccezionale in un conflitto di massa, ma non portò a una pace duratura: le ostilità ripresero e le tregue successive furono meno intense o assenti.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Tregua_di_Natale"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weihachtsfriede.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Weihachtsfriede.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale fu la reazione degli alti comandi militari alla fraternizzazione tra i soldati?",
+          "options": [
+            "La giudicarono negativamente e la vietarono",
+            "La incoraggiarono pubblicamente",
+            "La ignorarono completamente",
+            "La trasformarono in un trattato di pace"
+          ],
+          "answer": 0,
+          "explanation": "I comandi militari consideravano la fraternizzazione con il nemico una violazione delle regole e la proibirono severamente per il futuro."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-25-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "L'esecuzione dell'imperatore Massimiliano",
+      "title": "Il volto di Napoleone III tra i fucilieri di Massimiliano",
+      "summary": "Tra il 1867 e il 1868 Édouard Manet dipinge quattro versioni dell'esecuzione di Massimiliano I, fucilato in Messico il 19 giugno 1867 dopo che Napoleone III lo aveva abbandonato. Nel quadro i soldati del plotone indossano uniformi francesi, non messicane, e l'unico volto visibile assomiglia a Napoleone III: un attacco diretto all'imperatore francese. L'opera fu censurata e rifiutata dalle mostre ufficiali.",
+      "context": "La vicenda nasce dall'intervento francese in Messico dal 1862 al 1867: Napoleone III impose Massimiliano sul trono, poi ritirò le truppe. La fucilazione ordinata da Benito Juárez suscitò indignazione in Europa e pesò sull'onore francese.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/L%27esecuzione_dell%27imperatore_Massimiliano"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Edouard_Manet_022.jpg/1280px-Edouard_Manet_022.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Edouard_Manet_022.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale espediente usa Manet per attaccare Napoleone III nel dipinto?",
+          "options": [
+            "Scrive un'iscrizione contro la Francia sul quadro",
+            "Dà ai fucilieri uniformi francesi e un volto simile a Napoleone III",
+            "Raffigura Napoleone III mentre ordina la fucilazione",
+            "Dipinge Benito Juárez tra i soldati del plotone"
+          ],
+          "answer": 1,
+          "explanation": "Nel quadro i soldati indossano uniformi francesi e l'unico volto visibile ricorda Napoleone III, accusato di aver abbandonato Massimiliano."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-25-9"
+    }
+  ]
+}
