@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:35:26.272Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Attacco russo a Kiev interrompe l’acqua dopo la tregua di Natale",
+      "summary": "Sabato notte, poco dopo la scadenza della tregua di Natale, la Russia ha lanciato un attacco missilistico contro Kiev. Un’infrastruttura idrica è stata colpita, lasciando senza acqua la riva sinistra del Dnipro e parte della riva destra. Sono stati feriti almeno undici civili e un edificio residenziale di cinque piani è stato danneggiato.",
+      "context": "L’attacco dimostra la violazione della tregua di Natale e l’impatto diretto sulla vita civile, evidenziando la vulnerabilità delle infrastrutture urbane in guerra e solleva preoccupazioni sulla capacità di garantire servizi essenziali.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/video/2026/12/offensiva-russa-dopo-la-tregua-colpita-kiev-lesplosione-del-missile-video-1e068b6e-2086-40ca-ade0-d2e3106eac4e.html"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la conseguenza principale dell’attacco russo a Kiev subito dopo la fine della tregua di Natale?",
+          "options": [
+            "Calo della temperatura nella città",
+            "Aumento della produzione energetica",
+            "Interruzione della fornitura d’acqua",
+            "Chiusura delle scuole per le vacanze"
+          ],
+          "answer": 2,
+          "explanation": "L’attacco ha colpito un’infrastruttura idrica, lasciando gran parte della città senza acqua."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-26-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Nexi segnala accesso non autorizzato: dati di pagamento esposti",
+      "summary": "Il 10 dicembre Nexi ha scoperto un accesso non autorizzato a uno dei suoi sistemi. L’attacco ha provocato la sottrazione di dati di pagamento relativi a circa 42 000 transazioni, includendo numeri di carta, in alcuni casi il codice CVV e pochi dati di contatto. Nexi ha attivato misure di contenimento, intensificato il monitoraggio antifrode e informato autorità e circuiti di pagamento.",
+      "context": "La notizia evidenzia un data breach in un importante operatore di pagamenti, mostrando i rischi per i dati delle carte ma anche l’efficacia dei protocolli di autenticazione forte. Si monitorerà l’evoluzione della risposta di Nexi e le eventuali richieste di risarcimento.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2021/9/3/8101770960af69b467b73fc5fbe6b267.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html"
+      },
+      "quiz": [
+        {
+          "question": "Quante transazioni sono state interessate dalla sottrazione dei dati?",
+          "options": [
+            "circa 42 mila",
+            "circa 42 milioni",
+            "circa 420 mila",
+            "circa 4 mila"
+          ],
+          "answer": 0,
+          "explanation": "Nexi ha indicato che i dati di circa 42 000 transazioni sono stati esposti."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-26-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "SpaceX ordina chip AI Nvidia per 250 miliardi di dollari",
+      "summary": "Secondo un rapporto del New York Times del 23 dicembre, SpaceX, la società di Elon Musk, prevede di acquistare chip di intelligenza artificiale da Nvidia per un valore di 250 miliardi di dollari nel 2027. L’ordine, non ancora confermato dalle due aziende, dovrebbe coprire l’intera infrastruttura AI della flotta Starship, inclusi i sistemi di addestramento per il modello Grok e i servizi di noleggio a terzi.",
+      "context": "L’ordine rappresenta circa un terzo del fatturato annuo previsto di Nvidia, creando un rischio di concentrazione per il produttore e sottolineando la dipendenza di SpaceX dalla tecnologia Nvidia per le sue missioni spaziali.",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/"
+        }
+      ],
+      "image": {
+        "url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc4d3ac377577790ebc770864878b129913caaa1d-2000x1200.jpg&w=1200&op=resize",
+        "credit": "The Motley Fool",
+        "link": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il valore dell'ordine di chip AI che SpaceX prevede di fare a Nvidia per il 2027?",
+          "options": [
+            "25 miliardi di dollari",
+            "250 miliardi di dollari",
+            "500 miliardi di dollari",
+            "2,5 miliardi di dollari"
+          ],
+          "answer": 1,
+          "explanation": "Il rapporto del New York Times indica un ordine da 250 miliardi di dollari."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-26-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "2 Chainz annuncia due nuovi album per il 2027",
+      "summary": "Nei giorni scorsi, in un'intervista con The Debut Live, il musicista 2 Chainz ha annunciato di avere già pronti due nuovi album, la cui pubblicazione è prevista per il 2027. I dischi sono stati completati ma devono ancora essere mixati e masterizzati. L'annuncio arriva dopo l'uscita del suo decimo album in studio realizzato insieme a Statik Selektah.",
+      "context": "Questo annuncio conferma la grande prolificità del musicista negli ultimi anni. Mantenere un ritmo di pubblicazione così fitto permette agli artisti di restare costantemente al centro dell'attenzione nel mercato digitale e dello streaming.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2-Chainz-1800-billboard.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/"
+      },
+      "quiz": [
+        {
+          "question": "Quanti album ha annunciato 2 Chainz per il 2027?",
+          "options": [
+            "Due album",
+            "Tre album",
+            "Nessun album",
+            "Un album"
+          ],
+          "answer": 0,
+          "explanation": "Nell'intervista, 2 Chainz ha dichiarato di avere due progetti discografici già pronti per l'anno successivo."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-26-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Nuovi fossili rivelano un minuscolo mammifero con gli zoccoli nell'antica India",
+      "summary": "Ricercatori internazionali hanno identificato una nuova specie di mammifero ungulato vissuta milioni di anni fa nell'odierna India nord-occidentale. Chiamato Lilliputia gujjarorum, l'animale appartiene al gruppo degli artiodattili e aveva un peso stimato tra i trecento e i cinquecento grammi. La scoperta, basata sull'analisi di resti fossili di mascelle ritrovati nella formazione geologica di Subathu, offre nuovi dettagli sull'evoluzione iniziale e sulla diversificazione di questo gruppo.",
+      "context": "Lo studio dei fossili nell'area dell'Himalaya indiano è fondamentale per comprendere le prime fasi evolutive degli artiodattili, il gruppo che oggi comprende maiali, cervi e persino le balene. Questa scoperta aiuta a ricostruire la storia e la distribuzione geografica di questi animali.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+        }
+      ],
+      "image": {
+        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/study-uncovers-tiny-ho.jpg",
+        "credit": "Phys.org",
+        "link": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+      },
+      "quiz": [
+        {
+          "question": "Quanto pesava circa il mammifero Lilliputia gujjarorum?",
+          "options": [
+            "Circa dieci chilogrammi",
+            "Oltre cinquanta chilogrammi",
+            "Meno di cento grammi",
+            "Tra i trecento e i cinquecento grammi"
+          ],
+          "answer": 3,
+          "explanation": "I ricercatori hanno stimato che la nuova specie fossile avesse un peso eccezionalmente ridotto, compreso tra 300 e 500 grammi."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-26-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Maxi operazioni nel settore delle batterie: Erg, Edison e Sonnedix investono oltre 500 megawatt in un giorno",
+      "summary": "Nei giorni scorsi le aziende energetiche Erg, Edison e Sonnedix hanno annunciato investimenti per oltre cinquecento megawatt nel settore dei sistemi di accumulo a batteria. Queste decisioni arrivano dopo la recente asta del gestore della rete elettrica nazionale per il mercato della capacità, che ha premiato soprattutto i progetti di stoccaggio dell'energia per garantire la stabilità della rete.",
+      "context": "Gli impianti di accumulo a batteria sono fondamentali per gestire le fonti rinnovabili, che sono intermittenti. Permettono di immagazzinare l'energia in eccesso e rilasciarla quando la domanda supera la produzione, stabilizzando l'intera rete elettrica nazionale.",
+      "sources": [
+        {
+          "name": "Il Sole 24 Ore",
+          "url": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC"
+        }
+      ],
+      "image": {
+        "url": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/24/Immagini/Ritagli/batteria-U57061530272Dpl-1440x752@IlSole24Ore-Web.jpg?r=1170x507",
+        "credit": "Il Sole 24 Ore",
+        "link": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC"
+      },
+      "quiz": [
+        {
+          "question": "Cosa hanno annunciato Erg, Edison e Sonnedix nei giorni scorsi?",
+          "options": [
+            "La costruzione di centrali a carbone in Sicilia e Campania",
+            "Il taglio definitivo dei contratti di tolling con le aziende svizzere",
+            "Nuovi investimenti per oltre cinquecento megawatt in sistemi di accumulo a batteria",
+            "L'acquisizione del gestore della rete elettrica nazionale"
+          ],
+          "answer": 2,
+          "explanation": "Le tre aziende hanno avviato operazioni nel settore delle batterie per oltre cinquecento megawatt, in seguito all'asta per il mercato della capacità."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-26-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Addio a Riccardo Pizzuti, storico stuntman e cattivo nei film di Bud Spencer e Terence Hill",
+      "summary": "È morto nei giorni scorsi in Francia, all'età di novantuno anni, Riccardo Pizzuti, celebre stuntman e attore italiano. Noto al pubblico come il cattivo per antonomasia nei film con Bud Spencer e Terence Hill, ha recitato in pellicole cult come Lo chiamavano Trinità e …continuavano a chiamarlo Trinità, legando la sua carriera alle iconiche e spettacolari scazzottate del cinema western all'italiana.",
+      "context": "La scomparsa di Riccardo Pizzuti segna la perdita di uno dei volti simbolo del cinema popolare italiano degli anni sessanta e settanta. Gli stuntman come lui hanno retto il successo di interi filoni commerciali, unendo atletismo e tempismo comico.",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/"
+        },
+        {
+          "name": "CinemaSerieTV.it on MSN",
+          "url": "https://www.msn.com/it-it/intrattenimento/celebrit%C3%A0/addio-a-riccardo-pizzuti-il-cattivo-dei-film-di-bud-e-terence-una-vita-tra-cinema-e-una-difficile-vicenda-giudiziaria/ar-AA2kjGTa"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/25/124942628-d96ef23c-0207-443a-b2fa-f7d75a8803f7.jpg",
+        "credit": "la Repubblica",
+        "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/"
+      },
+      "quiz": [
+        {
+          "question": "Quale ruolo ha reso celebre Riccardo Pizzuti nel cinema italiano?",
+          "options": [
+            "Il protagonista romantico nei drammi storici",
+            "Il commissario di polizia nei poliziotteschi",
+            "Il cattivo e lo stuntman nelle risse dei film di Bud Spencer e Terence Hill",
+            "Il regista di film western d'autore"
+          ],
+          "answer": 2,
+          "explanation": "Pizzuti è ricordato dal pubblico e dalla critica come l'iconico avversario e capobanda nei film interpretati da Bud Spencer e Terence Hill."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-26-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "La prima sfida in campo tra LeBron James e suo figlio Bronny in NBA",
+      "summary": "Negli ultimi minuti della partita di Natale tra Philadelphia 76ers e Los Angeles Lakers, LeBron James e suo figlio Bronny si sono affrontati direttamente in campo. È la prima volta che un padre e un figlio si sfidano da avversari nella storia dello sport professionistico statunitense, dopo aver giocato insieme nelle ultime due stagioni.",
+      "context": "Questo evento segna un primato assoluto nel panorama sportivo americano e professionistico. Negli ultimi anni la presenza simultanea di padre e figlio nella stessa squadra aveva già fatto notizia, e ora il confronto diretto apre una nuova pagina nella storia del campionato.",
+      "sources": [
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/nba/2026/12/26/nba-lebron-james-bronny-padre-figlio-video"
+        },
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers"
+        },
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/nba/video/2026/12/26/nba-christmas-day-lebron-bronny-video-1149709"
+        }
+      ],
+      "image": {
+        "url": "https://sport.sky.it/assets/images/4f20064a43cda3712ba265787788bc74d5109841/skysport/it/nba/2026/12/26/nba-lebron-james-bronny-padre-figlio-video/lebron_bronny_getty.jpg?im=Resize,width=1218",
+        "credit": "Sky Sport",
+        "link": "https://sport.sky.it/nba/2026/12/26/nba-lebron-james-bronny-padre-figlio-video"
+      },
+      "quiz": [
+        {
+          "question": "In quale occasione LeBron e Bronny James si sono affrontati per la prima volta in campo?",
+          "options": [
+            "Durante la partita di Natale tra Philadelphia e Los Angeles",
+            "Durante i playoff della stagione precedente",
+            "Durante la finale del campionato estivo",
+            "Durante una partita di allenamento a porte chiuse"
+          ],
+          "answer": 0,
+          "explanation": "La prima sfida in campo tra padre e figlio è avvenuta nel corso degli ultimi minuti della partita di Natale tra i Philadelphia 76ers e i Los Angeles Lakers."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-26-7"
+    },
+    {
+      "category": "storia",
+      "tag": "26 dicembre 1898",
+      "title": "Marie e Pierre Curie scoprono il radio",
+      "summary": "Il ventisei dicembre millesettecentonovantotto i fisici Marie e Pierre Curie annunciano la scoperta del radio. La scoperta avviene a Parigi, dove la coppia conduce ricerche pionieristiche sulle sostanze radioattive, aprendo una nuova fase nello studio della fisica e della chimica moderna.",
+      "context": "La scoperta del radio ha rivoluzionato la fisica e la medicina, aprendo la strada alla radioterapia per la cura dei tumori e alla comprensione della struttura atomica. L'eredità di questa scoperta comporta anche la consapevolezza dei rischi legati alle radiazioni.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Marie_Curie"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/1280px-Marie_Curie_c._1920s.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha scoperto il radio?",
+          "options": [
+            "Marie e Pierre Curie",
+            "Bronisława Skłodowska",
+            "Casimiro Zorawski",
+            "Antoine Henri Becquerel"
+          ],
+          "answer": 0,
+          "explanation": "Il radio è stato scoperto da Marie e Pierre Curie nel dicembre del millesettecentonovantotto."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-26-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Spedizione dei Rus' in Paflagonia",
+      "title": "L'incursione dimenticata dei Rus' tra agiografie e miracoli",
+      "summary": "La spedizione dei Rus' in Paflagonia fu un'incursione militare contro l'impero bizantino avvenuta probabilmente nella prima metà del nono secolo, forse centrata su un attacco alla città portuale di Amastri in Anatolia. L'evento è avvolto nel mistero ed è noto quasi esclusivamente attraverso testi religiosi e agiografie dedicate a santi locali, che descrivono l'attacco respinto grazie a interventi miracolosi.",
+      "context": "Nel nono secolo l'impero bizantino affrontava gravi pressioni militari lungo i confini orientali da parte del califfo abbaside al-Mu'tasim. In questo clima di insicurezza si inseriscono le prime notizie storiche e leggendarie sui Rus', popolazioni scandinave che iniziavano a muoversi verso sud e a entrare in contatto con Costantinopoli.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Spedizione_dei_Rus%27_in_Paflagonia"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Amasra%2C_Bart%C4%B1n%2C_Turkey.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Amasra%2C_Bart%C4%B1n%2C_Turkey.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quali fonti storiche tramandano principalmente i dettagli della spedizione dei Rus' in Paflagonia?",
+          "options": [
+            "I registri fiscali ufficiali dell'impero bizantino",
+            "Agiografie e testi religiosi dedicati a santi locali",
+            "I diari di viaggio scritti dai mercanti arabi",
+            "Le cronache dettagliate redatte dai re carolingi"
+          ],
+          "answer": 1,
+          "explanation": "La spedizione è nota soprattutto attraverso testi agiografici come la Vita di San Giorgio di Amastri e la Vita di Santo Stefano di Sugdea."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-26-9"
+    }
+  ]
+}
