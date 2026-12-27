@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:36:54.550Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Ucciso il capo militare di Hezbollah in un raid israeliano",
+      "summary": "Le forze israeliane hanno ucciso Bilal Abu Issa, capo di stato maggiore di Hezbollah, in un attacco aereo nel Libano del Sud. L'esercito israeliano ha dichiarato di aver rimosso una minaccia immediata. Hezbollah ha confermato la morte del suo comandante senior. Questo è l'attacco più significativo contro il gruppo dall'insediamento del nuovo premier israeliano. Abu Issa era il secondo in comando del segretario generale e il terzo capo militare ucciso da Israele dall'ottobre 2023.",
+      "context": "L'evento si inserisce in un contesto di tregua instabile tra Israele e Libano, concordata a giugno ma rifiutata da Hezbollah. Le ostilità sono riprese a marzo dopo l'uccisione del leader iraniano. La notizia segnala la continuazione delle operazioni israeliane per indebolire le capacità militari di Hezbollah nonostante gli accordi di disarmo.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Chi è stato ucciso nel raid aereo israeliano?",
+          "options": [
+            "Il segretario generale di Hezbollah",
+            "Il capo di stato maggiore di Hezbollah",
+            "Un leader di Hamas nella Cisgiordania",
+            "Il presidente del Libano"
+          ],
+          "answer": 1,
+          "explanation": "Il materiale specifica che è stato ucciso Bilal Abu Issa, descritto come il capo di stato maggiore (chief of staff) di Hezbollah."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-27-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Papa Leone XIV condanna l'ipocrisia di chi chiede pace ma cerca la guerra",
+      "summary": "Il 27 dicembre 2026, nel giorno di Santo Stefano, papa Leone XIV ha definito ipocrita chi a parole chiede la pace ma in realtà desidera la guerra. Il pontefice ha criticato l'odio e le calunnie subiti da chi denuncia questa contraddizione. Il discorso è avvenuto subito dopo la fine della tregua tra Russia e Ucraina. Leone ha esortato l'umanità a risvegliarsi dal 'sonno della ragione', riconoscendo la dignità della persona come criterio fondamentale per il progresso scientifico e tecnologico.",
+      "context": "La dichiarazione arriva in un momento critico, con la cessazione delle ostilità tra Russia e Ucraina e conflitti attivi in Gaza e Sudan. Il messaggio papale collega la crisi umanitaria globale alla negazione della dignità umana, sottolineando come la tecnologia debba servire l'essere umano e non viceversa.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/26/88c08b17f2f7781cd6df986ca1aa4156.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale evento recente ha fatto da sfondo specifico alla condanna del Papa?",
+          "options": [
+            "La visita del Papa in Ucraina",
+            "L'inizio di una nuova guerra in Sudan",
+            "La fine della tregua tra Russia e Ucraina",
+            "La firma di un nuovo trattato di pace in Medio Oriente"
+          ],
+          "answer": 2,
+          "explanation": "Il testo specifica che le parole del Papa sono state pronunciate all'indomani della fine della tregua tra Russia e Ucraina."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-27-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Oltre 1.000 riviste scientifiche offline per incidente informatico",
+      "summary": "Dal 24 dicembre 2026 i siti web di Springer Nature, che include la prestigiosa rivista Nature, sono inaccessibili a causa di un incidente informatico. L'editore ha confermato il problema, lasciando oltre 1.000 pubblicazioni scientifiche offline. La situazione ha interrotto l'accesso digitale ai contenuti di ricerca per studiosi e istituzioni in tutto il mondo.",
+      "context": "L'episodio evidenzia la vulnerabilità delle infrastrutture digitali che sostengono la comunità scientifica globale. La dipendenza da piattaforme centralizzate crea rischi significativi per la continuità della ricerca e la diffusione della conoscenza.",
+      "sources": [
+        {
+          "name": "FuturoProssimo",
+          "url": "https://www.futuroprossimo.it/category/tecnologia/"
+        }
+      ],
+      "image": {
+        "url": "https://www.futuroprossimo.it/wp-content/uploads/2021/10/8TECH.jpg",
+        "credit": "FuturoProssimo",
+        "link": "https://www.futuroprossimo.it/category/tecnologia/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la causa principale dell'inaccessibilità dei siti di Springer Nature?",
+          "options": [
+            "Un attacco hacker mirato",
+            "Un incidente informatico",
+            "Mantenimenti programmati",
+            "Guasti elettrici locali"
+          ],
+          "answer": 1,
+          "explanation": "L'editore ha specificato che la causa è un incidente informatico, non un attacco esterno o un guasto tecnico minore."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-27-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Doja Cat lancia a sorpresa il mixtape “GIRLJUNK MIXTAPE”",
+      "summary": "Doja Cat ha sorpreso i fan il 26 dicembre 2026 pubblicando il mixtape GIRLJUNK MIXTAPE, una raccolta di 20 tracce inedite. L'artista ha annunciato l'uscita su Instagram con la copertina del progetto, definendolo “leak”. Il disco include brani già presenti su SoundCloud e altri che debutta in streaming, coprendo diverse fasi della sua carriera.",
+      "context": "Il mixtape arriva dopo l'album Vie (ottobre 2025) e la conclusione del Ma Vie World Tour, segnando il primo progetto solista di Doja Cat nel 2026 e alimentando l'interesse per nuovi contenuti.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/11/P108AHUU-e1794933427708.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/"
+      },
+      "quiz": [
+        {
+          "question": "In quale data Doja Cat ha pubblicato il mixtape GIRLJUNK MIXTAPE?",
+          "options": [
+            "Il 27 dicembre 2026",
+            "Il 26 dicembre 2026",
+            "Il 25 dicembre 2026",
+            "Il 24 dicembre 2026"
+          ],
+          "answer": 1,
+          "explanation": "Il mixtape è stato rilasciato il 26 dicembre 2026, il giorno dopo Natale."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-27-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "ESA estende la missione Hera per visitare l'asteroide Benguella",
+      "summary": "L'Agenzia spaziale europea ha approvato l'estensione della missione Hera oltre la data originale di giugno 2027. Dopo aver completato lo studio del sistema binario Didymos e Dimorphos, la sonda si dirigerà verso l'asteroide Benguella, di 12 chilometri di diametro. Il sorvolo è previsto per l'8 maggio 2028. Successivamente, Hera tornerà da Didymos e Dimorphos per verificare eventuali cambiamenti nelle loro orbite e nell'ambiente circostante.",
+      "context": "L'estensione sfrutta il surplus di propellente residuo. La visita a Benguella, un asteroide molto più grande e poco studiato rispetto al sistema binario attuale, offre l'opportunità di raccogliere dati su una classe di corpi celesti ancora poco conosciuta, ampliando la comprensione della fascia principale.",
+      "sources": [
+        {
+          "name": "INAF Media",
+          "url": "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/"
+        }
+      ],
+      "image": {
+        "url": "https://www.media.inaf.it/wp-content/uploads/2026/12/benguella-crop.png",
+        "credit": "INAF Media",
+        "link": "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la principale motivazione scientifica per estendere la missione Hera verso l'asteroide Benguella?",
+          "options": [
+            "Per testare nuovi sistemi di propulsione",
+            "Per studiare un asteroide più grande e poco conosciuto",
+            "Per preparare il rientro atmosferico",
+            "Per riparare eventuali danni alla sonda"
+          ],
+          "answer": 1,
+          "explanation": "Benguella è dieci volte più grande del sistema binario attuale e rappresenta una 'terra incognita' per gli scienziati, offrendo dati su una fascia di dimensioni appena iniziata a essere esplorata."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-27-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Ansaldo Energia avvia trattativa per acquisire Franco Tosi",
+      "summary": "Ansaldo Energia e Bruno Presezzi Holding hanno confermato di essere in fase di negoziazione per l'acquisizione di Franco Tosi Meccanica, storica azienda di Legnano. L'operazione, descritta come strategica per l'industria meccanica italiana, mira a integrare tecnologie e competenze per ampliare il portafoglio prodotti. L'obiettivo è rafforzare la capacità di Ansaldo Energia di rispondere alla domanda di energia e cogliere opportunità nei mercati internazionali della generazione elettrica e del settore Oil & Gas.",
+      "context": "La mossa consolida la presenza italiana nel settore della generazione elettrica. Permette ad Ansaldo Energia di accedere a nuove proprietà intellettuali e mercati, mentre offre a Franco Tosi prospettive di sviluppo all'interno di un gruppo più ampio e strutturato.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/ee0228357a353a6611abeda571cc3721.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo principale dell'acquisizione di Franco Tosi Meccanica da parte di Ansaldo Energia?",
+          "options": [
+            "Ridurre i costi operativi attraverso la chiusura degli stabilimenti",
+            "Acquisire un'azienda concorrente nel settore delle rinnovabili",
+            "Integrare tecnologie e ampliare il portafoglio prodotti per i mercati internazionali",
+            "Aumentare la capacità produttiva di energia nucleare"
+          ],
+          "answer": 2,
+          "explanation": "La nota ufficiale indica che l'operazione serve a integrare tecnologie, competenze e proprietà intellettuale per ampliare il portafoglio prodotti e rafforzare la presenza nei mercati internazionali."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-27-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "La nuova serie HBO di Harry Potter divide la critica internazionale",
+      "summary": "Il 25 dicembre HBO ha lanciato i primi due episodi della sua nuova serie televisiva su Harry Potter, dedicata a ricostruire fedelmente i sette romanzi, iniziando con la Pietra Filosofale. La critica internazionale è divisa: alcuni, come Variety e The Guardian, elogiano la fedeltà, la scenografia curata e la recitazione di Dominic McLaughlin; altri, tra cui The Wrap, la definiscono vuota e priva di emozione.",
+      "context": "Il debutto segna il primo grande tentativo televisivo di adattare fedelmente i libri di J.K. Rowling, in un periodo in cui le opere dell’autrice sono oggetto di dibattito per le sue posizioni sociali, e mostra come le produzioni di alto budget possano suscitare reazioni contrastanti.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
+        },
+        {
+          "name": "Il Messaggero",
+          "url": "https://www.ilmessaggero.it/schede/harry_potter_differenze_serie_film_traduzioni_romanzi-il_cappello_parlante_finalmente_canta-22-9971321.html"
+        },
+        {
+          "name": "Il Messaggero on MSN",
+          "url": "https://www.msn.com/it-it/intrattenimento/tv/harry-potter-quando-esce-il-terzo-episodio-della-serie-tv-il-calendario-delle-puntate-la-pausa-di-capodanno-e-le-anticipazioni/ar-AA2knFaA"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout_21fdb8.jpg?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato delle recensioni sulla nuova serie HBO di Harry Potter?",
+          "options": [
+            "Un consenso unanime di lodi",
+            "Recensioni contrastanti tra elogi e critiche",
+            "Nessuna trasmissione dei primi episodi",
+            "La cancellazione del progetto"
+          ],
+          "answer": 1,
+          "explanation": "Le recensioni sono state divise: alcuni critici hanno lodato la fedeltà e la produzione, altri l'hanno giudicata vuota e priva di emozione."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-27-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Simone Inzaghi operato d'urgenza all'Al Hilal",
+      "summary": "L'Al Hilal ha comunicato che l'allenatore Simone Inzaghi è stato sottoposto a un intervento chirurgico d'urgenza. Il club non ha specificato la natura dell'operazione, ma fonti giornalistiche indicano la rimozione dell'appendice. Inzaghi resterà in attesa degli esami per valutare i tempi di recupero e il ritorno a Riad. Nel frattempo, il vice allenatore Massimiliano Farris guiderà la squadra nella preparazione alla partita di campionato contro l'Al-Nassr prevista per venerdì.",
+      "context": "L'episodio avviene mentre l'Al Hilal è in testa al campionato saudita, in pausa invernale. La notizia si inserisce nel contesto delle voci su un possibile ritorno di Inzaghi in Europa a fine contratto, con interesse da parte di club italiani e spagnoli.",
+      "sources": [
+        {
+          "name": "Sky Sport",
+          "url": "https://sport.sky.it/calcio/video/2026/12/26/inzaghi-operato-ultime-news-al-hilal-1149866"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/simone-inzaghi-operato-durgenza_88805412-601d-463b-a164-f114a0901e4a.html"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/calcio-al-hilal-simone-inzaghi-operato-durgenza-2_ca4a886a-522e-4fb2-a2d6-a8d4bc7e13bd.html"
+        }
+      ],
+      "image": {
+        "url": "https://sport.sky.it/assets/images/4c949bf907b3f4590fdf0826b5f348b404d48568/skysport/it/calcio/video/2026/12/26/1149866_1798325031504_thumb_494.0000001_1798325206765.jpg?im=Resize,width=1218",
+        "credit": "Sky Sport",
+        "link": "https://sport.sky.it/calcio/video/2026/12/26/inzaghi-operato-ultime-news-al-hilal-1149866"
+      },
+      "quiz": [
+        {
+          "question": "Chi guiderà l'Al Hilal nella prossima seduta di allenamento?",
+          "options": [
+            "Un allenatore esterno",
+            "Massimiliano Farris",
+            "Simone Inzaghi",
+            "Il capitano della squadra"
+          ],
+          "answer": 1,
+          "explanation": "Il club ha comunicato che il vice allenatore Massimiliano Farris dirigerà la squadra in assenza di Inzaghi."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-27-7"
+    },
+    {
+      "category": "storia",
+      "tag": "27 dicembre 1831",
+      "title": "Charles Darwin parte per il viaggio del Beagle",
+      "summary": "Il 27 dicembre 1831, Charles Darwin, ventiduenne naturalista, si imbarcò a Plymouth a bordo del brigantino HMS Beagle. La spedizione, comandata da Robert FitzRoy, aveva l'obiettivo di completare le rilevazioni idrografiche delle coste meridionali del Sud America e verificare la longitudine di Rio de Janeiro. Darwin partecipò al viaggio intorno al mondo, che durò cinque anni invece dei due previsti, compiendo osservazioni naturalistiche fondamentali per la sua futura teoria dell'evoluzione.",
+      "context": "Questo viaggio ha cambiato la storia della biologia, fornendo a Darwin le prove empiriche per formulare la teoria della selezione naturale. L'evento segna l'inizio della modernità scientifica in campo naturalistico e ha lasciato in eredità opere come 'The Voyage of the Beagle', un classico della letteratura scientifica.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Secondo_viaggio_del_HMS_Beagle"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Charles_Darwin_1880.jpg/1280px-Charles_Darwin_1880.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Charles_Darwin_1880.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Qual era l'obiettivo principale della spedizione del Beagle?",
+          "options": [
+            "Esplorare le profondità dell'Oceano Pacifico",
+            "Completare le rilevazioni idrografiche in Sud America",
+            "Verificare la longitudine di Tahiti",
+            "Mappare le coste dell'Australia"
+          ],
+          "answer": 1,
+          "explanation": "Il materiale indica che lo scopo primario era completare l'indagine idrografica delle coste meridionali del Sud America per creare carte nautiche."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-27-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Pasque veronesi",
+      "title": "Quando Verona insorse contro Napoleone",
+      "summary": "Il 17 aprile 1797 la popolazione di Verona insorse contro le truppe di occupazione francesi guidate da Napoleone Bonaparte. La rivolta, scoppiata il Lunedì dell'Angelo per l'oppressione e le confische subite, permise agli abitanti di mettere fuori combattimento oltre mille soldati nelle prime ore. L'assedio si concluse l'otto aprile con l'accerchiamento della città da parte di quindicimila soldati francesi, che imposero ingenti multe e razzie.",
+      "context": "Le Pasque veronesi rientrano nel vasto fenomeno delle insorgenze antifrancesi e antigiacobine che scossero l'Italia tra il 1796 e il 1814. Questi moti popolari nacquero spesso in reazione alle confische, alla fine della Repubblica di Venezia e alla politica religiosa giacobina.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Pasque_veronesi"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pasque_Veronesi_-_Case_Mazzanti.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Pasque_Veronesi_-_Case_Mazzanti.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quando iniziò l'insurrezione delle Pasque veronesi?",
+          "options": [
+            "Il 25 aprile 1797",
+            "Il 17 aprile 1797",
+            "Il 16 marzo 1797",
+            "Il 1º giugno 1796"
+          ],
+          "answer": 1,
+          "explanation": "La rivolta ebbe inizio la mattina del 17 aprile 1797, giorno di Lunedì dell'Angelo."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-27-9"
+    }
+  ]
+}
