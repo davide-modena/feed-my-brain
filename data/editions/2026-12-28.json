@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:34:31.446Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Trump rifiuta di firmare la legge sui limiti alle esportazioni di chip IA",
+      "summary": "Il presidente degli Stati Uniti Donald Trump ha dichiarato di non firmare il Export Controls Modernization Act, una legge che introduce restrizioni più severe alle esportazioni di chip per l’intelligenza artificiale verso la Cina e altri Paesi considerati avversari. Trump sostiene che la norma non è necessaria, danneggerebbe le relazioni con Pechino e rischierebbe una guerra commerciale.",
+      "context": "La decisione arriva mentre Washington vuole limitare la diffusione di tecnologie di chip avanzati, considerati critici per la sicurezza nazionale, e le tensioni con la Cina su Taiwan e le catene di approvvigionamento sono alte.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3RadV9MQ1FHY200NjFhOHJvclNOSG45ZTRZS0tkWjAtU1NMb2VnSDZETk9pckd5aVlPODVSZkRmZ1BkNHJWMXNtYTRvazliOThDc002aHRlY21ZMW1rQ2Z4d01RcUQ2OWhJYUxieDM5ZU9JTG1KR3NDbFR0cDZjTTNXMDBqTGxuNFhlLTNPakE2TGxpTk5yQ0dKc2gzNjloZVBIUDFxbw?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la posizione di Donald Trump sulla legge che limita le esportazioni di chip per l'IA?",
+          "options": [
+            "Ha firmato la legge",
+            "Ha rifiutato di firmarla",
+            "Ha promesso di firmarla ma poi ha cambiato idea",
+            "Ha proposto modifiche al testo"
+          ],
+          "answer": 1,
+          "explanation": "Trump ha dichiarato esplicitamente che non firmerà la legge, definendola dannosa per gli Stati Uniti."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-28-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Morte di Alessandro Falciai, ex presidente Mps",
+      "summary": "Alessandro Falciai, 65 anni, ex presidente di Monte dei Paschi di Siena, si è tolto la vita sparandosi con un fucile. Il fatto è avvenuto intorno alle 13:20 di oggi, all'interno dell'auto parcheggiata nel box della sua abitazione a Roma, nel quartiere Parioli. Sul posto sono intervenuti gli agenti del commissariato Villa Glori e la polizia scientifica. La salma è stata affidata all'autorità giudiziaria.",
+      "context": "Falciai aveva guidato la banca senese dal 2016 al 2017, periodo cruciale per la sua storia. Prima era stato imprenditore nel settore delle telecomunicazioni e degli investimenti. La sua morte avviene in un contesto di forte attenzione mediatica sulla governance delle banche italiane.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/morto-alessandro-falciai-lex-presidente-mps-si-e-tolto-la-vita-nella-sua-casa-7b64abdc-2642-477d-93ce-7aa81f2a9034.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/28/1798412820265_rainewsdbfdcfdeac.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/articoli/2026/12/morto-alessandro-falciai-lex-presidente-mps-si-e-tolto-la-vita-nella-sua-casa-7b64abdc-2642-477d-93ce-7aa81f2a9034.html"
+      },
+      "quiz": [
+        {
+          "question": "Dove si è tolto la vita Alessandro Falciai?",
+          "options": [
+            "In un ospedale romano",
+            "In un ufficio della sua holding",
+            "Nel box della sua abitazione a Roma",
+            "Nella sede di Monte dei Paschi di Siena"
+          ],
+          "answer": 2,
+          "explanation": "Il suicidio è avvenuto all'interno dell'auto parcheggiata nel box della sua casa nel quartiere Parioli di Roma."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-28-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Re Carlo avverte dei pericoli dell'IA nel discorso di Natale",
+      "summary": "Il Re Carlo III ha tenuto il suo tradizionale discorso di Natale da Highgrove House, residenza privata nel Gloucestershire, rompendo con la tradizione di trasmettere da Buckingham Palace. Nel messaggio, il sovrano ha messo in guardia dai rischi delle tecnologie emergenti, in particolare dell'intelligenza artificiale. Ha sottolineato che, nonostante il potenziale rivoluzionario, queste innovazioni possono causare gravi danni se non guidate dalla saggezza umana. Il discorso ha invitato a non perdere di vista i valori fondamentali che distinguono l'essere umano dalle macchine.",
+      "context": "L'intervento si inserisce in un dibattito globale sulla governance dell'intelligenza artificiale. Il Re Carlo ha già affrontato questo tema in precedenti incontri con dirigenti del settore tecnologico. La scelta di parlare da una residenza privata e non ufficiale aggiunge un tono personale e intimo al messaggio, evidenziando l'urgenza di riflettere sull'impatto sociale della tecnologia in un momento di incertezza.",
+      "sources": [
+        {
+          "name": "7NEWS Australia",
+          "url": "https://7news.com.au/entertainment/royal-family/king-charles-warns-of-artificial-intelligence-dangers-in-historic-christmas-address-at-private-country-residence-c-23340941"
+        }
+      ],
+      "image": {
+        "url": "https://images.7news.com.au/publication/C-23340941/5b9d6fec332c4d950a64923f971100b75fd6ca27-16x9-x0y0w1280h720.png?imwidth=1200",
+        "credit": "7NEWS Australia",
+        "link": "https://7news.com.au/entertainment/royal-family/king-charles-warns-of-artificial-intelligence-dangers-in-historic-christmas-address-at-private-country-residence-c-23340941"
+      },
+      "quiz": [
+        {
+          "question": "Da quale luogo il Re Carlo ha trasmesso per la prima volta il suo discorso di Natale?",
+          "options": [
+            "Windsor Castle",
+            "Highgrove House",
+            "Buckingham Palace",
+            "Dumfries House"
+          ],
+          "answer": 1,
+          "explanation": "Il materiale specifica che si tratta della prima volta che il discorso viene trasmesso da Highgrove House, la sua residenza privata."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-28-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Tragedia a Yaoundé: 21 morti nella calca prima del concerto di Tiakola",
+      "summary": "Sabato notte a Yaoundé, la capitale del Camerun, una folla di fan si è accalcata davanti all’ingresso di uno stadio militare per assistere al concerto del rapper francese Tiakola. Il tentativo di passare attraverso pochi varchi ha provocato una calca che ha ucciso almeno 21 persone e ne ha ferite 31. Le autorità hanno avviato un’indagine e il concerto è stato annullato; Tiakola ha cancellato il resto del tour africano.",
+      "context": "L’incidente evidenzia i rischi di gestione della sicurezza nei grandi eventi in Africa, dove infrastrutture limitate e controlli dei biglietti possono generare situazioni pericolose; le autorità saranno sotto pressione per migliorare le norme.",
+      "sources": [
+        {
+          "name": "Associated Press News",
+          "url": "https://apnews.com/article/cameroon-stampede-french-rapper-tiakola-concert-killed-2f01f474e6097b44f3e03a3930d94324"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7266997dc9d4c31fa7ab0b23bcd0ddc1",
+        "credit": "The Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      },
+      "quiz": [
+        {
+          "question": "Quante persone sono morte nella calca avvenuta a Yaoundé prima del concerto di Tiakola?",
+          "options": [
+            "21",
+            "31",
+            "45",
+            "11"
+          ],
+          "answer": 0,
+          "explanation": "Le autorità hanno confermato almeno 21 morti."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-28-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Bloccare una singola proteina potenzia il sistema immunitario contro il cancro",
+      "summary": "Ricercatori internazionali hanno scoperto che bloccare la proteina Ant2 modifica il metabolismo energetico delle cellule immunitarie T, trasformandole in lottatrici più forti contro i tumori. Lo studio mostra che questa riprogrammazione aumenta la loro attività, resistenza e capacità di distruggere le cellule tumorali, aprendo la strada a nuove terapie oncologiche basate anche sull'uso di farmaci.",
+      "context": "Modificare il metabolismo delle cellule immunitarie rappresenta una frontiera promettente nell'immunoterapia oncologica. Superare la resistenza dei tumori potenziando le difese naturali del corpo potrebbe portare a trattamenti più efficaci e mirati contro diverse forme di cancro.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm"
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/car-t-cell-therapy-attacking-cancer-cell.webp",
+        "credit": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm"
+      },
+      "quiz": [
+        {
+          "question": "Quale proteina è stata bloccata per potenziare le cellule T contro il cancro?",
+          "options": [
+            "Ant2",
+            "Glucosio",
+            "Insulina",
+            "Epatocita"
+          ],
+          "answer": 0,
+          "explanation": "Lo studio ha dimostrato che disattivare la proteina Ant2 modifica la produzione di energia delle cellule immunitarie, rendendole più efficaci contro i tumori."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-28-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Trump avverte: limitare l'export di chip puo portare a una nuova crisi globale",
+      "summary": "Nei giorni scorsi, il presidente degli Stati Uniti Donald Trump ha criticato duramente la legge sui controlli all'esportazione di semiconduttori, definendola pericolosa per la sicurezza nazionale e sostenendo che rischi di innescare un conflitto con la Cina. Trump ha annunciato che non firmerà il provvedimento pur lasciandolo procedere, sostenendo che i dazi e le fabbriche in costruzione sul territorio americano siano gia sufficienti per proteggere la produzione nazionale.",
+      "context": "La produzione e il controllo dei semiconduttori rappresentano il terreno di scontro centrale nella tecnologia globale. Le restrizioni commerciali rischiano di framollare le catene di fornitura mondiali e spingono la Cina verso l'indipendenza produttiva, modificando i rapporti di forza geopolitici.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/28/news/trump_chip_cina_terza_guerra_mondiale-425829565/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/28/051820786-cdfa8bdb-7b8e-4cbd-8342-4c9938c1969b.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/trump_chip_cina_terza_guerra_mondiale-425829565/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Quale posizione ha espresso Donald Trump sulla nuova legge per i controlli all'esportazione di chip?",
+          "options": [
+            "L'ha definita sbagliata e pericolosa, rifiutandosi di firmarla pur lasciandola procedere",
+            "L'ha firmata subito per potenziare l'industria americana",
+            "Ha chiesto di raddoppiare immediatamente i dazi sui semiconduttori",
+            "Ha proposto di cedere la produzione di chip alla Cina"
+          ],
+          "answer": 0,
+          "explanation": "Trump ha definito la legge sbagliata e pericolosa per la sicurezza nazionale, annunciando che non la firmerà ma consentendole di procedere."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-28-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Nintendo annuncia l'uscita del film live-action di The Legend of Zelda nel 2027",
+      "summary": "Nintendo ha annunciato che il film live-action di The Legend of Zelda uscirà nelle sale cinematografiche italiane il 29 aprile 2027. Diretto da Wes Ball e prodotto in collaborazione con Sony Pictures, il film vedrà Benjamin Evan Ainsworth e Bo Bragason nei ruoli dei protagonisti. Il primo trailer, diffuso nei giorni scorsi, mostra una trama incentrata sulla Triforza e una sorprendente alleanza tra i protagonisti e Ganondorf.",
+      "context": "Dopo il successo dei film d'animazione dedicati a Super Mario, Nintendo espande ulteriormente la sua presenza nel cinema con produzioni in live-action. Questo adattamento rappresenta un banco di prova cruciale per portare una delle sue proprietà intellettuali più storiche sul grande schermo.",
+      "sources": [
+        {
+          "name": "Libero",
+          "url": "https://www.libero.it/tecnologia/the-legend-of-zelda-film-live-action-cosa-sappiamo-trama-cast-uscita-130600"
+        }
+      ],
+      "image": {
+        "url": "https://wips.plug.it/cips/tecnologia/cms/2026/12/the-legend-zelda.jpg",
+        "credit": "Libero",
+        "link": "https://www.libero.it/tecnologia/the-legend-of-zelda-film-live-action-cosa-sappiamo-trama-cast-uscita-130600"
+      },
+      "quiz": [
+        {
+          "question": "Quando uscirà nelle sale cinematografiche italiane il film live-action di The Legend of Zelda?",
+          "options": [
+            "Nel corso del 2025",
+            "Nel novembre 2023",
+            "Il 22 dicembre 2026",
+            "Il 29 aprile 2027"
+          ],
+          "answer": 3,
+          "explanation": "Il film arriverà nei cinema italiani il 29 aprile 2027, con un giorno di anticipo rispetto all'uscita negli Stati Uniti."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-28-6"
+    },
+    {
+      "category": "storia",
+      "tag": "28 dicembre 2005",
+      "title": "Messo in orbita il primo satellite del sistema Galileo",
+      "summary": "Il 28 dicembre 2005 è stato lanciato dal Cosmodromo di Bajkonur, in Kazakistan, il primo satellite di prova del sistema di posizionamento europeo Galileo. Il satellite, denominato GIOVE-A, ha segnato l'avvio pratico della costellazione satellitare civile sviluppata dall'Unione europea e dall'Agenzia Spaziale Europea.",
+      "context": "Galileo ha rotto il monopolio statunitense del sistema GPS per la navigazione satellitare, offrendo un servizio civile indipendente e ad alta precisione. Ha garantito all'Europa autonomia tecnologica e ritorni economici industriali.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Sistema_di_posizionamento_Galileo"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg/1280px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il nome del primo satellite di prova lanciato per il sistema Galileo?",
+          "options": [
+            "NAVSTAR",
+            "GLONASS",
+            "GIOVE-A",
+            "GSTB-B"
+          ],
+          "answer": 2,
+          "explanation": "Il primo satellite di prova del programma Galileo è stato il GSTB-V2/A, ribattezzato GIOVE-A."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-28-7"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Kęstutis",
+      "title": "L'ultimo fuoco pagano della Lituania",
+      "summary": "Nel quattordicesimo secolo, Kęstutis resse il Granducato di Lituania e difese strenuamente il proprio territorio dalle crociate occidentali, morendo a ottant'anni nelle prigioni del castello di Krėva in seguito a una guerra civile. Dopo la sua morte, le sue spoglie furono cremate nel corso di una sontuosa cerimonia pagana. Fu l'ultimo rito funebre di questo tipo nella storia lituana, prima della conversione ufficiale al cristianesimo dei successori.",
+      "context": "Nel tardo Medioevo, la Lituania rappresentava l'ultimo baluardo pagano in un'Europa ormai cristianizzata. I sovrani lituani riuscirono a resistere per decenni alle pressioni dei Cavalieri teutonici alternando la forza militare a finte promesse di conversione, una strategia che permise al regno di espandersi notevolmente prima dell'inevitabile conversione definitiva.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/K%C4%99stutis"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kiejstut._%D0%9A%D0%B5%D0%B9%D1%81%D1%82%D1%83%D1%82_%281841%29.jpg/1280px-Kiejstut._%D0%9A%D0%B5%D0%B9%D1%81%D1%82%D1%83%D1%82_%281841%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Kiejstut._%D0%9A%D0%B5%D0%B9%D1%81%D1%82%D1%83%D1%82_(1841).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale particolare evento caratterizzò i funerali di Kęstutis nel 1382?",
+          "options": [
+            "Furono i primi funerali cristiani celebrati in Lituania",
+            "La sua salma fu cremata nel corso dell'ultima cerimonia pagana della storia lituana",
+            "La cerimonia fu organizzata dai Cavalieri teutonici",
+            "Il suo corpo fu sepolto in segreto per evitare la guerra civile"
+          ],
+          "answer": 1,
+          "explanation": "Le spoglie di Kęstutis furono cremate con una sontuosa cerimonia pagana, l'ultima registrata nella storia della Lituania prima della conversione dei sovrani successivi."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-28-8"
+    }
+  ]
+}
