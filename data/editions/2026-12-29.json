@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:34:30.117Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Gli Stati Uniti bombardano L'Avana",
+      "summary": "Il 28 dicembre 2026, gli Stati Uniti hanno lanciato un attacco aereo di precisione contro L'Avana, Cuba. Il presidente Donald Trump ha dichiarato di aver ordinato l'operazione per distruggere una struttura militare e un cantiere navale utilizzati per produrre droni d'attacco. Secondo il segretario alla difesa Pete Hegseth, i bombardamenti sono stati condotti da caccia F-35 in risposta alla produzione segreta di armature da parte di Cuba. L'amministrazione Usa ha definito l'azione un successo, affermando che tutte le armi offensive sono state eliminate.",
+      "context": "L'attacco si inserisce in un contesto di forti tensioni tra Washington e L'Avana, aggravate da un anno di blocco petrolifero e sanzioni economiche che hanno causato una grave crisi in Cuba. L'operazione segue la recente cattura del presidente venezuelano e riflette la strategia aggressiva dell'amministrazione Trump, che minaccia ulteriori interventi militari se Cuba non cesserà le attività considerate una minaccia per la sicurezza nazionale americana.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html"
+        },
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/opinione/simon-tisdall/2026/12/29/azzardo-washington-avana"
+        },
+        {
+          "name": "Internazionale",
+          "url": "https://www.internazionale.it/notizie/2026/12/28/stati-uniti-colpito-cuba"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/42cf8539b7046cccfcae7a535adf6fbe.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual era la motivazione ufficiale dichiarata dagli Stati Uniti per l'attacco a Cuba?",
+          "options": [
+            "Colpire le riserve di valuta estera cubana",
+            "Distruggere una struttura che produceva droni d'attacco",
+            "Invasione terrestre per rovesciare il governo",
+            "Ripristinare le forniture di petrolio"
+          ],
+          "answer": 1,
+          "explanation": "Trump e Hegseth hanno specificato che l'obiettivo era eliminare il programma di droni e missili offensivi prodotti in segreto a L'Avana."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-29-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Dibattito sulla manovra economica in Parlamento",
+      "summary": "Il governo ha posto la questione di fiducia sulla manovra in Senato, con le dichiarazioni di voto in diretta e la chiamata nominale dei senatori. Dopo l'approvazione in Camera il 22 dicembre, il Senato, semi vuoto, affronta l'ultima legge di bilancio della legislatura. Il centrodestra difende le misure per famiglie e imprese, mentre il centrosinistra propone 18 emendamenti unitari, ma il testo resta già blindato.",
+      "context": "La votazione finale chiuderà la legge di bilancio, l'ultima di questo governo, influenzando famiglie, imprese e la lotta all'inflazione. Tenere d'occhio l'esito del voto di fiducia e le eventuali modifiche proposte.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
+        },
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzJva1V6U09VOHlyME9fWmVoZzN0QUE2cTBlWjZiejJtcVBUdnRWNE5yVU5kb21oaTRjNzZNOVpKY1dhUUFodlJCOXFnaHU5d1V1UHFmazhWdlY0XzgybVVxOVB2RFA4MGYwc3k5X1Eydmp3MHpPMjBPbXd1VFpDRDZzSHBQeXlYNW5Wck03ZDJFeW5EVVdIanJqNkNxMWRfUHI4LUFuX2VuNUdkNWtpZTJIWV9Iek5zOGx1eWh3UDZTYVRUeGluZ1lKODJhSlFwcmI5bnpmdUxfNTDSAeABQVVfeXFMTVZMa1NyOXJhUXJhazFPUUlidUdyelJ0MThyU3E4WElHTFZxUG9JSlFIWkE4dXJhUXpaUWlvclhpTUdLX3RxSFYzTzZzSXVacmQ2b04xMkVlczRJLXd2WXQtQU1razRMMkxuYUF5XzlSZXUtaEVtZVl6a1F3VnppZHV4Mi1Pc1V0SVVYYWl0MjRvdmZiNS1uRy1RVU1rZFc0Z1Zjbi01R1NwZjhRaVliLWZ5MGFuZUVSMDV1MTY5X2NPOTlST2o5R1NiSXhhR3MtMno4c0VMNlR3Sm1GejZtcDM?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/f4ff3e346944abdc14c508b3cd99b32e.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'esito previsto del dibattito sulla manovra in Senato?",
+          "options": [
+            "Approvazione di modifiche sostanziali al testo",
+            "Voto di sfiducia al governo",
+            "Rinvio della discussione al prossimo anno",
+            "Voto di fiducia per approvare la legge di bilancio"
+          ],
+          "answer": 3,
+          "explanation": "Il governo ha posto la questione di fiducia; il voto di fiducia chiuderà la legge di bilancio."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-29-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Apple Watch Series 12 in sconto record",
+      "summary": "Amazon, Best Buy e Target stanno vendendo l'Apple Watch Series 12 con uno sconto di 100 dollari, il prezzo più basso mai registrato. La versione da 42 millimetri costa 299 dollari, mentre quella da 46 millimetri è a 349 dollari. L'offerta è attiva in vista del nuovo anno e riguarda il modello con connettività GPS.",
+      "context": "Si tratta del prezzo più vantaggioso per questo modello fin dal suo lancio. L'occasione è utile per chi cerca di migliorare il monitoraggio della salute, dato che l'orologio offre nuove funzioni di analisi del sonno, della pressione e della prontezza fisica.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+      },
+      "quiz": [
+        {
+          "question": "Qual è il prezzo attuale dell'Apple Watch Series 12 da 42 millimetri?",
+          "options": [
+            "299 dollari",
+            "349 dollari",
+            "399 dollari",
+            "199 dollari"
+          ],
+          "answer": 0,
+          "explanation": "Il testo indica che la versione da 42 millimetri è in vendita a 299 dollari, con uno sconto di 100 dollari sul prezzo originale."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-29-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Frank Ocean pubblica un nuovo brano su Instagram",
+      "summary": "Il 27 dicembre 2026, Frank Ocean ha pubblicato un brano inedito di circa sei minuti sul suo account Instagram. Il pezzo, senza titolo ufficiale, è un arrangiamento acustico con chitarra e pianoforte che include un'introduzione parlata dell'attrice Taylor Russell. La canzone affronta temi di solitudine e incertezza durante le festività. Non è disponibile sulle piattaforme di streaming principali.",
+      "context": "Si tratta del primo brano completo rilasciato dall'artista dopo oltre sei anni, segnando un ritorno inaspettato dopo l'album Blonde del 2016. La mossa conferma il suo approccio non convenzionale alla distribuzione musicale, bypassando i canali tradizionali per comunicare direttamente con i fan.",
+      "sources": [
+        {
+          "name": "HipHopWired",
+          "url": "https://hiphopwired.com/3072267/frank-ocean-new-song-reactions/"
+        },
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/frank-ocean-new-song-taylor-russell/"
+        }
+      ],
+      "image": {
+        "url": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17984812837453.jpg?quality=80&strip=all&w=1024&crop=0,0,100,683px",
+        "credit": "HipHopWired",
+        "link": "https://hiphopwired.com/3072267/frank-ocean-new-song-reactions/"
+      },
+      "quiz": [
+        {
+          "question": "Dove è stato pubblicato il nuovo brano di Frank Ocean?",
+          "options": [
+            "Su Spotify e Apple Music",
+            "Su una radio tradizionale",
+            "Sul suo account Instagram",
+            "Su YouTube"
+          ],
+          "answer": 2,
+          "explanation": "Il testo specifica che la canzone è stata caricata direttamente sul suo profilo Instagram e non è ancora disponibile sulle piattaforme di streaming principali."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-29-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Scoperto un anello radio misterioso nella Via Lattea",
+      "summary": "Un team internazionale guidato dall’Istituto nazionale di astrofisica ha identificato, nella costellazione della Vela, un anello quasi perfetto visibile solo alle onde radio, denominato G266.18−1.15. Le osservazioni con i radiotelescopi MeerKat e Askap, integrate a dati ottici, infrarossi e X, mostrano che l’anello non è legato al resto di supernova Vela Jr, ma probabilmente è un odd radio circle il cui centro nasconde una galassia molto distante con un nucleo attivo fortemente oscurato.",
+      "context": "La scoperta aggiunge un nuovo elemento al ristretto gruppo di anelli radio anomali noti, dimostrando che strutture extragalattiche possono essere nascoste dietro oggetti della Via Lattea e guidando future ricerche con MeerKat e Askap.",
+      "sources": [
+        {
+          "name": "INAF Media",
+          "url": "https://www.media.inaf.it/2026/12/28/misterioso-anello-cosmico-nascosto-nella-via-lattea/"
+        }
+      ],
+      "image": {
+        "url": "https://www.media.inaf.it/wp-content/uploads/2026/12/Fig-1-scaled-1.jpg",
+        "credit": "INAF Media",
+        "link": "https://www.media.inaf.it/2026/12/28/misterioso-anello-cosmico-nascosto-nella-via-lattea/"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'interpretazione più accettata dell'anello radio G266.18−1.15?",
+          "options": [
+            "Una nebulosa planetaria",
+            "Una struttura di gas di una supernova locale",
+            "Una nube di polvere in primo piano",
+            "Un odd radio circle con al centro una galassia attiva distante"
+          ],
+          "answer": 3,
+          "explanation": "Le analisi hanno escluso l'associazione con la supernova Vela Jr e indicano la presenza di un nucleo galattico attivo al centro, tipico degli odd radio circle."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-29-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Borsa di Tokyo in rialzo: tecnologia in ripresa e yen debole spingono l’indice",
+      "summary": "La Borsa di Tokyo ha iniziato la seduta in positivo, con il Nikkei 225 in rialzo dello 0,77% a 60.406,61 punti. L’aumento è stato sostenuto dalla debolezza dello yen rispetto al dollaro e all’euro e dal rinnovato interesse per le azioni dei semiconduttori, dopo il calo della giornata precedente. L’attacco militare statunitense contro Cuba ha invece alimentato cautela, mantenendo i volumi di scambio bassi.",
+      "context": "Il rialzo del Nikkei indica una ripresa del settore tecnologico giapponese e la pressione di uno yen debole, fattori chiave per gli investitori globali. Da monitorare l’evoluzione dei rischi geopolitici e la volatilità di fine anno.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/24/511ff0a6c5c3d0aa86cb33a61a0f4499.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale elemento è stato indicato come principale motore del rialzo del Nikkei all’apertura della seduta?",
+          "options": [
+            "Volumi di scambio ridotti",
+            "Attacco militare statunitense contro Cuba",
+            "Debolezza dello yen",
+            "Recupero del settore tecnologico"
+          ],
+          "answer": 2,
+          "explanation": "L’articolo evidenzia che la debolezza dello yen ha sostenuto l’aumento dell’indice."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-29-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Bentornati al Sud domina il box office di Natale",
+      "summary": "Nel weekend di Natale 2026, la commedia Bentornati al Sud, diretta da Luca Miniero con Claudio Bisio e Alessandro Siani, si aggiudica la prima posizione del box office italiano. Il film ha incassato 7,7 milioni di euro e raccolto quasi un milione di spettatori in tre giorni di programmazione, superando i blockbuster internazionali come Avengers: Doomsday e Dune - Parte tre.",
+      "context": "Il successo conferma la forte attrattiva delle commedie italiane durante le festività natalizie. Il film è il terzo capitolo della saga iniziata con Benvenuti al Sud nel 2010, segnando un ritorno a distanza di sedici anni per i protagonisti.",
+      "sources": [
+        {
+          "name": "TV Sorrisi e Canzoni",
+          "url": "https://www.sorrisi.com/cinema/migliori-film/box-office-italia-e-bentornati-al-sud-il-film-del-natale-2026/"
+        },
+        {
+          "name": "Sky TG24",
+          "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/28/bentornati-al-sud-film-incassi"
+        },
+        {
+          "name": "Canale Dieci on MSN",
+          "url": "https://www.msn.com/it-it/intrattenimento/cinema/che-film-vedere-da-bentornati-al-sud-a-rocky-sono-io-nei-giorni-di-massimo-afflusso-al-cinema-da-santo-stefano-al-6-gennaio/ar-AA2kn5Y0"
+        }
+      ],
+      "image": {
+        "url": "https://www.sorrisi.com/wp-content/uploads/2026/12/Bentornati-al-Sud-Medusa-BAS-02693.jpg",
+        "credit": "TV Sorrisi e Canzoni",
+        "link": "https://www.sorrisi.com/cinema/migliori-film/box-office-italia-e-bentornati-al-sud-il-film-del-natale-2026/"
+      },
+      "quiz": [
+        {
+          "question": "Quale film ha incassato di più in Italia nel weekend di Natale 2026?",
+          "options": [
+            "Bentornati al Sud",
+            "Jumanji: Open World",
+            "Avengers: Doomsday",
+            "Dune - Parte tre"
+          ],
+          "answer": 0,
+          "explanation": "Bentornati al Sud ha incassato 7,7 milioni di euro, posizionandosi al primo posto, seguito da Avengers: Doomsday con 4,4 milioni."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-29-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Mbappé vince il Globe Soccer Award 2026",
+      "summary": "Durante la cerimonia dei Globe Soccer Awards a Dubai, Kylian Mbappé è stato premiato come miglior giocatore del 2026. L'attaccante del Real Madrid ha ricevuto il riconoscimento da Cristiano Ronaldo, a sua volta insignito del titolo di miglior giocatore di sempre. L'evento ha visto anche la premiazione di Lamine Yamal come migliore della stagione e una serie di riconoscimenti al Paris Saint-Germain.",
+      "context": "I Globe Soccer Awards sono riconoscimenti calcistici assegnati annualmente a Dubai, che spesso anticipano o accompagnano le valutazioni di fine anno sui protagonisti del calcio internazionale, offrendo una vetrina globale per giocatori e club.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/ansa-a-mbappe-il-globe-soccer-award-2026-cr7-il-migliore-di-sempre_5584ea24-e88d-472b-8d1c-0aaa9c1f7a2f.html"
+        },
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2024/5/30/30cddd5b6ff30a522bd9f0f64baa70c4.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/ansa-a-mbappe-il-globe-soccer-award-2026-cr7-il-migliore-di-sempre_5584ea24-e88d-472b-8d1c-0aaa9c1f7a2f.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha premiato Kylian Mbappé come miglior giocatore del 2026 a Dubai?",
+          "options": [
+            "Luis Enrique",
+            "Cristiano Ronaldo",
+            "Lamine Yamal",
+            "Nasser Al-Khelaifi"
+          ],
+          "answer": 1,
+          "explanation": "Kylian Mbappé ha ricevuto il premio come miglior giocatore 2026 dalle mani di Cristiano Ronaldo."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-29-7"
+    },
+    {
+      "category": "storia",
+      "tag": "29 dicembre 1890",
+      "title": "Il massacro di Wounded Knee",
+      "summary": "Il 29 dicembre 1890, nella valle del torrente Wounded Knee in Sud Dakota, i soldati dell'esercito statunitense massacrarono circa trecento uomini, donne e bambini della Grande Nazione Sioux. I nativi, appartenenti al gruppo dei Miniconjou e guidati da Piede Grosso, erano stati intercettati e circondati dalla cavalleria mentre si spostavano in cerca di protezione. Durante le operazioni di disarmo, un colpo partito accidentalmente scatenò la reazione indiscriminata delle mitragliatrici.",
+      "context": "L'episodio è storicamente considerato l'ultimo grande scontro armato tra i nativi americani e il governo degli Stati Uniti, segnando la fine della resistenza armata indigena e l'epilogo delle guerre indiane. Ha lasciato un'eredità di profondo trauma culturale e richieste di giustizia rimaste aperte.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Massacro_di_Wounded_Knee"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/DeadBigfoot.jpg/1280px-DeadBigfoot.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:DeadBigfoot.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha scatenato la sparatoria a Wounded Knee nel 1890?",
+          "options": [
+            "Un fallito tentativo di fuga notturna dall'accampamento",
+            "Il rifiuto della tribù di consegnare il capo Piede Grosso",
+            "Un colpo partito per errore durante il disarmo di un nativo",
+            "Un attacco preventivo dei nativi contro la cavalleria"
+          ],
+          "answer": 2,
+          "explanation": "La strage ebbe inizio quando partì un colpo isolato mentre i soldati stavano disarmando un giovane nativo."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-29-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Castra Albana",
+      "title": "Il maxi aumento di stipendio per placare la legione",
+      "summary": "Nel terzo secolo, l'imperatore Caracalla si recò di persona nei Castra Albana per affrontare la rivolta dei legionari, furiosi per l'assassinio del fratello co-imperatore Geta. Per evitare la ribellione e ottenere la loro fedeltà, Caracalla dovette promettere un aumento di stipendio del cinquanta per cento e fece costruire imponenti terme.",
+      "context": "I Castra Albana erano un grande accampamento fortificato vicino a Roma, creato dall'imperatore Settimio Severo per ospitare una legione fedele dopo aver sciolto la guardia pretoriana. La gestione dell'esercito e il controllo del consenso erano fondamentali per la sopravvivenza degli imperatori romani.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Castra_Albana"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Porta_Pretoria_Albano.jpg/1280px-Porta_Pretoria_Albano.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Porta_Pretoria_Albano.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Perché i legionari dei Castra Albana si erano ribellati contro Caracalla?",
+          "options": [
+            "Perché aveva assassinato il fratello co-imperatore Geta",
+            "Perché aveva tagliato il salario del cinquanta per cento",
+            "Perché voleva trasferire la legione in Turchia",
+            "Perché aveva aumentato le tasse locali"
+          ],
+          "answer": 0,
+          "explanation": "La legione si rifiutò di accettare Caracalla come unico imperatore dopo l'assassinio del fratello Gates, a cui i soldati avevano giurato fedeltà."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-29-9"
+    }
+  ]
+}
