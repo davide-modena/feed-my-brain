@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:07:50.065Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Netanyahu barricato e aumento vittime infantili a Gaza",
+      "summary": "Il primo ministro israeliano Benjamin Netanyahu è rimasto barricato nella sua residenza mentre le ostilità continuano a Gaza. Dal lancio della tregua sono stati uccisi 387 bambini, su un totale di 22 000 minori morti da quando è iniziato il conflitto, con 75 000 vittime complessive nella Striscia. Le autorità israeliane hanno limitato gli spostamenti e le comunicazioni, mentre la comunità internazionale osserva l’aumento delle vittime civili.",
+      "context": "L’aumento delle vittime tra i bambini accentua la crisi umanitaria a Gaza e mette pressione su Netanyahu, già sotto assedio interno, per trovare una soluzione al conflitto.",
+      "sources": [
+        {
+          "name": "Rai News",
+          "url": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-netanyahu-barricato-nella-residenza-del-premier-gaza-387-bambini-uccisi-dopo-inizio-tregua-2026-uccisi-4-palestinesi-al-giorno-6cbf4150-e5cd-490d-9759-f61dfdf7d468.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/30/1798589406108_AFPEKTNQvHighResPalestinianIsraelConflictGazaWeather.jpg",
+        "credit": "Rai News",
+        "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-netanyahu-barricato-nella-residenza-del-premier-gaza-387-bambini-uccisi-dopo-inizio-tregua-2026-uccisi-4-palestinesi-al-giorno-6cbf4150-e5cd-490d-9759-f61dfdf7d468.html"
+      },
+      "quiz": [
+        {
+          "question": "Quante vittime tra i bambini sono state registrate a Gaza dall'inizio della tregua?",
+          "options": [
+            "75 000",
+            "387",
+            "1 200",
+            "22 000"
+          ],
+          "answer": 1,
+          "explanation": "Il riassunto indica che sono stati uccisi 387 bambini da quando è iniziata la tregua."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-30-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Scandalo spionaggio: Ranucci accusa Salvini di aver commissionato una sorveglianza",
+      "summary": "Il magistrato Alessandro Ranucci ha riferito ai pubblici ministeri che, secondo quanto gli ha detto l’imprenditore Luca Lavitola, Matteo Salvini avrebbe incaricato una società di sorvegliare le sue attività. Il ministro ha invitato Ranucci a sporgere denuncia. Lavitola è già indagato per estorsione.",
+      "context": "La notizia suggerisce un possibile abuso di potere politico per ottenere informazioni riservate, sollevando interrogativi sulla trasparenza delle istituzioni e sulla gestione delle indagini penali in Italia.",
+      "sources": [
+        {
+          "name": "Google News Italia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXdZaXZWOG55QjNlbVFyTFE5RkJDbXBBalF2TVFXUkxJVkJWT0NvamdiOTI2anZvcWdRMVdoRXVVMXdSYVF5MmMzc1F4d1l5Rzd2TzJTYXNmNVZNZThSaWRLTm5xTGQ1MFN5eWU0ZHdjclo3WkhvalpRSUFsa0ZhTlBsUEMyQ3pUcUZ2WFItdmtJTndia1dmOUctS1BSQ2pMSGdSY1ZxazdnZzh3cktjemlIMXJybklOZHJ2MWlQSW1TZmY2eVZn?oc=5"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matteo_Salvini_in_2026_%28cropped%29.jpg/1280px-Matteo_Salvini_in_2026_%28cropped%29.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Matteo_Salvini_in_2026_(cropped).jpg"
+      },
+      "quiz": [
+        {
+          "question": "Chi avrebbe, secondo Ranucci, commissionato la sorveglianza?",
+          "options": [
+            "Matteo Salvini",
+            "Luca Lavitola",
+            "Un giudice",
+            "Il ministro"
+          ],
+          "answer": 0,
+          "explanation": "Ranucci ha dichiarato che Salvini ha incaricato una società per spiare le sue attività."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-30-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Il capo dell'intelligenza artificiale di Microsoft avverte sui rischi di perdita di controllo entro il 2027",
+      "summary": "Il responsabile dell'intelligenza artificiale di Microsoft, Mustafa Suleyman, ha dichiarato in un saggio pubblicato online che i sistemi di intelligenza artificiale supereranno le capacita umane entro la fine del 2027. Suleyman ha avvertito che i laboratori di ricerca affronteranno forti pressioni per rimuovere gli umani dallo sviluppo, rischiando una perdita di controllo autonoma, e ha chiesto regole piu rigide e rallentamenti coordinati.",
+      "context": "Le previsioni evidenziano il dibattito crescente sulla sicurezza dei sistemi avanzati e sulla necessita di una regolamentazione internazionale. La possibilita di uno sviluppo incontrollato solleva preoccupazioni per la stabilita economica e la sicurezza delle infrastrutture critiche.",
+      "sources": [
+        {
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/microsoft-ai-chief-warns-of-alien-intelligence-by-end-of-2027-12894069"
+        }
+      ],
+      "image": {
+        "url": "https://assets.newsweek.com/wp-content/uploads/2026/12/Microsoft-AI-CEO-Mustafa-Suleyman.jpg?w=1200&crop=1",
+        "credit": "Newsweek",
+        "link": "https://www.newsweek.com/microsoft-ai-chief-warns-of-alien-intelligence-by-end-of-2027-12894069"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha previsto il capo dell'intelligenza artificiale di Microsoft per la fine del 2027?",
+          "options": [
+            "Che la tecnologia sara usata solo nel settore medico",
+            "Che i computer smetteranno di consumare energia",
+            "Che l'intelligenza artificiale sara vietata in tutto il mondo",
+            "Che i sistemi supereranno le capacita umane"
+          ],
+          "answer": 3,
+          "explanation": "Mustafa Suleyman ha scritto che l'intelligenza artificiale sara piu capace di qualsiasi umano entro la fine del 2027."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-30-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Lil Wayne ricevera la prima stella sulla Hollywood Walk of Fame del 2027",
+      "summary": "Il rapper statunitense Lil Wayne ricevera la prima stella sulla Hollywood Walk of Fame del 2027. La cerimonia e fissata per meta gennaio a Los Angeles, dove l'artista otterra il riconoscimento numero 2867 per il suo impatto duraturo sulla cultura hip-hop. L'evento sara trasmesso in diretta streaming sul sito ufficiale del celebre marciapiede di Hollywood.",
+      "context": "La Hollywood Walk of Fame celebra le figure di spicco dell'industria dello spettacolo dal 1960. Ricevere una stella rappresenta un importante riconoscimento pubblico della carriera e dell'influenza culturale di un artista nei vari settori dell'intrattenimento.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/"
+        },
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/lil-wayne-walk-of-fame-first-star-2027/"
+        }
+      ],
+      "image": {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/07/2286766873-e1784903753770.jpg?w=1024",
+        "credit": "Billboard",
+        "link": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/"
+      },
+      "quiz": [
+        {
+          "question": "Quale riconoscimento otterra Lil Wayne nel gennaio del 2027?",
+          "options": [
+            "La prima stella sulla Hollywood Walk of Fame del nuovo anno",
+            "Un premio alla carriera ai Grammy Awards",
+            "La cittadinanza onoraria di Los Angeles",
+            "Il premio come miglior artista hip-hop dell'anno"
+          ],
+          "answer": 0,
+          "explanation": "Lil Wayne sara il primo artista del 2027 a ricevere una stella sulla Hollywood Walk of Fame."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-30-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Scoperta una debolezza nascosta nei tumori al seno resistenti ai farmaci",
+      "summary": "Ricercatori del Centro Oncologico MD Anderson dell'Università del Texas hanno scoperto che alcuni tumori al seno resistenti ai trattamenti attivano un meccanismo di crescita alternativo basato sulla proteina FRA1. Questa proteina permette alle cellule tumorali di aggirare i farmaci, ma crea al contempo una vulnerabilità. Negli esperimenti di laboratorio, i farmaci inibitori di ERK hanno interrotto questo meccanismo, rallentato la crescita del tumore e prolungato la sopravvivenza.",
+      "context": "Molti tumori al seno sviluppano resistenza alle terapie standard basate sugli inibitori degli ormoni e di specifici enzimi cellulari. Individuare nuove vulnerabilità molecolari è essenziale per sviluppare trattamenti mirati per i pazienti che non rispondono più alle cure tradizionali.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
+        "credit": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+      },
+      "quiz": [
+        {
+          "question": "Quale proteina rende i tumori al seno resistenti vulnerabili agli inibitori di ERK?",
+          "options": [
+            "FRA1",
+            "HER2",
+            "Estrogeno",
+            "CDK4"
+          ],
+          "answer": 0,
+          "explanation": "La ricerca ha dimostrato che i tumori resistenti diventano dipendenti dalla proteina FRA1, la cui attivazione crea una vulnerabilità sfruttabile con i farmaci inibitori di ERK."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-30-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Record di rimborsi fiscali 2026: 27 miliardi erogati",
+      "summary": "Nel 2026 l'Agenzia delle Entrate ha erogato quasi 27 miliardi di euro di rimborsi fiscali, superando di circa 700 milioni la cifra del 2025. Sono stati effettuati più di 4,3 milioni di pagamenti, di cui oltre 5,1 miliardi riguardano imposte dirette (circa 4 miliardi di Irpef alle famiglie e 1,1 miliardi di Ires alle imprese). I rimborsi IVA ammontano a 21,6 miliardi, con ulteriori 171 milioni da altre imposte.",
+      "context": "Il dato record mostra una forte restituzione di liquidità a famiglie e imprese, potenzialmente favorevole a consumi e investimenti. Segna il più alto livello mai registrato di rimborsi fiscali in Italia.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/30/news/rimborsi_fiscali_27_miliardi_2027-425835499/?rss"
+        },
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/ag.entrate-nel-2026-record-rimborsi-fiscali-erogati-27-miliardi_7eccd5d0-3c78-4a0c-868d-0787c0dd578a.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/30/123336267-cf8d754d-8431-4903-93fc-85f8e7cf4d5b.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/2026/12/30/news/rimborsi_fiscali_27_miliardi_2027-425835499/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'importo totale dei rimborsi fiscali erogati nel 2026?",
+          "options": [
+            "circa 26,3 miliardi di euro",
+            "circa 24 miliardi di euro",
+            "circa 27 miliardi di euro",
+            "circa 30 miliardi di euro"
+          ],
+          "answer": 2,
+          "explanation": "L'articolo indica che nel 2026 sono stati erogati circa 27 miliardi di euro di rimborsi fiscali."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-30-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Werwulf di Robert Eggers in sala dal 1° gennaio",
+      "summary": "Il regista Robert Eggers ha annunciato che il suo nuovo film horror, Werwulf, arriverà nelle sale il primo gennaio. Ambientato nell’Inghilterra rurale dei primi anni del XIV secolo, il film segue un uomo trasformato in licantropo dopo un patto col diavolo. Il cast comprende Aaron Taylor‑Johnson, Willem Dafoe e Lily‑Rose Depp. La fotografia, curata da Jarin Blaschke, è plumbea e ruvida, grazie a una post‑produzione ortocromatica. Universal distribuirà il film.",
+      "context": "Werwulf segna l’ennesimo passo di Eggers verso l’horror più cupo, combinando folklore medievale e una fotografia distintiva. Il film potrà influenzare la stagione horror del 2027 e il modo in cui i periodi storici vengono rappresentati.",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/28/news/robert_eggers_aaron_taylor_johnson_werwulf-425830495/"
+        },
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/28/131907339-5d8983d4-1da6-4845-897c-99632ae61a57.jpg",
+        "credit": "la Repubblica",
+        "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/28/news/robert_eggers_aaron_taylor_johnson_werwulf-425830495/"
+      },
+      "quiz": [
+        {
+          "question": "In quale data uscirà nelle sale il film Werwulf?",
+          "options": [
+            "1 gennaio",
+            "15 gennaio",
+            "30 dicembre",
+            "1 febbraio"
+          ],
+          "answer": 0,
+          "explanation": "Il comunicato indica il primo gennaio come data di distribuzione."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-30-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Mikaela Shiffrin vince lo slalom in Austria e ottiene il 111esimo successo",
+      "summary": "La sciatrice statunitense Mikaela Shiffrin ha vinto lo slalom speciale in Austria, conquistando la sua centoundicesima vittoria in Coppa del Mondo. Shiffrin ha preceduto la connazionale Paula Moltzan, seconda, e la croata Zrinka Ljutic, terza, rimontando dopo il secondo posto della prima manche. La gara si è disputata a Dachstein West, superando la svedese Anna Swenn-Larsson, leader iniziale.",
+      "context": "Mikaela Shiffrin detiene il record assoluto di vittorie in Coppa del Mondo di sci alpino. Questo successo rafforza ulteriormente il suo primato storico nella disciplina dello slalom speciale, confermandola come la sciatrice più vincente di sempre.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/1a1f714155ccfbdafe31e6821d85d7a65b63dede/619_84_4587_3671/master/4587.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4da4aa1a87bda5e7d5e1c9869815b7e1",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
+      },
+      "quiz": [
+        {
+          "question": "Chi è arrivata seconda alle spalle di Mikaela Shiffrin nello slalom in Austria?",
+          "options": [
+            "Anna Swenn-Larsson",
+            "Franjo von Allmen",
+            "Zrinka Ljutic",
+            "Paula Moltzan"
+          ],
+          "answer": 3,
+          "explanation": "Paula Moltzan si è classificata al secondo posto, completando una doppietta statunitense sul podio."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-30-7"
+    },
+    {
+      "category": "storia",
+      "tag": "30 dicembre 1924",
+      "title": "Edwin Hubble dimostra l'esistenza di galassie esterne alla Via Lattea",
+      "summary": "Il 30 dicembre 1924 l'astronomo Edwin Hubble annuncia una scoperta che cambia la storia dell'astronomia. Grazie alle osservazioni compiute tra il 1923 e il 1924 con il potente telescopio Hooker a Monte Wilson, egli dimostra che le nebulose a spirale non fanno parte della nostra galassia, come si riteneva in precedenza, ma sono sistemi galattici autonomi situati fuori dalla Via Lattea.",
+      "context": "Questa scoperta ha cambiato radicalmente la nostra comprensione del cosmo, dimostrando che l'universo è molto più vasto della sola Via Lattea e ponendo le basi della moderna cosmologia. Nel quadro generale, ha aperto la strada all'idea di un universo in espansione.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Edwin_Hubble"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Studio_portrait_photograph_of_Edwin_Powell_Hubble_%28cropped%29.JPG",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha dimostrato Edwin Hubble con il suo annuncio del 30 dicembre 1924?",
+          "options": [
+            "Che il Sole non è al centro del sistema solare",
+            "Che la Terra è l'unica galassia esistente",
+            "Che le nebulose a spirale sono galassie esterne alla Via Lattea",
+            "Che l'universo si sta contraendo rapidamente"
+          ],
+          "answer": 2,
+          "explanation": "Le osservazioni di Hubble hanno provato che le nebulose prima considerate parte della nostra galassia si trovano invece all'esterno di essa."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-30-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Aloisio Gonzaga",
+      "title": "Aloisio Gonzaga: da scomunica papale a corte francese",
+      "summary": "Aloisio Gonzaga, condottiero rinascimentale, fu scomunicato da papa Leone X nel 1516 per aver combattuto al fianco di Francesco Maria I Della Rovere nella difesa di Urbino. Dopo la scomunica dovette abbandonare la città via mare, ma nel 1518 fu invitato dal papa al corteo francese per le nozze di Lorenzo de' Medici, dove incontrò anche Enrico VIII d'Inghilterra.",
+      "context": "Il caso mostra come i condottieri italiani potessero passare dal conflitto con la Chiesa a partecipare a eventi di corte europei, evidenziando le complesse alleanze tra papato, impero e monarchie.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Aloisio_Gonzaga"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ritratto_di_Aloisio_Gonzaga_1494-1549.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Ritratto_di_Aloisio_Gonzaga_1494-1549.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Quale fu la conseguenza immediata della scomunica di Aloisio Gonzaga da parte di papa Leone X?",
+          "options": [
+            "Dovette lasciare Urbino via mare",
+            "Fu nominato cardinale",
+            "Fu premiato con una terra",
+            "Fu incarcerato a Roma"
+          ],
+          "answer": 0,
+          "explanation": "La scomunica lo costrinse a fuggire da Urbino, come riportato nella sua biografia."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-30-9"
+    }
+  ]
+}
