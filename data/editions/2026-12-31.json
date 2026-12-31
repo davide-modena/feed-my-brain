@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T12:36:26.211Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Scambio di prigionieri Russia-Ucraina e cessate il fuoco di Capodanno",
+      "summary": "Il 31 dicembre 2026 Russia e Ucraina hanno completato lo scambio di circa 700 prigionieri di guerra, nell’ambito del secondo di tre cessate il fuoco di 48 ore concordati per le festività natalizie e di Capodanno. Il nuovo cessate il fuoco, iniziato alle 23:00 di mercoledì, è previsto fino alla sera del 1° gennaio e finora è rimasto stabile, senza sirene o scontri sul fronte.",
+      "context": "L’accordo mostra una volontà di ridurre le tensioni durante le festività, ma resta limitato a brevi pause; osservatori monitoreranno se il cessate il fuoco si tradurrà in ulteriori negoziati o in un ritorno alle ostilità.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quanti prigionieri di guerra sono stati scambiati nella seconda fase dell'accordo di cessate il fuoco di Capodanno?",
+          "options": [
+            "circa 1200",
+            "circa 500",
+            "circa 700",
+            "circa 900"
+          ],
+          "answer": 2,
+          "explanation": "Il comunicato indica che circa 700 prigionieri sono stati rilasciati, completando lo scambio più grande finora."
+        }
+      ],
+      "section": "mondo",
+      "id": "2026-12-31-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Condannato ex amministratore per cene ferragostane a carico del Comune di Diano Marina",
+      "summary": "La Corte dei Conti ha condannato Domenico Surace, ex presidente della società comunale Gestioni Municipali di Diano Marina, a risarcire i danni erariali. La sentenza riguarda l'organizzazione di cene durante il Ferragosto pagate con fondi pubblici. I giudici hanno stabilito che tali spese non costituivano una legittima promozione turistica, ma un interesse privato indebito.",
+      "context": "La decisione sottolinea la rigidità dei controlli sulla spesa pubblica locale. Ricadute simili potrebbero colpire altre amministrazioni che usano fondi comunali per eventi di dubbio valore istituzionale, rafforzando la linea di indirizzo della Corte dei Conti.",
+      "sources": [
+        {
+          "name": "Repubblica",
+          "url": "https://genova.repubblica.it/cronaca/2026/12/31/news/diano_marina_l_ex_amministratore_corte_conti_risarcimento_domenico_surace_gm_le_cene_ferragosto_pagate_con_soldi_pubblici-425836571/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/localirep/img/rep-genova/2026/12/30/191858960-1a4607f1-278b-482c-b7ab-236bdec7d883.jpg",
+        "credit": "Repubblica",
+        "link": "https://genova.repubblica.it/cronaca/2026/12/31/news/diano_marina_l_ex_amministratore_corte_conti_risarcimento_domenico_surace_gm_le_cene_ferragosto_pagate_con_soldi_pubblici-425836571/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Perché la Corte dei Conti ha condannato l'ex amministratore?",
+          "options": [
+            "Per aver approvato un bilancio non corretto",
+            "Per aver gestito male i conti della società comunale",
+            "Per aver fallito la promozione turistica estiva",
+            "Per aver organizzato cene private pagate con fondi pubblici"
+          ],
+          "answer": 3,
+          "explanation": "La sentenza ha stabilito che le cene del Ferragosto, pagate con soldi pubblici, rappresentavano un interesse privato e non una valida promozione turistica."
+        }
+      ],
+      "section": "italia",
+      "id": "2026-12-31-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "CEO big tech IA testimonieranno al Congresso USA a febbraio",
+      "summary": "Cinque amministratori delegati delle principali aziende di intelligenza artificiale si presenteranno il 9 febbraio davanti alla Commissione per l'energia e il commercio della Camera dei Rappresentanti. I testimoni saranno Sam Altman (OpenAI), Dario Amodei (Anthropic), Mark Zuckerberg (Meta), Elon Musk (SpaceX) e Sundar Pichai (Alphabet). L'audizione, annunciata dal futuro presidente della commissione Frank Pallone, mira a stabilire regole vincolanti per il settore, in risposta a crescenti preoccupazioni sulla sicurezza e al controllo della tecnologia.",
+      "context": "L'evento segna un'escalation nella regolamentazione dell'IA negli Stati Uniti, con i Democratici che assumono il controllo della Camera. Il contesto è segnato da recenti violazioni della sicurezza informatica e dibattiti sulla capacità delle aziende di controllare i propri modelli. Si attende anche un'audizione simile al Senato guidata da Bernie Sanders.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/5-leaders-artificial-intelligence-testify-182820747.html"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Business/big-tech-ceos-testify-house-february-artificial-intelligence/story?id=139258227"
+        }
+      ],
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/1a8bd787a28bd25eb6bf7062015fdd610537db869e35c659f43facd94da1c587/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2F443d333918c3e63e05a03b0e8d5ed4ce.jpg_up.jpg",
+        "credit": "Yahoo",
+        "link": "https://www.yahoo.com/news/politics/articles/5-leaders-artificial-intelligence-testify-182820747.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è l'obiettivo principale dell'audizione del 9 febbraio?",
+          "options": [
+            "Indagare su scandali personali dei dirigenti",
+            "Stabilire regole vincolanti per la sicurezza dell'IA",
+            "Discutere i piani di espansione in Cina",
+            "Valutare le performance finanziarie delle aziende"
+          ],
+          "answer": 1,
+          "explanation": "Il presidente della commissione Frank Pallone ha dichiarato che l'obiettivo è fornire 'guardrail' forti e applicabili, ovvero regole chiare per governare lo sviluppo dell'intelligenza artificiale."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2026-12-31-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Davido e Lil Baby annunciano album congiunto per il 2027",
+      "summary": "Davido e Lil Baby hanno confermato la realizzazione di un album collaborativo in uscita nel 2027. L'annuncio è stato fatto a sorpresa da Davido durante il concerto di Lil Baby a Lagos, in Nigeria, il 21 dicembre 2026. I due artisti, già noti per il brano \"So Crazy\" del 2020, presenteranno un progetto che unisce l'Afrobeats nigeriano e il trap americano, suscitando grande entusiasmo tra i fan e la critica musicale.",
+      "context": "L'album rappresenta un ponte significativo tra due scene musicali globali dominanti. La collaborazione consolida il successo commerciale dell'Afrobeats a livello internazionale e offre ai fan un seguito atteso da anni alla loro prima collaborazione, posizionando il progetto tra i più attesi del prossimo anno.",
+      "sources": [
+        {
+          "name": "DancehallMag",
+          "url": "https://www.dancehallmag.com/2026/12/30/news/davido-and-lil-baby-confirm-joint-album-for-2027-after-surprise-lagos-reunion.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1922.png",
+        "credit": "DancehallMag",
+        "link": "https://www.dancehallmag.com/2026/12/30/news/davido-and-lil-baby-confirm-joint-album-for-2027-after-surprise-lagos-reunion.html"
+      },
+      "quiz": [
+        {
+          "question": "Quando è previsto l'uscita dell'album congiunto tra Davido e Lil Baby?",
+          "options": [
+            "Nel 2026",
+            "Nel 2027",
+            "Data non ancora annunciata",
+            "Nel 2028"
+          ],
+          "answer": 1,
+          "explanation": "Durante l'evento a Lagos, i due artisti hanno specificato che l'album è previsto per il 2027."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2026-12-31-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Antica migrazione di Sapiens scoperta in Oman",
+      "summary": "Uno studio pubblicato sulla rivista Science ha ricostruito una migrazione finora poco nota dei primi Homo sapiens. Circa centomila anni fa, un gruppo lasciò l'Africa per stabilirsi nell'Oman meridionale, vivendoci per circa 14mila anni prima di scomparire, probabilmente a causa dell'inaridimento del clima. Senza fossili o Dna, gli archeologi hanno identificato la comunità grazie a 578 strumenti in selce lavorati con una specifica tecnica di origine africana.",
+      "context": "La scoperta dimostra che l'uscita dell'uomo moderno dall'Africa non è stata un singolo evento lineare, ma una serie di tentativi pionieristici. Molte di queste prime comunità si sono estinte senza lasciare discendenti tra le popolazioni contemporanee.",
+      "sources": [
+        {
+          "name": "Galileo",
+          "url": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/"
+        }
+      ],
+      "image": {
+        "url": "https://www.galileonet.it/wp-content/uploads/2026/12/Gemini_Generated_Image_31d9a018d782501c.jpeg",
+        "credit": "Galileo",
+        "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha permesso ai ricercatori di documentare la presenza di questi Sapiens in Oman?",
+          "options": [
+            "Il ritrovamento di manufatti in selce con una specifica lavorazione",
+            "L'analisi del Dna estratto da frammenti ossei ben conservati",
+            "La scoperta di sepolture cerimoniali e pitture rupestri",
+            "Il rinvenimento di resti fossili risalenti a centomila anni fa"
+          ],
+          "answer": 0,
+          "explanation": "In assenza di resti fossili o tracce di Dna, gli archeologi hanno identificato il gruppo analizzando centinaia di strumenti in selce lavorati con la tecnica nubiana."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2026-12-31-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Klaus Schwab diserta Davos per divergenze con la nuova gestione",
+      "summary": "L'economista tedesco Klaus Schwab, fondatore del Forum economico mondiale, ha annunciato che non parteciperà all'edizione del 2027 del vertice annuale di Davos, in programma dal 18 al 22 gennaio. Schwab ha motivato la sua assenza denunciando la linea adottata dalla nuova dirigenza dell'organizzazione, sostenendo che l'evento stia venendo stravolto rispetto alla sua impostazione originaria. Si tratta di uno strappo clamoroso nella storia della celebre conferenza svizzera.",
+      "context": "Fondato nel 1971, il vertice di Davos riunisce ogni anno leader politici, banchieri e manager per discutere le sfide dell'economia globale. L'assenza del fondatore rende esplicite le tensioni interne e i mutamenti di rotta all'interno dell'organizzazione.",
+      "sources": [
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2026/12/31/news/il_fondatore_schawb_contro_davos_stanno_stravolgendo_il_mio_forum_non_vado-425837839/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.repstatic.it/content/nazionale/img/2026/12/31/114651018-f6170fb7-3942-4ae4-aa30-f2b668c91352.jpg",
+        "credit": "Repubblica Economia",
+        "link": "https://www.repubblica.it/economia/2026/12/31/news/il_fondatore_schawb_contro_davos_stanno_stravolgendo_il_mio_forum_non_vado-425837839/?rss"
+      },
+      "quiz": [
+        {
+          "question": "Per quale motivo Klaus Schwab ha deciso di non partecipare all'incontro di Davos del 2027?",
+          "options": [
+            "Contesta la nuova gestione accusandola di stravolgere il Forum",
+            "Ha deciso di ritirarsi a vita privata a causa dell'età avanzata",
+            "Ha annunciato la nascita di un vertice rivale e alternativo",
+            "La manifestazione è stata spostata in una sede fuori dalla Svizzera"
+          ],
+          "answer": 0,
+          "explanation": "Schwab ha motivato il suo rifiuto affermando che la nuova dirigenza sta stravolgendo il Forum da lui fondato."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2026-12-31-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Emily Blunt e Spielberg realizzano le voci aliene senza IA",
+      "summary": "Nel film 'Disclosure Day', uscito l’estate scorsa, Emily Blunt e il regista Steven Spielberg avevano inizialmente pensato di impiegare l’intelligenza artificiale per generare il linguaggio degli alieni. Alla fine hanno optato per una tecnica tradizionale: hanno registrato una serie di suoni – schiocchi, ronzii, canti sommessi, consonanti e respiri – li hanno sovrapposti finché Spielberg non ha trovato la combinazione che ricordasse un codice quasi matematico, simile al Morse.",
+      "context": "La scelta di non usare l'IA evidenzia una preferenza per metodi artigianali nella produzione sonora, contrapposta alla crescente dipendenza dalla tecnologia. Il risultato potrebbe influenzare future scenografie audio in film di fantascienza.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/31/emily-blunt-cosi-abbiamo-creato-con-spielberg-la-voce-degli-alieni_a85bf2fc-84a8-473a-b1cb-18956ef1f686.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/6/4/164bc4443ea13983b8347fde20d0eabe.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/31/emily-blunt-cosi-abbiamo-creato-con-spielberg-la-voce-degli-alieni_a85bf2fc-84a8-473a-b1cb-18956ef1f686.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il metodo scelto da Emily Blunt e Steven Spielberg per creare le voci degli alieni in 'Disclosure Day'?",
+          "options": [
+            "Registrare suoni naturali e combinarli",
+            "Utilizzare l'intelligenza artificiale",
+            "Assumere cantanti professionisti",
+            "Usare sintetizzatori analogici"
+          ],
+          "answer": 0,
+          "explanation": "Blunt e Spielberg hanno registrato e sovrapposto suoni reali, rifiutando l'uso dell'IA."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2026-12-31-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Musetti batte Djokovic e vince il Six Kings Slam a Riad",
+      "summary": "Lorenzo Musetti ha vinto il Six Kings Slam a Riad, sconfiggendo Novak Djokovic in finale con il punteggio di 6-2, 5-7, 7-6. L'italiano ha conquistato un premio di sei milioni di dollari più una racchetta d'oro del valore di 450mila euro. Musetti era arrivato in finale eliminando Daniil Medvedev e Carlos Alcaraz, confermando la sua ottima forma dopo i successi in Coppa Davis.",
+      "context": "La vittoria consolida la posizione di Musetti tra i migliori tennisti al mondo, segnando la sua prima affermazione in un evento di questo calibro dopo le due edizioni precedenti vinte da Jannik Sinner. Il torneo, che riunisce i migliori giocatori del mondo, offre un'importante esposizione mediatica e finanziaria oltre al valore sportivo.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/c4c75807d9d737dfa2777ffd9862db0e.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html"
+      },
+      "quiz": [
+        {
+          "question": "Chi ha sconfitto Lorenzo Musetti nella finale del Six Kings Slam?",
+          "options": [
+            "Daniil Medvedev",
+            "Carlos Alcaraz",
+            "Novak Djokovic",
+            "Jannik Sinner"
+          ],
+          "answer": 2,
+          "explanation": "Musetti ha battuto Novak Djokovic nella finale disputata a Riad."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2026-12-31-7"
+    },
+    {
+      "category": "storia",
+      "tag": "31 dicembre 1991",
+      "title": "Dissoluzione ufficiale dell'Unione Sovietica",
+      "summary": "Il 31 dicembre 1991 l'Unione Sovietica cessò di esistere come stato sovrano. Dopo anni di riforme economiche e politiche avviate da Michail Gorbačëv, le repubbliche sovietiche dichiararono la loro indipendenza, il Consiglio Supremo firmò il trattato di cessazione dell'Unione e i quindici nuovi stati assunsero la sovranità. L'evento chiude il periodo che aveva iniziato il 19 gennaio 1990.",
+      "context": "La fine dell'URSS ha ridisegnato la mappa geopolitica, creando stati indipendenti e ponendo fine alla Guerra Fredda. Ha lasciato in eredità conflitti irrisolti, economie in transizione e una nuova influenza russa sui territori ex sovietici.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Dissoluzione_dell%27Unione_Sovietica"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/1280px-Flag_of_the_Soviet_Union.svg.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Flag_of_the_Soviet_Union.svg"
+      },
+      "quiz": [
+        {
+          "question": "In quale data l'Unione Sovietica si è dissolta ufficialmente?",
+          "options": [
+            "31 dicembre 1991",
+            "26 marzo 1989",
+            "23 dicembre 1986",
+            "7 febbraio 1990"
+          ],
+          "answer": 0,
+          "explanation": "Il trattato di cessazione dell'Unione fu firmato il 31 dicembre 1991, segnando la fine dell'URSS."
+        }
+      ],
+      "section": "storia",
+      "id": "2026-12-31-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Radio Bari",
+      "title": "La radio salvata da un vescovado",
+      "summary": "Nel settembre del 1943, in seguito all'armistizio, la stazione di Radio Bari ricevette l'ordine di smontare i propri impianti per evitarne la cattura da parte dei tedeschi. Per proteggere gli strumenti più delicati, il responsabile della sede li nascose nel vescovado di Bitonto con la complicità dei tecnici, salvando così la radio dalla distruzione e permettendone il successivo uso da parte degli Alleati.",
+      "context": "Durante la seconda guerra mondiale, il controllo delle trasmissioni radiofoniche fu uno strumento strategico fondamentale per la propaganda e per il coordinamento delle forze militari. Nel Regno del Sud, le emittenti sopravvissute giocarono un ruolo cruciale nella transizione politica.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Radio_Bari"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Perché gli strumenti di Radio Bari furono nascosti nel vescovado di Bitonto nel 1943?",
+          "options": [
+            "Per farne dono alla Chiesa",
+            "Per trasferirli a Roma",
+            "Per proteggerli dai tedeschi e salvarli dalla distruzione",
+            "Per iniziare una nuova trasmissione segreta"
+          ],
+          "answer": 2,
+          "explanation": "Gli strumenti furono nascosti per sottrarli all'ordine di smantellamento e distruzione e preservarli dall'avanzata tedesca."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2026-12-31-9"
+    }
+  ]
+}
