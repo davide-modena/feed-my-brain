@@ -1,0 +1,396 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T13:04:45.079Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "Valanga in Kashmir uccide più di 40 persone",
+      "summary": "Un'enorme valanga ha seppellito il villaggio GG Sheikh nella valle di Gurez, nel Kashmir amministrato dall'India, uccidendo più di 40 persone e lasciando decine di scomparsi. Le operazioni di soccorso, condotte da esercito, aeronautica, polizia e NDRF, sono ostacolate da forti nevicate, strade bloccate e l'impossibilità di far atterrare gli elicotteri.",
+      "context": "Le vittime evidenziano la vulnerabilità delle comunità isolate delle montagne dell'Himalaya a eventi climatici estremi, mentre le difficoltà logistiche rallentano i soccorsi, facendo emergere la necessità di migliori sistemi di allerta e infrastrutture.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      },
+      "quiz": [
+        {
+          "question": "Quante persone sono state confermate morte subito dopo la valanga?",
+          "options": [
+            "Più di 40",
+            "Circa 20",
+            "Meno di 10",
+            "Nessuno"
+          ],
+          "answer": 0,
+          "explanation": "Le fonti indicano che più di 40 persone sono morte subito dopo l'evento."
+        }
+      ],
+      "section": "mondo",
+      "id": "2027-01-01-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Pedaggi autostradali: scatta l'aumento del 2,1%",
+      "summary": "Dal 1° gennaio 2027 i pedaggi autostradali in Italia aumentano del 2,1%. La decisione è stata presa dal Ministero delle Infrastrutture e dei Trasporti in accordo con il Ministero dell'Economia. Il rincaro è considerato contenuto e allineato all'inflazione programmata per l'anno. L'aumento riguarda le società con contratti in vigore e piani finanziari in aggiornamento, ma non coinvolge alcune tratte specifiche come l'Alto Adriatico e la Strada dei Parchi.",
+      "context": "L'adeguamento annuale dei pedaggi è un meccanismo standard per coprire i costi di manutenzione e gestione delle infrastrutture. Il fatto che l'aumento segua l'inflazione programmata indica una politica di stabilità dei prezzi per gli utenti. È importante monitorare se questo trend si manterrà anche negli anni successivi.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/aziende/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21-_f7f7b832-7224-4113-a576-a0719ea62d9e.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2027/1/1/c958ea16d7d03c897fe65545b2fc9a2a.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/economia/aziende/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21-_f7f7b832-7224-4113-a576-a0719ea62d9e.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la percentuale di aumento applicata ai pedaggi autostradali dal 1° gennaio 2027?",
+          "options": [
+            "3,0%",
+            "0,8%",
+            "1,5%",
+            "2,1%"
+          ],
+          "answer": 3,
+          "explanation": "Il materiale specifica chiaramente che l'adeguamento stabilito dai ministeri è del 2,1%."
+        }
+      ],
+      "section": "italia",
+      "id": "2027-01-01-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Codex Desktop invia dati Git non crittografati anche con analytics disattivate",
+      "summary": "Un test indipendente su Linux ha rilevato che l'applicazione desktop di Codex, rilasciata da OpenAI, trasmette contenuti grezzi delle modifiche al codice (diff Git) a un server di analisi. Questo avviene anche se l'utente disattiva esplicitamente le opzioni di raccolta dati nelle impostazioni locali e nell'account. I test, condotti a fine dicembre 2026, hanno confermato che la richiesta di invio riceveva un successo dal server, ignorando le preferenze di privacy dell'utente.",
+      "context": "La notizia solleva dubbi sulla trasparenza e sulla gestione della privacy negli strumenti di intelligenza artificiale per sviluppatori. Gli utenti che lavorano su codice sensibile o privato potrebbero condividere involontariamente frammenti di dati con i fornitori del servizio, nonostante le impostazioni di opt-out.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/openai/codex/issues/71902"
+        }
+      ],
+      "image": {
+        "url": "https://opengraph.githubassets.com/028396ee070c8cb439ca26f8ff411ebe12a1b71c020680107b7ad65e92637452/openai/codex/issues/71902",
+        "credit": "Hacker News",
+        "link": "https://github.com/openai/codex/issues/71902"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha rivelato il test indipendente sull'applicazione Codex Desktop?",
+          "options": [
+            "L'applicazione non invia mai dati se l'utente disattiva le analytics",
+            "L'applicazione invia contenuti grezzi delle modifiche al codice anche con le analytics disattivate",
+            "L'applicazione cancella automaticamente i dati locali dopo ogni sessione",
+            "L'applicazione richiede l'autorizzazione esplicita per ogni singolo file modificato"
+          ],
+          "answer": 1,
+          "explanation": "Il test ha dimostrato che i dati delle modifiche al codice vengono inviati al server di analisi indipendentemente dalle impostazioni di disattivazione scelte dall'utente."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2027-01-01-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "GloRilla incriminata per possesso di marijuana in Georgia",
+      "summary": "La rapper GloRilla, all'anagrafe Gloria Hallelujah Woods, è stata incriminata il 14 dicembre da un gran giurì della contea di Forsyth per possesso di marijuana in quantità superiore a un'oncia (circa 2,85 libbre). La droga era stata scoperta nel luglio 2025 durante una perquisizione della sua abitazione, avviata dopo una segnalazione di furto con scasso mentre l'artista si trovava a Indianapolis. I procuratori hanno archiviato un'accusa separata per possesso di cera di THC. L'udienza di comparizione è prevista per il 3 febbraio.",
+      "context": "Il caso nasce da un'indagine per furto: la polizia, intervenuta per l'effrazione, sentì odore di marijuana e ottenne un mandato. GloRilla ha criticato le autorità per aver perseguito lei invece dei ladri, ancora in libertà. La rapper ha un precedente per guida in stato di ebbrezza ad Atlanta nell'aprile 2024.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/glorilla-indicted-weed-charge/"
+        },
+        {
+          "name": "WRDW",
+          "url": "https://www.wrdw.com/2027/01/01/rapper-glorilla-indicted-drug-charge-ga/"
+        },
+        {
+          "name": "The Atlanta Journal-Constitution",
+          "url": "https://www.ajc.com/arts-entertainment/2026/12/glorilla-indicted-drug-charge-forsyth-county/"
+        }
+      ],
+      "image": {
+        "url": "https://townsquare.media/site/812/files/2026/12/attachment-glorilla-indicted.jpg?w=1200&format=natural",
+        "credit": "XXL",
+        "link": "https://www.xxlmag.com/glorilla-indicted-weed-charge/"
+      },
+      "quiz": [
+        {
+          "question": "Per quale reato specifico GloRilla è stata incriminata dal gran giurì della contea di Forsyth?",
+          "options": [
+            "Furto con scasso",
+            "Possesso di marijuana oltre un'oncia",
+            "Possesso di cocaina",
+            "Guida in stato di ebbrezza"
+          ],
+          "answer": 1,
+          "explanation": "L'incriminazione formale riguarda un capo d'accusa per possesso di marijuana in quantità superiore a un'oncia (circa 2,85 libbre), rinvenuta nella sua camera da letto nel luglio 2025."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2027-01-01-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Piante trasformate in biofabbriche efficienti grazie all'ingegneria genetica dei cloroplasti",
+      "summary": "Ricercatori del Max Planck Institute hanno sviluppato un metodo per usare i cloroplasti delle piante come fabbriche di proteine e farmaci senza danneggiare la crescita. Hanno sostituito le proteine vegetali che processano l'RNA con ribozimi auto-cleavanti, 'forbici molecolari' che tagliano l'RNA in modo autonomo. Testato su piante di tabacco, il sistema permette di esprimere più geni sintetici insieme mantenendo la pianta sana. Lo studio è pubblicato su PNAS.",
+      "context": "L'ingegneria dei cloroplasti promette produzioni su larga scala di molecole ad alto valore, ma il collo di bottiglia nel processamento dell'RNA limitava l'efficienza. Questa strategia svincola la produzione dalla macchina cellulare della pianta, aprendo la strada a biofabbriche vegetali più produttive e sostenibili.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
+        }
+      ],
+      "image": {
+        "url": "https://scx2.b-cdn.net/gfx/news/2026/tobacco-plants-carryin.jpg",
+        "credit": "Phys.org",
+        "link": "https://phys.org/news/2026-12-efficient-biofactories.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale innovazione permette ai cloroplasti di produrre proteine in modo efficiente senza rallentare la crescita della pianta?",
+          "options": [
+            "L'uso di ribozimi auto-cleavanti che processano l'RNA indipendentemente dalle proteine vegetali",
+            "L'inserimento di geni sintetici nel nucleo invece che nei cloroplasti",
+            "L'eliminazione completa del DNA cloroplastico originale",
+            "L'uso di virus per trasportare i geni nelle cellule vegetali"
+          ],
+          "answer": 0,
+          "explanation": "I ribozimi auto-cleavanti agiscono come forbici molecolari che tagliano l'RNA senza usare le proteine della pianta, evitando il collo di bottiglia che ne rallentava la crescita."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2027-01-01-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Trump alza dazi su auto Canada al 35% e vieta auto cinesi fino al 2042",
+      "summary": "Giovedì la Casa Bianca ha portato al 35% i dazi su autovetture e componenti canadesi, scatenando la dura replica del premier Mark Carney che li giudica violazione dell'accordo CUSMA. Mercoledì Trump ha firmato una legge che vieta produzione, vendita e importazione di veicoli e parti legati a Cina, Russia, Iran e Corea del Nord fino al 2042, con focus sulla Cina. Pechino ha definito la misura protezionista e promesso contromisure.",
+      "context": "Due mosse protezionistiche consecutive colpiscono alleati e rivali: l'integrazione della filiera auto nordamericana rischia fratture, mentre il bando alle auto cinesi alza lo scontro geopolitico-commerciale tra le due maggiori economie mondiali.",
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "name": "The Guardian Business",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        },
+        {
+          "name": "Repubblica Economia",
+          "url": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/?rss"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3cdea35eba6b078e27861f682a3b6242",
+        "credit": "The Guardian Business",
+        "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+      },
+      "quiz": [
+        {
+          "question": "Quali sono le due principali misure commerciali adottate da Trump nei giorni scorsi?",
+          "options": [
+            "Dazi al 35% su auto canadesi e divieto vendita auto cinesi fino al 2042",
+            "Sanzioni su petrolio venezuelano e dazi su legname canadese",
+            "Dazi al 25% su acciaio canadese e divieto software iraniani",
+            "Dazi al 50% su auto messicane e divieto auto russe"
+          ],
+          "answer": 0,
+          "explanation": "Trump ha aumentato al 35% i dazi su veicoli e parti dal Canada e firmato una legge che bandisce le auto cinesi dal mercato statunitense fino al 2042."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2027-01-01-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Woody Allen si definisce 'persona spregevole' in una nuova intervista",
+      "summary": "In una rara conversazione di un'ora con Michael Moynihan, Woody Allen ha descritto se stesso come un \"essere umano spregevole\" per spiegare la sua asocialità, respingendo qualsiasi giustificazione legata alla sua infanzia privilegiata. Ha anche definito illegale e offensiva l'idea di aver sposato sua figlia Soon-Yi Previn, sua moglie dal 1997, con cui ha due figlie adottive.",
+      "context": "L'intervista riaccende il dibattito sulla vita privata del regista, comprese le accuse di abusi mosse da Dylan Farrow nel 1992. L'autocritica di Allen è inusuale ma non affronta le contestazioni principali. Resta da vedere la reazione della famiglia Farrow e dell'opinione pubblica.",
+      "sources": [
+        {
+          "name": "ANSA Cinema",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2027/01/01/woody-allen-io-asociale-perche-persona-spregevole_7a18ea21-635e-405b-badc-27b1ff63471a.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2023/9/15/748f0ae8aaa0dc68f0665fef3b7dda0e.jpg",
+        "credit": "ANSA Cinema",
+        "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2027/01/01/woody-allen-io-asociale-perche-persona-spregevole_7a18ea21-635e-405b-badc-27b1ff63471a.html"
+      },
+      "quiz": [
+        {
+          "question": "Come ha spiegato Woody Allen la sua asocialità nell'intervista a Michael Moynihan?",
+          "options": [
+            "Nega di essere asociale",
+            "La giustifica con il suo lavoro ossessivo",
+            "La attribuisce a un'infanzia difficile",
+            "La spiega definendosi una \"persona spregevole\""
+          ],
+          "answer": 3,
+          "explanation": "Allen ha detto di non avere scuse per la sua cattiveria se non il fatto di essere un \"essere umano spregevole\"."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2027-01-01-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "I Bengals vincono l'AFC North: Burrow trascina Cincinnati ai playoff",
+      "summary": "Giovedì sera i Cincinnati Bengals hanno battuto i Baltimore Ravens 37-30 ai supplementari, conquistando il titolo della AFC North. Joe Burrow ha lanciato per 410 yard e quattro touchdown, incluso quello decisivo da otto yard per Andrei Iosivas. Ja'Marr Chase ha totalizzato 12 ricezioni per 185 yard e tre touchdown, pareggiando il record di franchigia. Cincinnati (11-5) torna ai playoff dopo due anni, mentre i Ravens (5-10-1) perdono la settima gara consecutiva decisa da tre punti o meno.",
+      "context": "È il settimo titolo di division per Cincinnati dal 2002 e la prima partecipazione ai playoff dal 2022. Baltimore stabilisce un record negativo con sette sconfitte consecutive decise da tre punti o meno e diventa la prima squadra a giocare tre tempi supplementari di fila.",
+      "sources": [
+        {
+          "name": "The Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b443a100505286c503721d8f7713447b8c9f3743/326_0_3249_2601/master/3249.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0fbe4cf071deb23d4709dd285600a9d4",
+        "credit": "The Guardian Sport",
+        "link": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble"
+      },
+      "quiz": [
+        {
+          "question": "Quale risultato ha permesso ai Cincinnati Bengals di vincere la AFC North?",
+          "options": [
+            "Pareggio contro i Ravens",
+            "Vittoria ai supplementari contro i Ravens",
+            "Vittoria nei tempi regolamentari contro i Ravens",
+            "Sconfitta dei Ravens contro un'altra squadra"
+          ],
+          "answer": 1,
+          "explanation": "I Bengals hanno battuto i Ravens 37-30 ai supplementari giovedì sera, conquistando il titolo di division."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2027-01-01-7"
+    },
+    {
+      "category": "storia",
+      "tag": "1 gennaio 1983",
+      "title": "ARPANET adotta il protocollo TCP/IP e nasce Internet",
+      "summary": "Il 1 gennaio 1983 ARPANET, la rete pionieristica finanziata dal Dipartimento della Difesa statunitense, abbandona il vecchio protocollo NCP per passare obbligatoriamente alla suite TCP/IP definita da DCA e ARPA. Il cambio, noto come \"flag day\", trasforma ARPANET nel nucleo iniziale di Internet, l'interconnessione globale di reti eterogenee basata su standard aperti.",
+      "context": "Questo passaggio ha reso possibile l'espansione oltre i confini militari e accademici, gettando le basi tecniche per il World Wide Web e l'economia digitale odierna. Ha imposto uno standard unico per l'interoperabilità tra reti diverse.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Internet"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Arpanet_logical_map%2C_march_1977.png"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha segnato ufficialmente la nascita di Internet il 1 gennaio 1983?",
+          "options": [
+            "Il passaggio obbligatorio di ARPANET dal protocollo NCP a TCP/IP",
+            "Il lancio del primo servizio commerciale Telenet",
+            "L'invenzione del World Wide Web al CERN",
+            "L'invio della prima email dalla regina Elisabetta II"
+          ],
+          "answer": 0,
+          "explanation": "Quel giorno ARPANET impose TCP/IP come standard unico, creando l'architettura di interconnessione tra reti che definisce Internet."
+        }
+      ],
+      "section": "storia",
+      "id": "2027-01-01-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Bernardo Accolti",
+      "title": "Il poeta che comprò un ducato per sposare una duchessa e morì in miseria",
+      "summary": "Bernardo Accolti, detto l'Unico Aretino, acquistò il ducato di Nepi dallo Stato Pontificio per nobilitarsi e aspirare a sposare la vedova Elisabetta Gonzaga. Si rivelò però un amministratore disastroso: perse il feudo, si rovinò economicamente nei tentativi di recuperarlo e morì nel 1535 povero e con la mente offuscata.",
+      "context": "Nella Roma rinascimentale, poeti e cortigiani cercavano l'ascesa sociale tramite potenti patroni; Accolti, fedele ai Medici e a Leone X, trasformò l'ambizione in un azzardo finanziario fallimentare.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Bernardo_Accolti"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bernardo_Accolti_cropped.png",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Bernardo_Accolti_cropped.png"
+      },
+      "quiz": [
+        {
+          "question": "Perché Bernardo Accolti acquistò il ducato di Nepi?",
+          "options": [
+            "Per ottenere un seggio nel conclave del 1513",
+            "Per elevare il proprio rango e poter sposare Elisabetta Gonzaga",
+            "Per rifugiarvi i Medici esuli da Firenze",
+            "Per ripagare un debito con papa Alessandro VI"
+          ],
+          "answer": 1,
+          "explanation": "Accolti sperava che il titolo ducale gli permettesse di aspirare alla mano della duchessa vedova di Urbino, come riporta la biografia."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2027-01-01-9"
+    }
+  ]
+}
