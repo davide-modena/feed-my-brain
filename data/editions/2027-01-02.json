@@ -1,0 +1,388 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T11:40:56.728Z",
+  "topics": [
+    {
+      "id": "tech",
+      "label": "Tech e AI",
+      "description": "tecnologia e intelligenza artificiale in generale (prodotti, ricerca, aziende grandi e piccole, regole, impatto sulla società), senza privilegiare un'azienda o un prodotto",
+      "default": true
+    },
+    {
+      "id": "hiphop",
+      "label": "Hip hop",
+      "description": "hip hop americano in generale (artisti affermati ed emergenti, album, singoli, tour, classifiche, industria), non un singolo artista",
+      "default": true
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "description": "scienza in generale (fisica, biologia, medicina, clima, spazio, archeologia…), variando le discipline",
+      "default": false
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "description": "economia in generale (mercati, lavoro, imprese, prezzi, politiche economiche)",
+      "default": false
+    },
+    {
+      "id": "cinema",
+      "label": "Cinema e serie TV",
+      "description": "cinema e serie TV in generale (uscite, produzioni, festival, premi, industria)",
+      "default": false
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "description": "sport in generale, variando le discipline, con priorità ai risultati e agli eventi più rilevanti",
+      "default": false
+    }
+  ],
+  "cards": [
+    {
+      "category": "attualita",
+      "tag": "Mondo",
+      "title": "USA e Israele usano la Mother of All Bombs contro un'isola iraniana",
+      "summary": "Gli Stati Uniti hanno impiegato per la prima volta in Iran la GBU‑43/B, nota come “Mother of All Bombs”, una bomba convenzionale da circa 9 tonnellate, sganciata da bombardieri B‑1 su un’isola dell’Iran usata dalla Guardia Rivoluzionaria per minacciare il transito navale nello Stretto di Hormuz. Il Centcom ha confermato l’attacco, che si inserisce in una serie di raid congiunti con Israele contro obiettivi militari iraniani.",
+      "context": "L’attacco segna un’escalation nella guerra tra USA‑Israele e Iran, dimostrando la volontà di colpire infrastrutture militari e di influenzare la sicurezza della navigazione nello Stretto di Hormuz, una rotta strategica globale.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2027/1/2/52ea9878fe423d814424300287cbed2a.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale arma è stata usata per la prima volta dagli Stati Uniti contro un'isola iraniana?",
+          "options": [
+            "Bomba nucleare tattica",
+            "Drone kamikaze",
+            "Mother of All Bombs (GBU‑43/B)",
+            "Missile balistico"
+          ],
+          "answer": 2,
+          "explanation": "Il Centcom ha confermato l’uso della GBU‑43/B, soprannominata Mother of All Bombs."
+        }
+      ],
+      "section": "mondo",
+      "id": "2027-01-02-0"
+    },
+    {
+      "category": "attualita",
+      "tag": "Italia",
+      "title": "Sospensione home banking in Italia per manutenzione post-attacchi hacker",
+      "summary": "L'home banking di oltre 200 banche italiane è stato sospeso dalle 18 del 31 dicembre 2026 alle 7 del 4 gennaio 2027. La chiusura, decisa dal Consorzio servizi bancari (Cse), serve per effettuare manutenzione straordinaria sui sistemi informatici dopo un aumento significativo degli attacchi hacker durante le feste natalizie. Il governo ha convocato un vertice per affrontare la crisi di sicurezza informatica.",
+      "context": "L'episodio evidenzia la crescente vulnerabilità delle infrastrutture bancarie italiane alle minacce informatiche. La decisione preventiva del Cse e l'intervento del governo segnalano l'urgenza di rafforzare le difese digitali del settore finanziario nazionale.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/56aa8f4d685f0fa33377594a75003212.jpg",
+        "credit": "ANSA",
+        "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è la motivazione principale indicata per la sospensione dei servizi di home banking?",
+          "options": [
+            "Aggiornamento software di routine annuale",
+            "Manutenzione straordinaria dopo attacchi hacker",
+            "Guasto hardware imprevisto",
+            "Sciopero del personale informatico"
+          ],
+          "answer": 1,
+          "explanation": "La nota del Cse specifica che la chiusura è necessaria per la manutenzione straordinaria successiva alle numerose offensive hacker del periodo natalizio."
+        }
+      ],
+      "section": "italia",
+      "id": "2027-01-02-1"
+    },
+    {
+      "category": "interessi",
+      "tag": "Tech e AI",
+      "title": "Violazione dati Plaud: hacker accede a registrazioni private",
+      "summary": "Plaud, produttore di registratori vocali con intelligenza artificiale, ha annunciato una violazione dei dati. Un attore non autorizzato ha acceduto a registrazioni, trascrizioni e riassunti AI di un gruppo di clienti. L'incidente è stato rilevato il 15 dicembre. L'azienda ha chiuso l'accesso illegale, avvisato le autorità e ingaggiato esperti di sicurezza. Non sono stati diffusi i numeri esatti degli utenti o dei file coinvolti.",
+      "context": "Il caso evidenzia i rischi della privacy legata ai dispositivi di registrazione ambientale. Poiché chi viene registrato non può sempre opporsi, la sicurezza dei dati cloud è cruciale. Restano dubbi su quanto tempo l'hacker abbia avuto accesso prima del rilevamento.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ],
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+        "credit": "The Verge",
+        "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      "quiz": [
+        {
+          "question": "Quale tipo di dati è stato compromesso nella violazione Plaud?",
+          "options": [
+            "Credenziali di accesso e password",
+            "Registrazioni vocali, trascrizioni e riassunti AI",
+            "Dati bancari e carte di credito",
+            "Posizioni GPS degli utenti"
+          ],
+          "answer": 1,
+          "explanation": "Secondo l'annuncio di Plaud, l'hacker ha acceduto specificamente a registrazioni, trascrizioni e riassunti generati dall'intelligenza artificiale."
+        }
+      ],
+      "topic": "tech",
+      "section": "tech",
+      "id": "2027-01-02-2"
+    },
+    {
+      "category": "interessi",
+      "tag": "Hip hop",
+      "title": "Madvillain entra per la prima volta nella classifica Billboard Hot R&B/Hip-Hop Songs",
+      "summary": "Il singolo \"All Caps\" del duo Madvillain, pubblicato nel duemilaquattro dal defunto rapper MF DOOM e dal produttore Madlib, è entrato per la prima volta nella classifica statunitense Billboard Hot R&B/Hip-Hop Songs alla posizione numero diciotto. Il brano ha registrato milioni di ascolti in streaming negli Stati Uniti, spinto dall'inserimento nel film \"Avengers: Doomsday\" di Marvel Studios, uscito a dicembre.",
+      "context": "Questo ingresso dimostra come le uscite cinematografiche di grande impatto possano rilanciare cataloghi musicali storici grazie alle piattaforme di streaming. Mantiene alta l'attenzione sul lavoro di MF DOOM e Madlib, figure di riferimento del rap indipendente.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/madvillain-cracks-billboards-hot-rb-hip-hop-songs-chart-for-the-first-time/"
+        }
+      ],
+      "image": {
+        "url": "https://allhiphop.com/wp-content/uploads/2025/10/MF-Doom.jpg",
+        "credit": "AllHipHop",
+        "link": "https://allhiphop.com/news/madvillain-cracks-billboards-hot-rb-hip-hop-songs-chart-for-the-first-time/"
+      },
+      "quiz": [
+        {
+          "question": "Quale evento ha spinto il brano \"All Caps\" dei Madvillain nella classifica Billboard?",
+          "options": [
+            "Un premio alla carriera",
+            "L'uso della canzone nel film Avengers: Doomsday",
+            "Un tour di reunion",
+            "La pubblicazione di un nuovo album inedito"
+          ],
+          "answer": 1,
+          "explanation": "Il brano ha scalato le classifiche grazie all'inserimento nel film \"Avengers: Doomsday\" uscito a dicembre."
+        }
+      ],
+      "topic": "hiphop",
+      "section": "hiphop",
+      "id": "2027-01-02-3"
+    },
+    {
+      "category": "interessi",
+      "tag": "Scienza",
+      "title": "Nuova teoria sul segnale LUX-ZEPLIN e la quinta forza",
+      "summary": "Un esperimento sotterraneo nel Dakota del Sud per la ricerca della materia oscura ha registrato un segnale insolito. Secondo uno studio pubblicato nei giorni scorsi dal fisico Mattia Di Mauro dell'Istituto Nazionale di Fisica Nucleare di Torino, il fenomeno potrebbe essere spiegato da un'interazione sconosciuta tra materia oscura e materia ordinaria, aprendo all'ipotesi di una quinta forza della natura.",
+      "context": "Le quattro forze fondamentali attuali non bastano a spiegare tutti i misteri cosmici, come la materia oscura che compone gran parte dell'universo. Confermare questa nuova interazione cambierebbe radicalmente la fisica moderna.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://it.euronews.com/2027/01/01/nuova-teoria-sul-segnale-lux-zeplin-possibile-quinta-forza-della-natura"
+        }
+      ],
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/05/51/59/1200x675_cmsv2_4c5956a4-df83-5a84-9662-cd3c400b94bb-10055159.jpg",
+        "credit": "Euronews",
+        "link": "https://it.euronews.com/2027/01/01/nuova-teoria-sul-segnale-lux-zeplin-possibile-quinta-forza-della-natura"
+      },
+      "quiz": [
+        {
+          "question": "Cosa suggerisce la nuova teoria sul segnale registrato dall'esperimento LUX-ZEPLIN?",
+          "options": [
+            "Un errore strumentale dovuto al calore",
+            "Una nuova interazione tra materia oscura e ordinaria",
+            "La scoperta definitiva della forza di gravità",
+            "Il decadimento radioattivo del Sole"
+          ],
+          "answer": 1,
+          "explanation": "Lo studio suggerisce che il segnale anomalo potrebbe essere spiegato da un'interazione sconosciuta tra materia oscura e materia ordinaria."
+        }
+      ],
+      "topic": "scienza",
+      "section": "scienza",
+      "id": "2027-01-02-4"
+    },
+    {
+      "category": "interessi",
+      "tag": "Economia",
+      "title": "Nuove regole e allarme truffe per i bonifici istantanei dal 9 gennaio",
+      "summary": "Dal 9 gennaio le nuove regole europee sui bonifici istantanei si estendono alle banche dei Paesi Unione Europea senza euro, che dovranno riceverli in dieci secondi senza costi superiori a quelli ordinari. L'associazione consumatori Adusbef segnala tuttavia un alto rischio frodi: l'incidenza delle truffe sui bonifici istantanei è quattordici volte superiore rispetto a quelli tradizionali.",
+      "context": "L'espansione dei bonifici istantanei mira a rendere i pagamenti europei più rapidi ed economici. La velocità dei trasferimenti, però, riduce i tempi per bloccare le operazioni fraudolente, rendendo cruciale la consapevolezza degli utenti contro le truffe.",
+      "sources": [
+        {
+          "name": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/b78f7971ca095b921c5b9f2a1b8ba3e0.jpg",
+        "credit": "ANSA Economia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html"
+      },
+      "quiz": [
+        {
+          "question": "Quale obbligo scatta dal 9 gennaio per le banche dei Paesi Unione Europea che non usano l'euro?",
+          "options": [
+            "Applicare una commissione doppia rispetto ai bonifici ordinari",
+            "Convertire immediatamente la valuta nazionale in dollari",
+            "Bloccare tutti i bonifici superiori a centomila euro",
+            "Garantire la ricezione dei bonifici istantanei in euro entro dieci secondi"
+          ],
+          "answer": 3,
+          "explanation": "Il regolamento europeo impone alle banche dei Paesi extra euro di garantire la ricezione dei bonifici istantanei in euro entro dieci secondi, senza costi superiori a quelli ordinari."
+        }
+      ],
+      "topic": "economia",
+      "section": "economia",
+      "id": "2027-01-02-5"
+    },
+    {
+      "category": "interessi",
+      "tag": "Cinema e serie TV",
+      "title": "Il botteghino cinematografico 2026 di Regno Unito e Irlanda trainato da grandi produzioni",
+      "summary": "Nel corso del 2026, il botteghino cinematografico di Regno Unito e Irlanda ha raggiunto un totale di un miliardo e trecentotrenta milioni di sterline, segnando un aumento del ventiquattro percento rispetto all'anno precedente. Si tratta del quarto miglior risultato di sempre per il territorio, trainato da grandi produzioni come i film su Spider-Man, Odissea e Avengers. Il risultato rappresenta il livello più alto registrato dal duemiladiciannove.",
+      "context": "La ripresa del mercato cinematografico in Regno Unito e Irlanda dimostra che la presenza di una programmazione regolare e variegata, unita agli investimenti nelle sale, continua ad attrarre il pubblico sul grande schermo dopo le difficoltà degli anni passati.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/"
+        }
+      ],
+      "image": {
+        "url": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg?w=1000&h=563&crop=1",
+        "credit": "Variety",
+        "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/"
+      },
+      "quiz": [
+        {
+          "question": "A quanto è ammontato il botteghino cinematografico nel Regno Unito e in Irlanda nel 2026?",
+          "options": [
+            "Un miliardo e trecentotrenta milioni di sterline",
+            "Un miliardo e settecentottanta milioni di sterline",
+            "Un miliardo e ottantotto milioni di sterline",
+            "Un miliardo e trentatré milioni di sterline"
+          ],
+          "answer": 0,
+          "explanation": "Il botteghino ha raggiunto quota un miliardo e trecentotrenta milioni di sterline, con un incremento del ventiquattro percento rispetto all'anno precedente."
+        }
+      ],
+      "topic": "cinema",
+      "section": "cinema",
+      "id": "2027-01-02-6"
+    },
+    {
+      "category": "interessi",
+      "tag": "Sport",
+      "title": "Danimarca batte l'Italia 3-0 nella United Cup",
+      "summary": "Nella giornata inaugurale della United Cup, la Danimarca ha superato l'Italia con un netto 3-0. Clara Tauson ha vinto il singolare femminile 6-4 1-6 6-3 contro Elisabetta Cocciaretto, Holger Rune ha battuto Flavio Cobolli 6-4 7-6 nel singolare maschile, e la coppia mista danese ha chiuso il match. La sconfitta costringe l'Italia a vincere tutti gli incontri contro il Canada per restare in corsa verso i quarti.",
+      "context": "La United Cup è il primo torneo di squadra misto a livello internazionale; il risultato 3-0 mette l'Italia in una posizione difficile per qualificarsi ai quarti, dipendendo anche dai risultati degli altri gironi.",
+      "sources": [
+        {
+          "name": "ANSA Sport",
+          "url": "https://www.ansa.it/sito/notizie/sport/tennis/2027/01/02/danimarca-batte-italia-in-united-cup-ko-sia-cobolli-sia-cocciaretto_1f306ef9-aa4d-4a9d-aff6-75672c6b96db.html"
+        }
+      ],
+      "image": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2027/1/2/3aaa741491fcb74e1da13ede88810344.jpg",
+        "credit": "ANSA Sport",
+        "link": "https://www.ansa.it/sito/notizie/sport/tennis/2027/01/02/danimarca-batte-italia-in-united-cup-ko-sia-cobolli-sia-cocciaretto_1f306ef9-aa4d-4a9d-aff6-75672c6b96db.html"
+      },
+      "quiz": [
+        {
+          "question": "Qual è stato il risultato complessivo dell'incontro tra Danimarca e Italia nella United Cup?",
+          "options": [
+            "Italia 2-1 Danimarca",
+            "Italia 3-0 Danimarca",
+            "Danimarca 2-1 Italia",
+            "Danimarca 3-0 Italia"
+          ],
+          "answer": 3,
+          "explanation": "L'Italia ha perso tutti e tre i match (singolari femminile e maschile e doppio misto), perciò il punteggio finale è stato Danimarca 3-0 Italia."
+        }
+      ],
+      "topic": "sport",
+      "section": "sport",
+      "id": "2027-01-02-7"
+    },
+    {
+      "category": "storia",
+      "tag": "2 gennaio 1492",
+      "title": "Caduta di Granada: fine della presenza musulmana in Spagna",
+      "summary": "Il 2 gennaio 1492, il sultano Boabdil di Granada si arrende a Ferdinando e Isabella, i Re Cattolici. Questo evento segna la fine della Reconquista, il lungo processo di riconquista cristiana dei territori iberici sotto dominio islamico iniziato secoli prima. Con la sottomissione dell'ultima roccaforte moresca, si completa l'unificazione territoriale della Spagna, che assume i confini moderni, e si chiude un capitolo di quasi ottocento anni di conflitto religioso e militare.",
+      "context": "La caduta di Granada non fu solo una vittoria militare, ma un punto di svolta culturale e politico. Portò all'espulsione degli ebrei e alla conversione forzata dei musulmani, segnando la fine della convivenza religiosa. Questo evento consolidò l'identità nazionale spagnola e pose le basi per l'espansione imperiale successiva.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Reconquista"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cantigas_battle.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Cantigas_battle.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Cosa ha rappresentato la resa di Granada nel 1492?",
+          "options": [
+            "La separazione della Navarra dalla Corona di Castiglia",
+            "La fondazione del regno di Portogallo",
+            "La fine della Reconquista e l'unificazione della Spagna",
+            "L'inizio della conquista musulmana della penisola iberica"
+          ],
+          "answer": 2,
+          "explanation": "La capitolazione di Granada ha concluso il processo di Reconquista, completando l'unificazione territoriale della Spagna."
+        }
+      ],
+      "section": "storia",
+      "id": "2027-01-02-8"
+    },
+    {
+      "category": "curiosita",
+      "tag": "Giulio Nepote",
+      "title": "L'imperatore che sopravvisse alla caduta di Roma per quattro anni",
+      "summary": "Giulio Nepote, deposto nel 475, continuò a essere riconosciuto imperatore d'Occidente legittimo dall'imperatore d'Oriente Zenone e persino da Odoacre, che nel 476 aveva deposto Romolo Augusto. Nepote regnò di fatto dalla Dalmazia fino al suo assassinio nel 480, rendendo la data tradizionale della caduta dell'Impero d'Occidente (476) solo un passaggio formale, non la fine della linea imperiale legittima.",
+      "context": "Nel 476 Odoacre depose Romolo Augusto e inviò le insegne a Costantinopoli, ma Zenone mantenne il riconoscimento formale a Nepote. La Dalmazia restò l'ultimo lembo d'Occidente sotto autorità imperiale diretta fino al 480.",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Giulio_Nepote"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Tremissis_Julius_Nepos-RIC_3221.jpg",
+        "credit": "Wikipedia",
+        "link": "https://it.wikipedia.org/wiki/File:Tremissis_Julius_Nepos-RIC_3221.jpg"
+      },
+      "quiz": [
+        {
+          "question": "Chi riconobbe formalmente Giulio Nepote come imperatore d'Occidente dopo il 476?",
+          "options": [
+            "Solo il Senato romano",
+            "L'imperatore d'Oriente Zenone e Odoacre",
+            "Il re dei Visigoti Eurico",
+            "Il papa Simplicio"
+          ],
+          "answer": 1,
+          "explanation": "Il testo afferma che Nepote fu riconosciuto Augusto d'Occidente sia da Zenone sia da Odoacre fino alla sua morte nel 480."
+        }
+      ],
+      "section": "curiosita",
+      "id": "2027-01-02-9"
+    }
+  ]
+}
